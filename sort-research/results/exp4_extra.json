@@ -1,0 +1,3532 @@
+{
+ "sampling": {
+  "s=63 (3×21) v5": {
+   "design": {
+    "cases": 180,
+    "hitRate": 0.6333333333333333,
+    "meanRatio": 1.5829094498463485,
+    "totalRatio": 1.246927274120844,
+    "totalWithCost": 1.3268420085988601,
+    "totalWithFastCost": 1.2615802972434766,
+    "perName": {
+     "sorted": {
+      "n": 10,
+      "hits": 10,
+      "picks": {
+       "timsort": 10
+      }
+     },
+     "nearly1": {
+      "n": 10,
+      "hits": 10,
+      "picks": {
+       "timsort": 10
+      }
+     },
+     "nearly2": {
+      "n": 10,
+      "hits": 10,
+      "picks": {
+       "timsort": 10
+      }
+     },
+     "nearly5": {
+      "n": 10,
+      "hits": 10,
+      "picks": {
+       "timsort": 10
+      }
+     },
+     "nearly10": {
+      "n": 10,
+      "hits": 8,
+      "picks": {
+       "timsort": 9,
+       "merge": 1
+      }
+     },
+     "random": {
+      "n": 10,
+      "hits": 10,
+      "picks": {
+       "merge": 10
+      }
+     },
+     "rev": {
+      "n": 10,
+      "hits": 10,
+      "picks": {
+       "timsort": 10
+      }
+     },
+     "near_rev": {
+      "n": 10,
+      "hits": 0,
+      "picks": {
+       "timsort": 10
+      }
+     },
+     "few": {
+      "n": 10,
+      "hits": 10,
+      "picks": {
+       "merge": 10
+      }
+     },
+     "saw": {
+      "n": 10,
+      "hits": 10,
+      "picks": {
+       "merge": 10
+      }
+     },
+     "organ": {
+      "n": 10,
+      "hits": 0,
+      "picks": {
+       "merge": 10
+      }
+     },
+     "pipeorgan": {
+      "n": 10,
+      "hits": 0,
+      "picks": {
+       "merge": 10
+      }
+     },
+     "blocks": {
+      "n": 10,
+      "hits": 0,
+      "picks": {
+       "timsort": 10
+      }
+     },
+     "halfsorted": {
+      "n": 10,
+      "hits": 0,
+      "picks": {
+       "merge": 10
+      }
+     },
+     "shuffled_runs": {
+      "n": 10,
+      "hits": 10,
+      "picks": {
+       "merge": 10
+      }
+     },
+     "rotated": {
+      "n": 10,
+      "hits": 6,
+      "picks": {
+       "merge": 4,
+       "timsort": 6
+      }
+     },
+     "ksorted": {
+      "n": 10,
+      "hits": 0,
+      "picks": {
+       "timsort": 10
+      }
+     },
+     "alternating": {
+      "n": 10,
+      "hits": 10,
+      "picks": {
+       "merge": 10
+      }
+     }
+    }
+   },
+   "holdout": {
+    "cases": 540,
+    "hitRate": 0.6203703703703703,
+    "meanRatio": 1.6163736094338894,
+    "totalRatio": 1.2536616744847573,
+    "totalWithCost": 1.3334605311127032,
+    "totalWithFastCost": 1.268158310332136,
+    "perName": {
+     "sorted": {
+      "n": 30,
+      "hits": 30,
+      "picks": {
+       "timsort": 30
+      }
+     },
+     "nearly1": {
+      "n": 30,
+      "hits": 30,
+      "picks": {
+       "timsort": 30
+      }
+     },
+     "nearly2": {
+      "n": 30,
+      "hits": 30,
+      "picks": {
+       "timsort": 30
+      }
+     },
+     "nearly5": {
+      "n": 30,
+      "hits": 30,
+      "picks": {
+       "timsort": 30
+      }
+     },
+     "nearly10": {
+      "n": 30,
+      "hits": 23,
+      "picks": {
+       "timsort": 30
+      }
+     },
+     "random": {
+      "n": 30,
+      "hits": 30,
+      "picks": {
+       "merge": 30
+      }
+     },
+     "rev": {
+      "n": 30,
+      "hits": 30,
+      "picks": {
+       "timsort": 30
+      }
+     },
+     "near_rev": {
+      "n": 30,
+      "hits": 0,
+      "picks": {
+       "timsort": 30
+      }
+     },
+     "few": {
+      "n": 30,
+      "hits": 30,
+      "picks": {
+       "merge": 30
+      }
+     },
+     "saw": {
+      "n": 30,
+      "hits": 30,
+      "picks": {
+       "merge": 30
+      }
+     },
+     "organ": {
+      "n": 30,
+      "hits": 0,
+      "picks": {
+       "merge": 30
+      }
+     },
+     "pipeorgan": {
+      "n": 30,
+      "hits": 0,
+      "picks": {
+       "merge": 30
+      }
+     },
+     "blocks": {
+      "n": 30,
+      "hits": 0,
+      "picks": {
+       "timsort": 30
+      }
+     },
+     "halfsorted": {
+      "n": 30,
+      "hits": 0,
+      "picks": {
+       "merge": 30
+      }
+     },
+     "shuffled_runs": {
+      "n": 30,
+      "hits": 30,
+      "picks": {
+       "merge": 30
+      }
+     },
+     "rotated": {
+      "n": 30,
+      "hits": 12,
+      "picks": {
+       "merge": 18,
+       "timsort": 12
+      }
+     },
+     "ksorted": {
+      "n": 30,
+      "hits": 0,
+      "picks": {
+       "timsort": 30
+      }
+     },
+     "alternating": {
+      "n": 30,
+      "hits": 30,
+      "picks": {
+       "merge": 30
+      }
+     }
+    }
+   }
+  },
+  "s=63 (3×21) v6": {
+   "design": {
+    "cases": 180,
+    "hitRate": 0.8777777777777778,
+    "meanRatio": 1.3981849509662583,
+    "totalRatio": 1.0878239576449016,
+    "totalWithCost": 1.175027332401043,
+    "totalWithFastCost": 1.1097656210456597,
+    "perName": {
+     "sorted": {
+      "n": 10,
+      "hits": 10,
+      "picks": {
+       "timsort": 10
+      }
+     },
+     "nearly1": {
+      "n": 10,
+      "hits": 10,
+      "picks": {
+       "timsort": 10
+      }
+     },
+     "nearly2": {
+      "n": 10,
+      "hits": 10,
+      "picks": {
+       "timsort": 10
+      }
+     },
+     "nearly5": {
+      "n": 10,
+      "hits": 10,
+      "picks": {
+       "timsort": 10
+      }
+     },
+     "nearly10": {
+      "n": 10,
+      "hits": 8,
+      "picks": {
+       "timsort": 9,
+       "merge": 1
+      }
+     },
+     "random": {
+      "n": 10,
+      "hits": 10,
+      "picks": {
+       "merge": 10
+      }
+     },
+     "rev": {
+      "n": 10,
+      "hits": 0,
+      "picks": {
+       "merge": 10
+      }
+     },
+     "near_rev": {
+      "n": 10,
+      "hits": 10,
+      "picks": {
+       "merge": 10
+      }
+     },
+     "few": {
+      "n": 10,
+      "hits": 10,
+      "picks": {
+       "merge": 10
+      }
+     },
+     "saw": {
+      "n": 10,
+      "hits": 10,
+      "picks": {
+       "merge": 10
+      }
+     },
+     "organ": {
+      "n": 10,
+      "hits": 10,
+      "picks": {
+       "timsort": 10
+      }
+     },
+     "pipeorgan": {
+      "n": 10,
+      "hits": 10,
+      "picks": {
+       "timsort": 10
+      }
+     },
+     "blocks": {
+      "n": 10,
+      "hits": 10,
+      "picks": {
+       "merge": 10
+      }
+     },
+     "halfsorted": {
+      "n": 10,
+      "hits": 10,
+      "picks": {
+       "timsort": 10
+      }
+     },
+     "shuffled_runs": {
+      "n": 10,
+      "hits": 10,
+      "picks": {
+       "merge": 10
+      }
+     },
+     "rotated": {
+      "n": 10,
+      "hits": 10,
+      "picks": {
+       "timsort": 10
+      }
+     },
+     "ksorted": {
+      "n": 10,
+      "hits": 0,
+      "picks": {
+       "merge": 10
+      }
+     },
+     "alternating": {
+      "n": 10,
+      "hits": 10,
+      "picks": {
+       "merge": 10
+      }
+     }
+    }
+   },
+   "holdout": {
+    "cases": 540,
+    "hitRate": 0.8759259259259259,
+    "meanRatio": 1.3978089680294232,
+    "totalRatio": 1.0873605058837397,
+    "totalWithCost": 1.174437434125961,
+    "totalWithFastCost": 1.1091352133453936,
+    "perName": {
+     "sorted": {
+      "n": 30,
+      "hits": 30,
+      "picks": {
+       "timsort": 30
+      }
+     },
+     "nearly1": {
+      "n": 30,
+      "hits": 30,
+      "picks": {
+       "timsort": 30
+      }
+     },
+     "nearly2": {
+      "n": 30,
+      "hits": 30,
+      "picks": {
+       "timsort": 30
+      }
+     },
+     "nearly5": {
+      "n": 30,
+      "hits": 30,
+      "picks": {
+       "timsort": 30
+      }
+     },
+     "nearly10": {
+      "n": 30,
+      "hits": 23,
+      "picks": {
+       "timsort": 30
+      }
+     },
+     "random": {
+      "n": 30,
+      "hits": 30,
+      "picks": {
+       "merge": 30
+      }
+     },
+     "rev": {
+      "n": 30,
+      "hits": 0,
+      "picks": {
+       "merge": 30
+      }
+     },
+     "near_rev": {
+      "n": 30,
+      "hits": 30,
+      "picks": {
+       "merge": 30
+      }
+     },
+     "few": {
+      "n": 30,
+      "hits": 30,
+      "picks": {
+       "merge": 30
+      }
+     },
+     "saw": {
+      "n": 30,
+      "hits": 30,
+      "picks": {
+       "merge": 30
+      }
+     },
+     "organ": {
+      "n": 30,
+      "hits": 30,
+      "picks": {
+       "timsort": 30
+      }
+     },
+     "pipeorgan": {
+      "n": 30,
+      "hits": 30,
+      "picks": {
+       "timsort": 30
+      }
+     },
+     "blocks": {
+      "n": 30,
+      "hits": 30,
+      "picks": {
+       "merge": 30
+      }
+     },
+     "halfsorted": {
+      "n": 30,
+      "hits": 30,
+      "picks": {
+       "timsort": 30
+      }
+     },
+     "shuffled_runs": {
+      "n": 30,
+      "hits": 30,
+      "picks": {
+       "merge": 30
+      }
+     },
+     "rotated": {
+      "n": 30,
+      "hits": 30,
+      "picks": {
+       "timsort": 30
+      }
+     },
+     "ksorted": {
+      "n": 30,
+      "hits": 0,
+      "picks": {
+       "merge": 30
+      }
+     },
+     "alternating": {
+      "n": 30,
+      "hits": 30,
+      "picks": {
+       "merge": 30
+      }
+     }
+    }
+   }
+  },
+  "s=240 (3×80) v5": {
+   "design": {
+    "cases": 180,
+    "hitRate": 0.8777777777777778,
+    "meanRatio": 1.0681357770271047,
+    "totalRatio": 1.0958069349098392,
+    "totalWithCost": 2.2450367830487052,
+    "totalWithFastCost": 1.1677614691237868,
+    "perName": {
+     "sorted": {
+      "n": 10,
+      "hits": 10,
+      "picks": {
+       "insertion": 10
+      }
+     },
+     "nearly1": {
+      "n": 10,
+      "hits": 9,
+      "picks": {
+       "timsort": 9,
+       "insertion": 1
+      }
+     },
+     "nearly2": {
+      "n": 10,
+      "hits": 10,
+      "picks": {
+       "timsort": 10
+      }
+     },
+     "nearly5": {
+      "n": 10,
+      "hits": 10,
+      "picks": {
+       "timsort": 10
+      }
+     },
+     "nearly10": {
+      "n": 10,
+      "hits": 9,
+      "picks": {
+       "timsort": 10
+      }
+     },
+     "random": {
+      "n": 10,
+      "hits": 10,
+      "picks": {
+       "merge": 10
+      }
+     },
+     "rev": {
+      "n": 10,
+      "hits": 10,
+      "picks": {
+       "timsort": 10
+      }
+     },
+     "near_rev": {
+      "n": 10,
+      "hits": 0,
+      "picks": {
+       "timsort": 10
+      }
+     },
+     "few": {
+      "n": 10,
+      "hits": 10,
+      "picks": {
+       "merge": 10
+      }
+     },
+     "saw": {
+      "n": 10,
+      "hits": 10,
+      "picks": {
+       "merge": 10
+      }
+     },
+     "organ": {
+      "n": 10,
+      "hits": 10,
+      "picks": {
+       "timsort": 10
+      }
+     },
+     "pipeorgan": {
+      "n": 10,
+      "hits": 10,
+      "picks": {
+       "timsort": 10
+      }
+     },
+     "blocks": {
+      "n": 10,
+      "hits": 10,
+      "picks": {
+       "merge": 10
+      }
+     },
+     "halfsorted": {
+      "n": 10,
+      "hits": 10,
+      "picks": {
+       "timsort": 10
+      }
+     },
+     "shuffled_runs": {
+      "n": 10,
+      "hits": 10,
+      "picks": {
+       "merge": 10
+      }
+     },
+     "rotated": {
+      "n": 10,
+      "hits": 10,
+      "picks": {
+       "timsort": 10
+      }
+     },
+     "ksorted": {
+      "n": 10,
+      "hits": 10,
+      "picks": {
+       "insertion": 10
+      }
+     },
+     "alternating": {
+      "n": 10,
+      "hits": 0,
+      "picks": {
+       "timsort": 10
+      }
+     }
+    }
+   },
+   "holdout": {
+    "cases": 540,
+    "hitRate": 0.8629629629629629,
+    "meanRatio": 1.0810235211898125,
+    "totalRatio": 1.1078497576412982,
+    "totalWithCost": 2.2554132011439134,
+    "totalWithFastCost": 1.1792791929282849,
+    "perName": {
+     "sorted": {
+      "n": 30,
+      "hits": 30,
+      "picks": {
+       "insertion": 30
+      }
+     },
+     "nearly1": {
+      "n": 30,
+      "hits": 23,
+      "picks": {
+       "timsort": 23,
+       "insertion": 7
+      }
+     },
+     "nearly2": {
+      "n": 30,
+      "hits": 30,
+      "picks": {
+       "timsort": 30
+      }
+     },
+     "nearly5": {
+      "n": 30,
+      "hits": 30,
+      "picks": {
+       "timsort": 30
+      }
+     },
+     "nearly10": {
+      "n": 30,
+      "hits": 23,
+      "picks": {
+       "timsort": 30
+      }
+     },
+     "random": {
+      "n": 30,
+      "hits": 30,
+      "picks": {
+       "merge": 30
+      }
+     },
+     "rev": {
+      "n": 30,
+      "hits": 30,
+      "picks": {
+       "timsort": 30
+      }
+     },
+     "near_rev": {
+      "n": 30,
+      "hits": 0,
+      "picks": {
+       "timsort": 30
+      }
+     },
+     "few": {
+      "n": 30,
+      "hits": 30,
+      "picks": {
+       "merge": 30
+      }
+     },
+     "saw": {
+      "n": 30,
+      "hits": 30,
+      "picks": {
+       "merge": 30
+      }
+     },
+     "organ": {
+      "n": 30,
+      "hits": 30,
+      "picks": {
+       "timsort": 30
+      }
+     },
+     "pipeorgan": {
+      "n": 30,
+      "hits": 30,
+      "picks": {
+       "timsort": 30
+      }
+     },
+     "blocks": {
+      "n": 30,
+      "hits": 30,
+      "picks": {
+       "merge": 30
+      }
+     },
+     "halfsorted": {
+      "n": 30,
+      "hits": 30,
+      "picks": {
+       "timsort": 30
+      }
+     },
+     "shuffled_runs": {
+      "n": 30,
+      "hits": 30,
+      "picks": {
+       "merge": 30
+      }
+     },
+     "rotated": {
+      "n": 30,
+      "hits": 30,
+      "picks": {
+       "timsort": 30
+      }
+     },
+     "ksorted": {
+      "n": 30,
+      "hits": 30,
+      "picks": {
+       "insertion": 30
+      }
+     },
+     "alternating": {
+      "n": 30,
+      "hits": 0,
+      "picks": {
+       "timsort": 30
+      }
+     }
+    }
+   }
+  },
+  "s=240 (3×80) v6": {
+   "design": {
+    "cases": 180,
+    "hitRate": 0.9888888888888889,
+    "meanRatio": 1.0108775424843583,
+    "totalRatio": 1.010210242564213,
+    "totalWithCost": 2.1701300964443293,
+    "totalWithFastCost": 1.092854782519411,
+    "perName": {
+     "sorted": {
+      "n": 10,
+      "hits": 10,
+      "picks": {
+       "insertion": 10
+      }
+     },
+     "nearly1": {
+      "n": 10,
+      "hits": 9,
+      "picks": {
+       "timsort": 9,
+       "insertion": 1
+      }
+     },
+     "nearly2": {
+      "n": 10,
+      "hits": 10,
+      "picks": {
+       "timsort": 10
+      }
+     },
+     "nearly5": {
+      "n": 10,
+      "hits": 10,
+      "picks": {
+       "timsort": 10
+      }
+     },
+     "nearly10": {
+      "n": 10,
+      "hits": 9,
+      "picks": {
+       "timsort": 10
+      }
+     },
+     "random": {
+      "n": 10,
+      "hits": 10,
+      "picks": {
+       "merge": 10
+      }
+     },
+     "rev": {
+      "n": 10,
+      "hits": 10,
+      "picks": {
+       "timsort": 10
+      }
+     },
+     "near_rev": {
+      "n": 10,
+      "hits": 10,
+      "picks": {
+       "merge": 10
+      }
+     },
+     "few": {
+      "n": 10,
+      "hits": 10,
+      "picks": {
+       "merge": 10
+      }
+     },
+     "saw": {
+      "n": 10,
+      "hits": 10,
+      "picks": {
+       "merge": 10
+      }
+     },
+     "organ": {
+      "n": 10,
+      "hits": 10,
+      "picks": {
+       "timsort": 10
+      }
+     },
+     "pipeorgan": {
+      "n": 10,
+      "hits": 10,
+      "picks": {
+       "timsort": 10
+      }
+     },
+     "blocks": {
+      "n": 10,
+      "hits": 10,
+      "picks": {
+       "merge": 10
+      }
+     },
+     "halfsorted": {
+      "n": 10,
+      "hits": 10,
+      "picks": {
+       "timsort": 10
+      }
+     },
+     "shuffled_runs": {
+      "n": 10,
+      "hits": 10,
+      "picks": {
+       "merge": 10
+      }
+     },
+     "rotated": {
+      "n": 10,
+      "hits": 10,
+      "picks": {
+       "timsort": 10
+      }
+     },
+     "ksorted": {
+      "n": 10,
+      "hits": 10,
+      "picks": {
+       "insertion": 10
+      }
+     },
+     "alternating": {
+      "n": 10,
+      "hits": 10,
+      "picks": {
+       "merge": 10
+      }
+     }
+    }
+   },
+   "holdout": {
+    "cases": 540,
+    "hitRate": 0.975925925925926,
+    "meanRatio": 1.0212762752111761,
+    "totalRatio": 1.020651528205506,
+    "totalWithCost": 2.179051211667153,
+    "totalWithFastCost": 1.1029172034515244,
+    "perName": {
+     "sorted": {
+      "n": 30,
+      "hits": 30,
+      "picks": {
+       "insertion": 30
+      }
+     },
+     "nearly1": {
+      "n": 30,
+      "hits": 24,
+      "picks": {
+       "timsort": 24,
+       "insertion": 6
+      }
+     },
+     "nearly2": {
+      "n": 30,
+      "hits": 30,
+      "picks": {
+       "timsort": 30
+      }
+     },
+     "nearly5": {
+      "n": 30,
+      "hits": 30,
+      "picks": {
+       "timsort": 30
+      }
+     },
+     "nearly10": {
+      "n": 30,
+      "hits": 23,
+      "picks": {
+       "timsort": 30
+      }
+     },
+     "random": {
+      "n": 30,
+      "hits": 30,
+      "picks": {
+       "merge": 30
+      }
+     },
+     "rev": {
+      "n": 30,
+      "hits": 30,
+      "picks": {
+       "timsort": 30
+      }
+     },
+     "near_rev": {
+      "n": 30,
+      "hits": 30,
+      "picks": {
+       "merge": 30
+      }
+     },
+     "few": {
+      "n": 30,
+      "hits": 30,
+      "picks": {
+       "merge": 30
+      }
+     },
+     "saw": {
+      "n": 30,
+      "hits": 30,
+      "picks": {
+       "merge": 30
+      }
+     },
+     "organ": {
+      "n": 30,
+      "hits": 30,
+      "picks": {
+       "timsort": 30
+      }
+     },
+     "pipeorgan": {
+      "n": 30,
+      "hits": 30,
+      "picks": {
+       "timsort": 30
+      }
+     },
+     "blocks": {
+      "n": 30,
+      "hits": 30,
+      "picks": {
+       "merge": 30
+      }
+     },
+     "halfsorted": {
+      "n": 30,
+      "hits": 30,
+      "picks": {
+       "timsort": 30
+      }
+     },
+     "shuffled_runs": {
+      "n": 30,
+      "hits": 30,
+      "picks": {
+       "merge": 30
+      }
+     },
+     "rotated": {
+      "n": 30,
+      "hits": 30,
+      "picks": {
+       "timsort": 30
+      }
+     },
+     "ksorted": {
+      "n": 30,
+      "hits": 30,
+      "picks": {
+       "insertion": 30
+      }
+     },
+     "alternating": {
+      "n": 30,
+      "hits": 30,
+      "picks": {
+       "merge": 30
+      }
+     }
+    }
+   }
+  },
+  "s=999 (3×333) v5": {
+   "design": {
+    "cases": 180,
+    "hitRate": 0.8722222222222222,
+    "meanRatio": 1.1125319062797456,
+    "totalRatio": 1.073595924435311,
+    "totalWithCost": 20.934750219454596,
+    "totalWithFastCost": 1.4596769353581485,
+    "perName": {
+     "sorted": {
+      "n": 10,
+      "hits": 10,
+      "picks": {
+       "insertion": 10
+      }
+     },
+     "nearly1": {
+      "n": 10,
+      "hits": 8,
+      "picks": {
+       "timsort": 8,
+       "insertion": 2
+      }
+     },
+     "nearly2": {
+      "n": 10,
+      "hits": 10,
+      "picks": {
+       "timsort": 10
+      }
+     },
+     "nearly5": {
+      "n": 10,
+      "hits": 10,
+      "picks": {
+       "timsort": 10
+      }
+     },
+     "nearly10": {
+      "n": 10,
+      "hits": 9,
+      "picks": {
+       "timsort": 10
+      }
+     },
+     "random": {
+      "n": 10,
+      "hits": 10,
+      "picks": {
+       "merge": 10
+      }
+     },
+     "rev": {
+      "n": 10,
+      "hits": 10,
+      "picks": {
+       "timsort": 10
+      }
+     },
+     "near_rev": {
+      "n": 10,
+      "hits": 0,
+      "picks": {
+       "timsort": 10
+      }
+     },
+     "few": {
+      "n": 10,
+      "hits": 10,
+      "picks": {
+       "merge": 10
+      }
+     },
+     "saw": {
+      "n": 10,
+      "hits": 10,
+      "picks": {
+       "merge": 10
+      }
+     },
+     "organ": {
+      "n": 10,
+      "hits": 10,
+      "picks": {
+       "timsort": 10
+      }
+     },
+     "pipeorgan": {
+      "n": 10,
+      "hits": 10,
+      "picks": {
+       "timsort": 10
+      }
+     },
+     "blocks": {
+      "n": 10,
+      "hits": 10,
+      "picks": {
+       "merge": 10
+      }
+     },
+     "halfsorted": {
+      "n": 10,
+      "hits": 10,
+      "picks": {
+       "timsort": 10
+      }
+     },
+     "shuffled_runs": {
+      "n": 10,
+      "hits": 10,
+      "picks": {
+       "merge": 10
+      }
+     },
+     "rotated": {
+      "n": 10,
+      "hits": 10,
+      "picks": {
+       "timsort": 10
+      }
+     },
+     "ksorted": {
+      "n": 10,
+      "hits": 0,
+      "picks": {
+       "timsort": 10
+      }
+     },
+     "alternating": {
+      "n": 10,
+      "hits": 10,
+      "picks": {
+       "merge": 10
+      }
+     }
+    }
+   },
+   "holdout": {
+    "cases": 540,
+    "hitRate": 0.8685185185185185,
+    "meanRatio": 1.1063972236494661,
+    "totalRatio": 1.0668146348686658,
+    "totalWithCost": 20.899169887074965,
+    "totalWithFastCost": 1.4517631904668815,
+    "perName": {
+     "sorted": {
+      "n": 30,
+      "hits": 30,
+      "picks": {
+       "insertion": 30
+      }
+     },
+     "nearly1": {
+      "n": 30,
+      "hits": 26,
+      "picks": {
+       "timsort": 26,
+       "insertion": 4
+      }
+     },
+     "nearly2": {
+      "n": 30,
+      "hits": 30,
+      "picks": {
+       "timsort": 30
+      }
+     },
+     "nearly5": {
+      "n": 30,
+      "hits": 30,
+      "picks": {
+       "timsort": 30
+      }
+     },
+     "nearly10": {
+      "n": 30,
+      "hits": 23,
+      "picks": {
+       "timsort": 30
+      }
+     },
+     "random": {
+      "n": 30,
+      "hits": 30,
+      "picks": {
+       "merge": 30
+      }
+     },
+     "rev": {
+      "n": 30,
+      "hits": 30,
+      "picks": {
+       "timsort": 30
+      }
+     },
+     "near_rev": {
+      "n": 30,
+      "hits": 0,
+      "picks": {
+       "timsort": 30
+      }
+     },
+     "few": {
+      "n": 30,
+      "hits": 30,
+      "picks": {
+       "merge": 30
+      }
+     },
+     "saw": {
+      "n": 30,
+      "hits": 30,
+      "picks": {
+       "merge": 30
+      }
+     },
+     "organ": {
+      "n": 30,
+      "hits": 30,
+      "picks": {
+       "timsort": 30
+      }
+     },
+     "pipeorgan": {
+      "n": 30,
+      "hits": 30,
+      "picks": {
+       "timsort": 30
+      }
+     },
+     "blocks": {
+      "n": 30,
+      "hits": 30,
+      "picks": {
+       "merge": 30
+      }
+     },
+     "halfsorted": {
+      "n": 30,
+      "hits": 30,
+      "picks": {
+       "timsort": 30
+      }
+     },
+     "shuffled_runs": {
+      "n": 30,
+      "hits": 30,
+      "picks": {
+       "merge": 30
+      }
+     },
+     "rotated": {
+      "n": 30,
+      "hits": 30,
+      "picks": {
+       "timsort": 30
+      }
+     },
+     "ksorted": {
+      "n": 30,
+      "hits": 0,
+      "picks": {
+       "timsort": 30
+      }
+     },
+     "alternating": {
+      "n": 30,
+      "hits": 30,
+      "picks": {
+       "merge": 30
+      }
+     }
+    }
+   }
+  },
+  "s=999 (3×333) v6": {
+   "design": {
+    "cases": 180,
+    "hitRate": 0.9333333333333333,
+    "meanRatio": 1.1053605482218507,
+    "totalRatio": 1.045904152934184,
+    "totalWithCost": 20.916128755855134,
+    "totalWithFastCost": 1.441055471758688,
+    "perName": {
+     "sorted": {
+      "n": 10,
+      "hits": 10,
+      "picks": {
+       "insertion": 10
+      }
+     },
+     "nearly1": {
+      "n": 10,
+      "hits": 9,
+      "picks": {
+       "timsort": 9,
+       "insertion": 1
+      }
+     },
+     "nearly2": {
+      "n": 10,
+      "hits": 10,
+      "picks": {
+       "timsort": 10
+      }
+     },
+     "nearly5": {
+      "n": 10,
+      "hits": 10,
+      "picks": {
+       "timsort": 10
+      }
+     },
+     "nearly10": {
+      "n": 10,
+      "hits": 9,
+      "picks": {
+       "timsort": 10
+      }
+     },
+     "random": {
+      "n": 10,
+      "hits": 10,
+      "picks": {
+       "merge": 10
+      }
+     },
+     "rev": {
+      "n": 10,
+      "hits": 10,
+      "picks": {
+       "timsort": 10
+      }
+     },
+     "near_rev": {
+      "n": 10,
+      "hits": 10,
+      "picks": {
+       "merge": 10
+      }
+     },
+     "few": {
+      "n": 10,
+      "hits": 10,
+      "picks": {
+       "merge": 10
+      }
+     },
+     "saw": {
+      "n": 10,
+      "hits": 10,
+      "picks": {
+       "merge": 10
+      }
+     },
+     "organ": {
+      "n": 10,
+      "hits": 10,
+      "picks": {
+       "timsort": 10
+      }
+     },
+     "pipeorgan": {
+      "n": 10,
+      "hits": 10,
+      "picks": {
+       "timsort": 10
+      }
+     },
+     "blocks": {
+      "n": 10,
+      "hits": 10,
+      "picks": {
+       "merge": 10
+      }
+     },
+     "halfsorted": {
+      "n": 10,
+      "hits": 10,
+      "picks": {
+       "timsort": 10
+      }
+     },
+     "shuffled_runs": {
+      "n": 10,
+      "hits": 10,
+      "picks": {
+       "merge": 10
+      }
+     },
+     "rotated": {
+      "n": 10,
+      "hits": 10,
+      "picks": {
+       "timsort": 10
+      }
+     },
+     "ksorted": {
+      "n": 10,
+      "hits": 0,
+      "picks": {
+       "merge": 10
+      }
+     },
+     "alternating": {
+      "n": 10,
+      "hits": 10,
+      "picks": {
+       "merge": 10
+      }
+     }
+    }
+   },
+   "holdout": {
+    "cases": 540,
+    "hitRate": 0.9296296296296296,
+    "meanRatio": 1.101162998238587,
+    "totalRatio": 1.0420593837935468,
+    "totalWithCost": 20.88336396850333,
+    "totalWithFastCost": 1.4359572718952416,
+    "perName": {
+     "sorted": {
+      "n": 30,
+      "hits": 30,
+      "picks": {
+       "insertion": 30
+      }
+     },
+     "nearly1": {
+      "n": 30,
+      "hits": 29,
+      "picks": {
+       "timsort": 29,
+       "insertion": 1
+      }
+     },
+     "nearly2": {
+      "n": 30,
+      "hits": 30,
+      "picks": {
+       "timsort": 30
+      }
+     },
+     "nearly5": {
+      "n": 30,
+      "hits": 30,
+      "picks": {
+       "timsort": 30
+      }
+     },
+     "nearly10": {
+      "n": 30,
+      "hits": 23,
+      "picks": {
+       "timsort": 30
+      }
+     },
+     "random": {
+      "n": 30,
+      "hits": 30,
+      "picks": {
+       "merge": 30
+      }
+     },
+     "rev": {
+      "n": 30,
+      "hits": 30,
+      "picks": {
+       "timsort": 30
+      }
+     },
+     "near_rev": {
+      "n": 30,
+      "hits": 30,
+      "picks": {
+       "merge": 30
+      }
+     },
+     "few": {
+      "n": 30,
+      "hits": 30,
+      "picks": {
+       "merge": 30
+      }
+     },
+     "saw": {
+      "n": 30,
+      "hits": 30,
+      "picks": {
+       "merge": 30
+      }
+     },
+     "organ": {
+      "n": 30,
+      "hits": 30,
+      "picks": {
+       "timsort": 30
+      }
+     },
+     "pipeorgan": {
+      "n": 30,
+      "hits": 30,
+      "picks": {
+       "timsort": 30
+      }
+     },
+     "blocks": {
+      "n": 30,
+      "hits": 30,
+      "picks": {
+       "merge": 30
+      }
+     },
+     "halfsorted": {
+      "n": 30,
+      "hits": 30,
+      "picks": {
+       "timsort": 30
+      }
+     },
+     "shuffled_runs": {
+      "n": 30,
+      "hits": 30,
+      "picks": {
+       "merge": 30
+      }
+     },
+     "rotated": {
+      "n": 30,
+      "hits": 30,
+      "picks": {
+       "timsort": 30
+      }
+     },
+     "ksorted": {
+      "n": 30,
+      "hits": 0,
+      "picks": {
+       "merge": 30
+      }
+     },
+     "alternating": {
+      "n": 30,
+      "hits": 30,
+      "picks": {
+       "merge": 30
+      }
+     }
+    }
+   }
+  },
+  "s=240 (5×48) v5": {
+   "design": {
+    "cases": 180,
+    "hitRate": 0.8777777777777778,
+    "meanRatio": 8.503074682896623,
+    "totalRatio": 12.25592455100385,
+    "totalWithCost": 13.27187640548557,
+    "totalWithFastCost": 12.315328957738902,
+    "perName": {
+     "sorted": {
+      "n": 10,
+      "hits": 10,
+      "picks": {
+       "insertion": 10
+      }
+     },
+     "nearly1": {
+      "n": 10,
+      "hits": 9,
+      "picks": {
+       "timsort": 9,
+       "insertion": 1
+      }
+     },
+     "nearly2": {
+      "n": 10,
+      "hits": 10,
+      "picks": {
+       "timsort": 10
+      }
+     },
+     "nearly5": {
+      "n": 10,
+      "hits": 10,
+      "picks": {
+       "timsort": 10
+      }
+     },
+     "nearly10": {
+      "n": 10,
+      "hits": 9,
+      "picks": {
+       "timsort": 10
+      }
+     },
+     "random": {
+      "n": 10,
+      "hits": 10,
+      "picks": {
+       "merge": 10
+      }
+     },
+     "rev": {
+      "n": 10,
+      "hits": 10,
+      "picks": {
+       "timsort": 10
+      }
+     },
+     "near_rev": {
+      "n": 10,
+      "hits": 0,
+      "picks": {
+       "timsort": 10
+      }
+     },
+     "few": {
+      "n": 10,
+      "hits": 10,
+      "picks": {
+       "merge": 10
+      }
+     },
+     "saw": {
+      "n": 10,
+      "hits": 10,
+      "picks": {
+       "merge": 10
+      }
+     },
+     "organ": {
+      "n": 10,
+      "hits": 10,
+      "picks": {
+       "timsort": 10
+      }
+     },
+     "pipeorgan": {
+      "n": 10,
+      "hits": 10,
+      "picks": {
+       "timsort": 10
+      }
+     },
+     "blocks": {
+      "n": 10,
+      "hits": 10,
+      "picks": {
+       "merge": 10
+      }
+     },
+     "halfsorted": {
+      "n": 10,
+      "hits": 10,
+      "picks": {
+       "timsort": 10
+      }
+     },
+     "shuffled_runs": {
+      "n": 10,
+      "hits": 10,
+      "picks": {
+       "merge": 10
+      }
+     },
+     "rotated": {
+      "n": 10,
+      "hits": 10,
+      "picks": {
+       "timsort": 10
+      }
+     },
+     "ksorted": {
+      "n": 10,
+      "hits": 10,
+      "picks": {
+       "insertion": 10
+      }
+     },
+     "alternating": {
+      "n": 10,
+      "hits": 0,
+      "picks": {
+       "insertion": 10
+      }
+     }
+    }
+   },
+   "holdout": {
+    "cases": 540,
+    "hitRate": 0.85,
+    "meanRatio": 8.5481947057285,
+    "totalRatio": 12.284836021063326,
+    "totalWithCost": 13.299314726476338,
+    "totalWithFastCost": 12.343898932038059,
+    "perName": {
+     "sorted": {
+      "n": 30,
+      "hits": 30,
+      "picks": {
+       "insertion": 30
+      }
+     },
+     "nearly1": {
+      "n": 30,
+      "hits": 17,
+      "picks": {
+       "timsort": 17,
+       "insertion": 13
+      }
+     },
+     "nearly2": {
+      "n": 30,
+      "hits": 29,
+      "picks": {
+       "timsort": 29,
+       "insertion": 1
+      }
+     },
+     "nearly5": {
+      "n": 30,
+      "hits": 30,
+      "picks": {
+       "timsort": 30
+      }
+     },
+     "nearly10": {
+      "n": 30,
+      "hits": 23,
+      "picks": {
+       "timsort": 30
+      }
+     },
+     "random": {
+      "n": 30,
+      "hits": 30,
+      "picks": {
+       "merge": 30
+      }
+     },
+     "rev": {
+      "n": 30,
+      "hits": 30,
+      "picks": {
+       "timsort": 30
+      }
+     },
+     "near_rev": {
+      "n": 30,
+      "hits": 0,
+      "picks": {
+       "timsort": 30
+      }
+     },
+     "few": {
+      "n": 30,
+      "hits": 30,
+      "picks": {
+       "merge": 30
+      }
+     },
+     "saw": {
+      "n": 30,
+      "hits": 30,
+      "picks": {
+       "merge": 30
+      }
+     },
+     "organ": {
+      "n": 30,
+      "hits": 30,
+      "picks": {
+       "timsort": 30
+      }
+     },
+     "pipeorgan": {
+      "n": 30,
+      "hits": 30,
+      "picks": {
+       "timsort": 30
+      }
+     },
+     "blocks": {
+      "n": 30,
+      "hits": 30,
+      "picks": {
+       "merge": 30
+      }
+     },
+     "halfsorted": {
+      "n": 30,
+      "hits": 30,
+      "picks": {
+       "timsort": 30
+      }
+     },
+     "shuffled_runs": {
+      "n": 30,
+      "hits": 30,
+      "picks": {
+       "merge": 30
+      }
+     },
+     "rotated": {
+      "n": 30,
+      "hits": 30,
+      "picks": {
+       "timsort": 30
+      }
+     },
+     "ksorted": {
+      "n": 30,
+      "hits": 30,
+      "picks": {
+       "insertion": 30
+      }
+     },
+     "alternating": {
+      "n": 30,
+      "hits": 0,
+      "picks": {
+       "insertion": 30
+      }
+     }
+    }
+   }
+  },
+  "s=240 (5×48) v6": {
+   "design": {
+    "cases": 180,
+    "hitRate": 0.9944444444444445,
+    "meanRatio": 1.0000929324060368,
+    "totalRatio": 1.0001491351247385,
+    "totalWithCost": 2.0282487234033324,
+    "totalWithFastCost": 1.0717012756566646,
+    "perName": {
+     "sorted": {
+      "n": 10,
+      "hits": 10,
+      "picks": {
+       "insertion": 10
+      }
+     },
+     "nearly1": {
+      "n": 10,
+      "hits": 10,
+      "picks": {
+       "timsort": 10
+      }
+     },
+     "nearly2": {
+      "n": 10,
+      "hits": 10,
+      "picks": {
+       "timsort": 10
+      }
+     },
+     "nearly5": {
+      "n": 10,
+      "hits": 10,
+      "picks": {
+       "timsort": 10
+      }
+     },
+     "nearly10": {
+      "n": 10,
+      "hits": 9,
+      "picks": {
+       "timsort": 10
+      }
+     },
+     "random": {
+      "n": 10,
+      "hits": 10,
+      "picks": {
+       "merge": 10
+      }
+     },
+     "rev": {
+      "n": 10,
+      "hits": 10,
+      "picks": {
+       "timsort": 10
+      }
+     },
+     "near_rev": {
+      "n": 10,
+      "hits": 10,
+      "picks": {
+       "merge": 10
+      }
+     },
+     "few": {
+      "n": 10,
+      "hits": 10,
+      "picks": {
+       "merge": 10
+      }
+     },
+     "saw": {
+      "n": 10,
+      "hits": 10,
+      "picks": {
+       "merge": 10
+      }
+     },
+     "organ": {
+      "n": 10,
+      "hits": 10,
+      "picks": {
+       "timsort": 10
+      }
+     },
+     "pipeorgan": {
+      "n": 10,
+      "hits": 10,
+      "picks": {
+       "timsort": 10
+      }
+     },
+     "blocks": {
+      "n": 10,
+      "hits": 10,
+      "picks": {
+       "merge": 10
+      }
+     },
+     "halfsorted": {
+      "n": 10,
+      "hits": 10,
+      "picks": {
+       "timsort": 10
+      }
+     },
+     "shuffled_runs": {
+      "n": 10,
+      "hits": 10,
+      "picks": {
+       "merge": 10
+      }
+     },
+     "rotated": {
+      "n": 10,
+      "hits": 10,
+      "picks": {
+       "timsort": 10
+      }
+     },
+     "ksorted": {
+      "n": 10,
+      "hits": 10,
+      "picks": {
+       "insertion": 10
+      }
+     },
+     "alternating": {
+      "n": 10,
+      "hits": 10,
+      "picks": {
+       "merge": 10
+      }
+     }
+    }
+   },
+   "holdout": {
+    "cases": 540,
+    "hitRate": 0.9592592592592593,
+    "meanRatio": 1.0576058360535385,
+    "totalRatio": 1.0579105496358046,
+    "totalWithCost": 2.0852741373881627,
+    "totalWithFastCost": 1.1298583429498825,
+    "perName": {
+     "sorted": {
+      "n": 30,
+      "hits": 30,
+      "picks": {
+       "insertion": 30
+      }
+     },
+     "nearly1": {
+      "n": 30,
+      "hits": 17,
+      "picks": {
+       "timsort": 17,
+       "insertion": 13
+      }
+     },
+     "nearly2": {
+      "n": 30,
+      "hits": 29,
+      "picks": {
+       "timsort": 29,
+       "insertion": 1
+      }
+     },
+     "nearly5": {
+      "n": 30,
+      "hits": 30,
+      "picks": {
+       "timsort": 30
+      }
+     },
+     "nearly10": {
+      "n": 30,
+      "hits": 23,
+      "picks": {
+       "timsort": 30
+      }
+     },
+     "random": {
+      "n": 30,
+      "hits": 30,
+      "picks": {
+       "merge": 30
+      }
+     },
+     "rev": {
+      "n": 30,
+      "hits": 30,
+      "picks": {
+       "timsort": 30
+      }
+     },
+     "near_rev": {
+      "n": 30,
+      "hits": 29,
+      "picks": {
+       "merge": 29,
+       "timsort": 1
+      }
+     },
+     "few": {
+      "n": 30,
+      "hits": 30,
+      "picks": {
+       "merge": 30
+      }
+     },
+     "saw": {
+      "n": 30,
+      "hits": 30,
+      "picks": {
+       "merge": 30
+      }
+     },
+     "organ": {
+      "n": 30,
+      "hits": 30,
+      "picks": {
+       "timsort": 30
+      }
+     },
+     "pipeorgan": {
+      "n": 30,
+      "hits": 30,
+      "picks": {
+       "timsort": 30
+      }
+     },
+     "blocks": {
+      "n": 30,
+      "hits": 30,
+      "picks": {
+       "merge": 30
+      }
+     },
+     "halfsorted": {
+      "n": 30,
+      "hits": 30,
+      "picks": {
+       "timsort": 30
+      }
+     },
+     "shuffled_runs": {
+      "n": 30,
+      "hits": 30,
+      "picks": {
+       "merge": 30
+      }
+     },
+     "rotated": {
+      "n": 30,
+      "hits": 30,
+      "picks": {
+       "timsort": 30
+      }
+     },
+     "ksorted": {
+      "n": 30,
+      "hits": 30,
+      "picks": {
+       "insertion": 30
+      }
+     },
+     "alternating": {
+      "n": 30,
+      "hits": 30,
+      "picks": {
+       "merge": 30
+      }
+     }
+    }
+   }
+  },
+  "s=240 (10×24) v5": {
+   "design": {
+    "cases": 180,
+    "hitRate": 0.8777777777777778,
+    "meanRatio": 8.503074682896623,
+    "totalRatio": 12.25592455100385,
+    "totalWithCost": 13.21564975191146,
+    "totalWithFastCost": 12.307589477459446,
+    "perName": {
+     "sorted": {
+      "n": 10,
+      "hits": 10,
+      "picks": {
+       "insertion": 10
+      }
+     },
+     "nearly1": {
+      "n": 10,
+      "hits": 9,
+      "picks": {
+       "timsort": 9,
+       "insertion": 1
+      }
+     },
+     "nearly2": {
+      "n": 10,
+      "hits": 10,
+      "picks": {
+       "timsort": 10
+      }
+     },
+     "nearly5": {
+      "n": 10,
+      "hits": 10,
+      "picks": {
+       "timsort": 10
+      }
+     },
+     "nearly10": {
+      "n": 10,
+      "hits": 9,
+      "picks": {
+       "timsort": 10
+      }
+     },
+     "random": {
+      "n": 10,
+      "hits": 10,
+      "picks": {
+       "merge": 10
+      }
+     },
+     "rev": {
+      "n": 10,
+      "hits": 10,
+      "picks": {
+       "timsort": 10
+      }
+     },
+     "near_rev": {
+      "n": 10,
+      "hits": 0,
+      "picks": {
+       "timsort": 10
+      }
+     },
+     "few": {
+      "n": 10,
+      "hits": 10,
+      "picks": {
+       "merge": 10
+      }
+     },
+     "saw": {
+      "n": 10,
+      "hits": 10,
+      "picks": {
+       "merge": 10
+      }
+     },
+     "organ": {
+      "n": 10,
+      "hits": 10,
+      "picks": {
+       "timsort": 10
+      }
+     },
+     "pipeorgan": {
+      "n": 10,
+      "hits": 10,
+      "picks": {
+       "timsort": 10
+      }
+     },
+     "blocks": {
+      "n": 10,
+      "hits": 10,
+      "picks": {
+       "merge": 10
+      }
+     },
+     "halfsorted": {
+      "n": 10,
+      "hits": 10,
+      "picks": {
+       "timsort": 10
+      }
+     },
+     "shuffled_runs": {
+      "n": 10,
+      "hits": 10,
+      "picks": {
+       "merge": 10
+      }
+     },
+     "rotated": {
+      "n": 10,
+      "hits": 10,
+      "picks": {
+       "timsort": 10
+      }
+     },
+     "ksorted": {
+      "n": 10,
+      "hits": 10,
+      "picks": {
+       "insertion": 10
+      }
+     },
+     "alternating": {
+      "n": 10,
+      "hits": 0,
+      "picks": {
+       "insertion": 10
+      }
+     }
+    }
+   },
+   "holdout": {
+    "cases": 540,
+    "hitRate": 0.85,
+    "meanRatio": 8.5481947057285,
+    "totalRatio": 12.284836021063326,
+    "totalWithCost": 13.243169602594786,
+    "totalWithFastCost": 12.336210265510623,
+    "perName": {
+     "sorted": {
+      "n": 30,
+      "hits": 30,
+      "picks": {
+       "insertion": 30
+      }
+     },
+     "nearly1": {
+      "n": 30,
+      "hits": 17,
+      "picks": {
+       "timsort": 17,
+       "insertion": 13
+      }
+     },
+     "nearly2": {
+      "n": 30,
+      "hits": 29,
+      "picks": {
+       "timsort": 29,
+       "insertion": 1
+      }
+     },
+     "nearly5": {
+      "n": 30,
+      "hits": 30,
+      "picks": {
+       "timsort": 30
+      }
+     },
+     "nearly10": {
+      "n": 30,
+      "hits": 23,
+      "picks": {
+       "timsort": 30
+      }
+     },
+     "random": {
+      "n": 30,
+      "hits": 30,
+      "picks": {
+       "merge": 30
+      }
+     },
+     "rev": {
+      "n": 30,
+      "hits": 30,
+      "picks": {
+       "timsort": 30
+      }
+     },
+     "near_rev": {
+      "n": 30,
+      "hits": 0,
+      "picks": {
+       "timsort": 30
+      }
+     },
+     "few": {
+      "n": 30,
+      "hits": 30,
+      "picks": {
+       "merge": 30
+      }
+     },
+     "saw": {
+      "n": 30,
+      "hits": 30,
+      "picks": {
+       "merge": 30
+      }
+     },
+     "organ": {
+      "n": 30,
+      "hits": 30,
+      "picks": {
+       "timsort": 30
+      }
+     },
+     "pipeorgan": {
+      "n": 30,
+      "hits": 30,
+      "picks": {
+       "timsort": 30
+      }
+     },
+     "blocks": {
+      "n": 30,
+      "hits": 30,
+      "picks": {
+       "merge": 30
+      }
+     },
+     "halfsorted": {
+      "n": 30,
+      "hits": 30,
+      "picks": {
+       "timsort": 30
+      }
+     },
+     "shuffled_runs": {
+      "n": 30,
+      "hits": 30,
+      "picks": {
+       "merge": 30
+      }
+     },
+     "rotated": {
+      "n": 30,
+      "hits": 30,
+      "picks": {
+       "timsort": 30
+      }
+     },
+     "ksorted": {
+      "n": 30,
+      "hits": 30,
+      "picks": {
+       "insertion": 30
+      }
+     },
+     "alternating": {
+      "n": 30,
+      "hits": 0,
+      "picks": {
+       "insertion": 30
+      }
+     }
+    }
+   }
+  },
+  "s=240 (10×24) v6": {
+   "design": {
+    "cases": 180,
+    "hitRate": 0.9944444444444445,
+    "meanRatio": 1.0000929324060368,
+    "totalRatio": 1.0001491351247385,
+    "totalWithCost": 1.972022069829223,
+    "totalWithFastCost": 1.063961795377209,
+    "perName": {
+     "sorted": {
+      "n": 10,
+      "hits": 10,
+      "picks": {
+       "insertion": 10
+      }
+     },
+     "nearly1": {
+      "n": 10,
+      "hits": 10,
+      "picks": {
+       "timsort": 10
+      }
+     },
+     "nearly2": {
+      "n": 10,
+      "hits": 10,
+      "picks": {
+       "timsort": 10
+      }
+     },
+     "nearly5": {
+      "n": 10,
+      "hits": 10,
+      "picks": {
+       "timsort": 10
+      }
+     },
+     "nearly10": {
+      "n": 10,
+      "hits": 9,
+      "picks": {
+       "timsort": 10
+      }
+     },
+     "random": {
+      "n": 10,
+      "hits": 10,
+      "picks": {
+       "merge": 10
+      }
+     },
+     "rev": {
+      "n": 10,
+      "hits": 10,
+      "picks": {
+       "timsort": 10
+      }
+     },
+     "near_rev": {
+      "n": 10,
+      "hits": 10,
+      "picks": {
+       "merge": 10
+      }
+     },
+     "few": {
+      "n": 10,
+      "hits": 10,
+      "picks": {
+       "merge": 10
+      }
+     },
+     "saw": {
+      "n": 10,
+      "hits": 10,
+      "picks": {
+       "merge": 10
+      }
+     },
+     "organ": {
+      "n": 10,
+      "hits": 10,
+      "picks": {
+       "timsort": 10
+      }
+     },
+     "pipeorgan": {
+      "n": 10,
+      "hits": 10,
+      "picks": {
+       "timsort": 10
+      }
+     },
+     "blocks": {
+      "n": 10,
+      "hits": 10,
+      "picks": {
+       "merge": 10
+      }
+     },
+     "halfsorted": {
+      "n": 10,
+      "hits": 10,
+      "picks": {
+       "timsort": 10
+      }
+     },
+     "shuffled_runs": {
+      "n": 10,
+      "hits": 10,
+      "picks": {
+       "merge": 10
+      }
+     },
+     "rotated": {
+      "n": 10,
+      "hits": 10,
+      "picks": {
+       "timsort": 10
+      }
+     },
+     "ksorted": {
+      "n": 10,
+      "hits": 10,
+      "picks": {
+       "insertion": 10
+      }
+     },
+     "alternating": {
+      "n": 10,
+      "hits": 10,
+      "picks": {
+       "merge": 10
+      }
+     }
+    }
+   },
+   "holdout": {
+    "cases": 540,
+    "hitRate": 0.9592592592592593,
+    "meanRatio": 1.0576058360535385,
+    "totalRatio": 1.0579105496358046,
+    "totalWithCost": 2.029129013506611,
+    "totalWithFastCost": 1.1221696764224476,
+    "perName": {
+     "sorted": {
+      "n": 30,
+      "hits": 30,
+      "picks": {
+       "insertion": 30
+      }
+     },
+     "nearly1": {
+      "n": 30,
+      "hits": 17,
+      "picks": {
+       "timsort": 17,
+       "insertion": 13
+      }
+     },
+     "nearly2": {
+      "n": 30,
+      "hits": 29,
+      "picks": {
+       "timsort": 29,
+       "insertion": 1
+      }
+     },
+     "nearly5": {
+      "n": 30,
+      "hits": 30,
+      "picks": {
+       "timsort": 30
+      }
+     },
+     "nearly10": {
+      "n": 30,
+      "hits": 23,
+      "picks": {
+       "timsort": 30
+      }
+     },
+     "random": {
+      "n": 30,
+      "hits": 30,
+      "picks": {
+       "merge": 30
+      }
+     },
+     "rev": {
+      "n": 30,
+      "hits": 30,
+      "picks": {
+       "timsort": 30
+      }
+     },
+     "near_rev": {
+      "n": 30,
+      "hits": 29,
+      "picks": {
+       "merge": 29,
+       "timsort": 1
+      }
+     },
+     "few": {
+      "n": 30,
+      "hits": 30,
+      "picks": {
+       "merge": 30
+      }
+     },
+     "saw": {
+      "n": 30,
+      "hits": 30,
+      "picks": {
+       "merge": 30
+      }
+     },
+     "organ": {
+      "n": 30,
+      "hits": 30,
+      "picks": {
+       "timsort": 30
+      }
+     },
+     "pipeorgan": {
+      "n": 30,
+      "hits": 30,
+      "picks": {
+       "timsort": 30
+      }
+     },
+     "blocks": {
+      "n": 30,
+      "hits": 30,
+      "picks": {
+       "merge": 30
+      }
+     },
+     "halfsorted": {
+      "n": 30,
+      "hits": 30,
+      "picks": {
+       "timsort": 30
+      }
+     },
+     "shuffled_runs": {
+      "n": 30,
+      "hits": 30,
+      "picks": {
+       "merge": 30
+      }
+     },
+     "rotated": {
+      "n": 30,
+      "hits": 30,
+      "picks": {
+       "timsort": 30
+      }
+     },
+     "ksorted": {
+      "n": 30,
+      "hits": 30,
+      "picks": {
+       "insertion": 30
+      }
+     },
+     "alternating": {
+      "n": 30,
+      "hits": 30,
+      "picks": {
+       "merge": 30
+      }
+     }
+    }
+   }
+  }
+ },
+ "runStd": {
+  "sorted": {
+   "avgRun": 240,
+   "runStd": 0,
+   "cv": 0,
+   "maxRun": 240,
+   "winners": "insertion/timsort"
+  },
+  "nearly1": {
+   "avgRun": 70.22857142857143,
+   "runStd": 45.215422550440294,
+   "cv": 0.6438322983179049,
+   "maxRun": 134.7,
+   "winners": "timsort"
+  },
+  "nearly2": {
+   "avgRun": 37.01038961038961,
+   "runStd": 33.0942208802859,
+   "cv": 0.8941873141209961,
+   "maxRun": 100.3,
+   "winners": "timsort"
+  },
+  "nearly5": {
+   "avgRun": 17.673669467787114,
+   "runStd": 14.14839312561738,
+   "cv": 0.8005351209835019,
+   "maxRun": 50.4,
+   "winners": "timsort"
+  },
+  "nearly10": {
+   "avgRun": 10.124783622174926,
+   "runStd": 7.885838663571033,
+   "cv": 0.7788649079176133,
+   "maxRun": 31.2,
+   "winners": "timsort/merge"
+  },
+  "random": {
+   "avgRun": 2.406773437483918,
+   "runStd": 0.6803363662711627,
+   "cv": 0.2826757000369748,
+   "maxRun": 4.9,
+   "winners": "merge"
+  },
+  "rev": {
+   "avgRun": 240,
+   "runStd": 0,
+   "cv": 0,
+   "maxRun": 240,
+   "winners": "timsort"
+  },
+  "near_rev": {
+   "avgRun": 37.01038961038961,
+   "runStd": 33.0942208802859,
+   "cv": 0.8941873141209961,
+   "maxRun": 100.3,
+   "winners": "merge"
+  },
+  "few": {
+   "avgRun": 2.503450950912133,
+   "runStd": 0.8149913764693965,
+   "cv": 0.32554717166415986,
+   "maxRun": 6,
+   "winners": "merge"
+  },
+  "saw": {
+   "avgRun": 2.9629629629629624,
+   "runStd": 0.29162992125969656,
+   "cv": 0.09842509842514761,
+   "maxRun": 4,
+   "winners": "merge"
+  },
+  "organ": {
+   "avgRun": 120,
+   "runStd": 3,
+   "cv": 0.025,
+   "maxRun": 123,
+   "winners": "timsort"
+  },
+  "pipeorgan": {
+   "avgRun": 120,
+   "runStd": 3,
+   "cv": 0.025,
+   "maxRun": 123,
+   "winners": "timsort"
+  },
+  "blocks": {
+   "avgRun": 2.688008540665741,
+   "runStd": 1.055747358005903,
+   "cv": 0.39276190608547146,
+   "maxRun": 6.9,
+   "winners": "merge"
+  },
+  "halfsorted": {
+   "avgRun": 120,
+   "runStd": 2,
+   "cv": 0.016666666666666666,
+   "maxRun": 122,
+   "winners": "timsort"
+  },
+  "shuffled_runs": {
+   "avgRun": 2.503033219112725,
+   "runStd": 0.7726978707906212,
+   "cv": 0.3087046008380692,
+   "maxRun": 5.3,
+   "winners": "merge"
+  },
+  "rotated": {
+   "avgRun": 120,
+   "runStd": 35.8,
+   "cv": 0.2983333333333333,
+   "maxRun": 155.8,
+   "winners": "timsort"
+  },
+  "ksorted": {
+   "avgRun": 240,
+   "runStd": 0,
+   "cv": 0,
+   "maxRun": 240,
+   "winners": "insertion"
+  },
+  "alternating": {
+   "avgRun": 120,
+   "runStd": 40,
+   "cv": 0.3333333333333333,
+   "maxRun": 160,
+   "winners": "merge"
+  }
+ },
+ "memory": {
+  "sorted": {
+   "insertion": {
+    "aux": 0,
+    "depth": 0
+   },
+   "merge": {
+    "aux": 5000,
+    "depth": 13
+   },
+   "quick": {
+    "aux": 0,
+    "depth": 12
+   },
+   "timsort": {
+    "aux": 0,
+    "depth": 0
+   },
+   "merge_skip": {
+    "aux": 5000,
+    "depth": 13
+   },
+   "quick_random": {
+    "aux": 0,
+    "depth": 8
+   },
+   "timsort_binary": {
+    "aux": 0,
+    "depth": 0
+   },
+   "timsort_gallop": {
+    "aux": 0,
+    "depth": 0
+   }
+  },
+  "nearly1": {
+   "insertion": {
+    "aux": 0,
+    "depth": 0
+   },
+   "merge": {
+    "aux": 5000,
+    "depth": 13
+   },
+   "quick": {
+    "aux": 0,
+    "depth": 12
+   },
+   "timsort": {
+    "aux": 2395,
+    "depth": 0
+   },
+   "merge_skip": {
+    "aux": 5000,
+    "depth": 13
+   },
+   "quick_random": {
+    "aux": 0,
+    "depth": 8
+   },
+   "timsort_binary": {
+    "aux": 2395,
+    "depth": 0
+   },
+   "timsort_gallop": {
+    "aux": 2160,
+    "depth": 0
+   }
+  },
+  "nearly2": {
+   "insertion": {
+    "aux": 0,
+    "depth": 0
+   },
+   "merge": {
+    "aux": 5000,
+    "depth": 13
+   },
+   "quick": {
+    "aux": 0,
+    "depth": 12
+   },
+   "timsort": {
+    "aux": 2480,
+    "depth": 0
+   },
+   "merge_skip": {
+    "aux": 5000,
+    "depth": 13
+   },
+   "quick_random": {
+    "aux": 0,
+    "depth": 8
+   },
+   "timsort_binary": {
+    "aux": 2480,
+    "depth": 0
+   },
+   "timsort_gallop": {
+    "aux": 2399,
+    "depth": 0
+   }
+  },
+  "nearly5": {
+   "insertion": {
+    "aux": 0,
+    "depth": 0
+   },
+   "merge": {
+    "aux": 5000,
+    "depth": 13
+   },
+   "quick": {
+    "aux": 0,
+    "depth": 12
+   },
+   "timsort": {
+    "aux": 2483,
+    "depth": 0
+   },
+   "merge_skip": {
+    "aux": 5000,
+    "depth": 13
+   },
+   "quick_random": {
+    "aux": 0,
+    "depth": 8
+   },
+   "timsort_binary": {
+    "aux": 2483,
+    "depth": 0
+   },
+   "timsort_gallop": {
+    "aux": 2444,
+    "depth": 0
+   }
+  },
+  "nearly10": {
+   "insertion": {
+    "aux": 0,
+    "depth": 0
+   },
+   "merge": {
+    "aux": 5000,
+    "depth": 13
+   },
+   "quick": {
+    "aux": 0,
+    "depth": 11
+   },
+   "timsort": {
+    "aux": 2437,
+    "depth": 0
+   },
+   "merge_skip": {
+    "aux": 5000,
+    "depth": 13
+   },
+   "quick_random": {
+    "aux": 0,
+    "depth": 8
+   },
+   "timsort_binary": {
+    "aux": 2437,
+    "depth": 0
+   },
+   "timsort_gallop": {
+    "aux": 2428,
+    "depth": 0
+   }
+  },
+  "random": {
+   "insertion": {
+    "aux": 0,
+    "depth": 0
+   },
+   "merge": {
+    "aux": 5000,
+    "depth": 13
+   },
+   "quick": {
+    "aux": 0,
+    "depth": 9
+   },
+   "timsort": {
+    "aux": 2440,
+    "depth": 0
+   },
+   "merge_skip": {
+    "aux": 5000,
+    "depth": 13
+   },
+   "quick_random": {
+    "aux": 0,
+    "depth": 9
+   },
+   "timsort_binary": {
+    "aux": 2440,
+    "depth": 0
+   },
+   "timsort_gallop": {
+    "aux": 2440,
+    "depth": 0
+   }
+  },
+  "rev": {
+   "insertion": {
+    "aux": 0,
+    "depth": 0
+   },
+   "merge": {
+    "aux": 5000,
+    "depth": 13
+   },
+   "quick": {
+    "aux": 0,
+    "depth": 12
+   },
+   "timsort": {
+    "aux": 0,
+    "depth": 0
+   },
+   "merge_skip": {
+    "aux": 5000,
+    "depth": 13
+   },
+   "quick_random": {
+    "aux": 0,
+    "depth": 8
+   },
+   "timsort_binary": {
+    "aux": 0,
+    "depth": 0
+   },
+   "timsort_gallop": {
+    "aux": 0,
+    "depth": 0
+   }
+  },
+  "near_rev": {
+   "insertion": {
+    "aux": 0,
+    "depth": 0
+   },
+   "merge": {
+    "aux": 5000,
+    "depth": 13
+   },
+   "quick": {
+    "aux": 0,
+    "depth": 11
+   },
+   "timsort": {
+    "aux": 2480,
+    "depth": 0
+   },
+   "merge_skip": {
+    "aux": 5000,
+    "depth": 13
+   },
+   "quick_random": {
+    "aux": 0,
+    "depth": 9
+   },
+   "timsort_binary": {
+    "aux": 2480,
+    "depth": 0
+   },
+   "timsort_gallop": {
+    "aux": 2480,
+    "depth": 0
+   }
+  },
+  "few": {
+   "insertion": {
+    "aux": 0,
+    "depth": 0
+   },
+   "merge": {
+    "aux": 5000,
+    "depth": 13
+   },
+   "quick": {
+    "aux": 0,
+    "depth": 11
+   },
+   "timsort": {
+    "aux": 2440,
+    "depth": 0
+   },
+   "merge_skip": {
+    "aux": 5000,
+    "depth": 13
+   },
+   "quick_random": {
+    "aux": 0,
+    "depth": 10
+   },
+   "timsort_binary": {
+    "aux": 2440,
+    "depth": 0
+   },
+   "timsort_gallop": {
+    "aux": 2179,
+    "depth": 0
+   }
+  },
+  "saw": {
+   "insertion": {
+    "aux": 0,
+    "depth": 0
+   },
+   "merge": {
+    "aux": 5000,
+    "depth": 13
+   },
+   "quick": {
+    "aux": 0,
+    "depth": 10
+   },
+   "timsort": {
+    "aux": 2440,
+    "depth": 0
+   },
+   "merge_skip": {
+    "aux": 5000,
+    "depth": 13
+   },
+   "quick_random": {
+    "aux": 0,
+    "depth": 10
+   },
+   "timsort_binary": {
+    "aux": 2440,
+    "depth": 0
+   },
+   "timsort_gallop": {
+    "aux": 2359,
+    "depth": 0
+   }
+  },
+  "organ": {
+   "insertion": {
+    "aux": 0,
+    "depth": 0
+   },
+   "merge": {
+    "aux": 5000,
+    "depth": 13
+   },
+   "quick": {
+    "aux": 0,
+    "depth": 7
+   },
+   "timsort": {
+    "aux": 2499,
+    "depth": 0
+   },
+   "merge_skip": {
+    "aux": 5000,
+    "depth": 13
+   },
+   "quick_random": {
+    "aux": 0,
+    "depth": 8
+   },
+   "timsort_binary": {
+    "aux": 2499,
+    "depth": 0
+   },
+   "timsort_gallop": {
+    "aux": 2499,
+    "depth": 0
+   }
+  },
+  "pipeorgan": {
+   "insertion": {
+    "aux": 0,
+    "depth": 0
+   },
+   "merge": {
+    "aux": 5000,
+    "depth": 13
+   },
+   "quick": {
+    "aux": 0,
+    "depth": 8
+   },
+   "timsort": {
+    "aux": 2500,
+    "depth": 0
+   },
+   "merge_skip": {
+    "aux": 5000,
+    "depth": 13
+   },
+   "quick_random": {
+    "aux": 0,
+    "depth": 8
+   },
+   "timsort_binary": {
+    "aux": 2500,
+    "depth": 0
+   },
+   "timsort_gallop": {
+    "aux": 2499,
+    "depth": 0
+   }
+  },
+  "blocks": {
+   "insertion": {
+    "aux": 0,
+    "depth": 0
+   },
+   "merge": {
+    "aux": 5000,
+    "depth": 13
+   },
+   "quick": {
+    "aux": 0,
+    "depth": 9
+   },
+   "timsort": {
+    "aux": 2440,
+    "depth": 0
+   },
+   "merge_skip": {
+    "aux": 5000,
+    "depth": 13
+   },
+   "quick_random": {
+    "aux": 0,
+    "depth": 8
+   },
+   "timsort_binary": {
+    "aux": 2440,
+    "depth": 0
+   },
+   "timsort_gallop": {
+    "aux": 40,
+    "depth": 0
+   }
+  },
+  "halfsorted": {
+   "insertion": {
+    "aux": 0,
+    "depth": 0
+   },
+   "merge": {
+    "aux": 5000,
+    "depth": 13
+   },
+   "quick": {
+    "aux": 0,
+    "depth": 7
+   },
+   "timsort": {
+    "aux": 2500,
+    "depth": 0
+   },
+   "merge_skip": {
+    "aux": 5000,
+    "depth": 13
+   },
+   "quick_random": {
+    "aux": 0,
+    "depth": 8
+   },
+   "timsort_binary": {
+    "aux": 2500,
+    "depth": 0
+   },
+   "timsort_gallop": {
+    "aux": 2499,
+    "depth": 0
+   }
+  },
+  "shuffled_runs": {
+   "insertion": {
+    "aux": 0,
+    "depth": 0
+   },
+   "merge": {
+    "aux": 5000,
+    "depth": 13
+   },
+   "quick": {
+    "aux": 0,
+    "depth": 9
+   },
+   "timsort": {
+    "aux": 2440,
+    "depth": 0
+   },
+   "merge_skip": {
+    "aux": 5000,
+    "depth": 13
+   },
+   "quick_random": {
+    "aux": 0,
+    "depth": 9
+   },
+   "timsort_binary": {
+    "aux": 2440,
+    "depth": 0
+   },
+   "timsort_gallop": {
+    "aux": 80,
+    "depth": 0
+   }
+  },
+  "rotated": {
+   "insertion": {
+    "aux": 0,
+    "depth": 0
+   },
+   "merge": {
+    "aux": 5000,
+    "depth": 13
+   },
+   "quick": {
+    "aux": 0,
+    "depth": 12
+   },
+   "timsort": {
+    "aux": 2236,
+    "depth": 0
+   },
+   "merge_skip": {
+    "aux": 5000,
+    "depth": 13
+   },
+   "quick_random": {
+    "aux": 0,
+    "depth": 8
+   },
+   "timsort_binary": {
+    "aux": 2236,
+    "depth": 0
+   },
+   "timsort_gallop": {
+    "aux": 2236,
+    "depth": 0
+   }
+  },
+  "ksorted": {
+   "insertion": {
+    "aux": 0,
+    "depth": 0
+   },
+   "merge": {
+    "aux": 5000,
+    "depth": 13
+   },
+   "quick": {
+    "aux": 0,
+    "depth": 11
+   },
+   "timsort": {
+    "aux": 2440,
+    "depth": 0
+   },
+   "merge_skip": {
+    "aux": 5000,
+    "depth": 13
+   },
+   "quick_random": {
+    "aux": 0,
+    "depth": 8
+   },
+   "timsort_binary": {
+    "aux": 2440,
+    "depth": 0
+   },
+   "timsort_gallop": {
+    "aux": 5,
+    "depth": 0
+   }
+  },
+  "alternating": {
+   "insertion": {
+    "aux": 0,
+    "depth": 0
+   },
+   "merge": {
+    "aux": 5000,
+    "depth": 13
+   },
+   "quick": {
+    "aux": 0,
+    "depth": 12
+   },
+   "timsort": {
+    "aux": 2440,
+    "depth": 0
+   },
+   "merge_skip": {
+    "aux": 5000,
+    "depth": 13
+   },
+   "quick_random": {
+    "aux": 0,
+    "depth": 9
+   },
+   "timsort_binary": {
+    "aux": 2440,
+    "depth": 0
+   },
+   "timsort_gallop": {
+    "aux": 2440,
+    "depth": 0
+   }
+  }
+ },
+ "selCost": {
+  "1000": {
+   "total": 1.0487343892953016,
+   "naive": 8.291882998309507,
+   "fast": 1.5657165016961405
+  },
+  "5000": {
+   "total": 1.0004982031473153,
+   "naive": 2.1627898410037494,
+   "fast": 1.0827433903539416
+  },
+  "20000": {
+   "total": 1.0009083700118553,
+   "naive": 1.2468414049081369,
+   "fast": 1.0185698992576895
+  },
+  "100000": {
+   "total": 1.0026246174627782,
+   "naive": 1.0443791853022633,
+   "fast": 1.0056676515751686
+  }
+ }
+}
