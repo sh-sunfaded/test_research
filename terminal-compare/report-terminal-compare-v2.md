@@ -143,6 +143,13 @@ kuraokami の CSI 14 t（ピクセル）は 1200x880 で、セル 10x22 と一�
 2. ログイン後、`fcitx5-diagnose` で `Group [wayland:]` の IC 数が窓の前面化で増えることを確認する。
 3. その後、`scripts-v2/ime_open.sh <端末>` と `vkbd.py` / `shot.py` で 4 項目を検証する（記録表: `results-v2/ime-v2.csv`）。
 
+### 7.6 追加の試行（2 回目）
+
+- KWin の D-Bus（`org.kde.KWin.reloadConfig`）で、`kwinrc` の `[Wayland] InputMethod` を読み直させたが、KWin は IM を起動しなかった。`kwinrc` は直後に元に戻し、`diff` で一致を確認した。
+- fcitx5 のログ（ユーザーの journal）には `Using Wayland native input method protocol: 0` が出ていた。fcitx5 は KWin の入力メソッドプロトコルを使えていない。
+- この fcitx5 は systemd のユーザーサービスから起動されており、KWin 経由ではない。KWin から IM として起動されない限り、入力コンテキストは登録されない。
+- 残る手段は KWin の再起動（Wayland セッションの再起動）だけで、作業中の端末を含むすべての窓が落ちるため、実施していない。
+
 ### 7.5 IME の判定（現時点）
 
 | 項目 | alacritty | kitty | Fluorite | kuraokami |
