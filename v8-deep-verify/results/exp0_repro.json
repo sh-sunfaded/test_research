@@ -1,0 +1,905 @@
+{
+ "pairs": {
+  "summary": {
+   "cases": 19,
+   "hits": 18,
+   "hitRate": 0.9473684210526315,
+   "ratioChosen": 1.0205543183396448,
+   "ratioWithJudge": 2.204759803368192,
+   "ratioMerge": 1.3491685566992675,
+   "ratioTim": 1.3585160934993141,
+   "judgePerCase": 36439,
+   "sortPerCaseBest": 30770.842105263157
+  },
+  "rows": [
+   {
+    "N": 5000,
+    "seed": 1,
+    "name": "sorted",
+    "pick": "insertion",
+    "hit": true,
+    "winners": [
+     "insertion",
+     "timsort"
+    ],
+    "best": 4999,
+    "chosen": 4999,
+    "merge": 29804,
+    "timsort": 4999,
+    "judgeCost": 36439
+   },
+   {
+    "N": 5000,
+    "seed": 1,
+    "name": "nearly1",
+    "pick": "timsort",
+    "hit": true,
+    "winners": [
+     "timsort"
+    ],
+    "best": 28364,
+    "chosen": 28364,
+    "merge": 40884,
+    "timsort": 28364,
+    "judgeCost": 36439
+   },
+   {
+    "N": 5000,
+    "seed": 1,
+    "name": "nearly2",
+    "pick": "timsort",
+    "hit": true,
+    "winners": [
+     "timsort"
+    ],
+    "best": 34933,
+    "chosen": 34933,
+    "merge": 43355,
+    "timsort": 34933,
+    "judgeCost": 36439
+   },
+   {
+    "N": 5000,
+    "seed": 1,
+    "name": "nearly5",
+    "pick": "timsort",
+    "hit": true,
+    "winners": [
+     "timsort"
+    ],
+    "best": 42159,
+    "chosen": 42159,
+    "merge": 46966,
+    "timsort": 42159,
+    "judgeCost": 36439
+   },
+   {
+    "N": 5000,
+    "seed": 1,
+    "name": "nearly10",
+    "pick": "timsort",
+    "hit": true,
+    "winners": [
+     "timsort"
+    ],
+    "best": 48481,
+    "chosen": 48481,
+    "merge": 49281,
+    "timsort": 48481,
+    "judgeCost": 36439
+   },
+   {
+    "N": 5000,
+    "seed": 1,
+    "name": "random",
+    "pick": "merge",
+    "hit": true,
+    "winners": [
+     "merge"
+    ],
+    "best": 55194,
+    "chosen": 55194,
+    "merge": 55194,
+    "timsort": 87968,
+    "judgeCost": 36439
+   },
+   {
+    "N": 5000,
+    "seed": 1,
+    "name": "rev",
+    "pick": "timsort",
+    "hit": true,
+    "winners": [
+     "timsort"
+    ],
+    "best": 4999,
+    "chosen": 4999,
+    "merge": 32004,
+    "timsort": 4999,
+    "judgeCost": 36439
+   },
+   {
+    "N": 5000,
+    "seed": 1,
+    "name": "near_rev",
+    "pick": "merge",
+    "hit": true,
+    "winners": [
+     "merge"
+    ],
+    "best": 44978,
+    "chosen": 44978,
+    "merge": 44978,
+    "timsort": 59530,
+    "judgeCost": 36439
+   },
+   {
+    "N": 5000,
+    "seed": 1,
+    "name": "few",
+    "pick": "merge",
+    "hit": true,
+    "winners": [
+     "merge"
+    ],
+    "best": 53358,
+    "chosen": 53358,
+    "merge": 53358,
+    "timsort": 81328,
+    "judgeCost": 36439
+   },
+   {
+    "N": 5000,
+    "seed": 1,
+    "name": "saw",
+    "pick": "merge",
+    "hit": true,
+    "winners": [
+     "merge"
+    ],
+    "best": 50016,
+    "chosen": 50016,
+    "merge": 50016,
+    "timsort": 74069,
+    "judgeCost": 36439
+   },
+   {
+    "N": 5000,
+    "seed": 1,
+    "name": "organ",
+    "pick": "timsort",
+    "hit": true,
+    "winners": [
+     "timsort"
+    ],
+    "best": 9998,
+    "chosen": 9998,
+    "merge": 33403,
+    "timsort": 9998,
+    "judgeCost": 36439
+   },
+   {
+    "N": 5000,
+    "seed": 1,
+    "name": "pipeorgan",
+    "pick": "timsort",
+    "hit": true,
+    "winners": [
+     "timsort"
+    ],
+    "best": 9998,
+    "chosen": 9998,
+    "merge": 33403,
+    "timsort": 9998,
+    "judgeCost": 36439
+   },
+   {
+    "N": 5000,
+    "seed": 1,
+    "name": "blocks",
+    "pick": "merge",
+    "hit": true,
+    "winners": [
+     "merge"
+    ],
+    "best": 42252,
+    "chosen": 42252,
+    "merge": 42252,
+    "timsort": 69595,
+    "judgeCost": 36439
+   },
+   {
+    "N": 5000,
+    "seed": 1,
+    "name": "halfsorted",
+    "pick": "timsort",
+    "hit": true,
+    "winners": [
+     "timsort"
+    ],
+    "best": 9998,
+    "chosen": 9998,
+    "merge": 32303,
+    "timsort": 9998,
+    "judgeCost": 36439
+   },
+   {
+    "N": 5000,
+    "seed": 1,
+    "name": "shuffled_runs",
+    "pick": "merge",
+    "hit": true,
+    "winners": [
+     "merge"
+    ],
+    "best": 44646,
+    "chosen": 44646,
+    "merge": 44646,
+    "timsort": 76776,
+    "judgeCost": 36439
+   },
+   {
+    "N": 5000,
+    "seed": 1,
+    "name": "rotated",
+    "pick": "timsort",
+    "hit": true,
+    "winners": [
+     "timsort"
+    ],
+    "best": 7763,
+    "chosen": 7763,
+    "merge": 31051,
+    "timsort": 7763,
+    "judgeCost": 36439
+   },
+   {
+    "N": 5000,
+    "seed": 1,
+    "name": "ksorted",
+    "pick": "insertion",
+    "hit": true,
+    "winners": [
+     "insertion"
+    ],
+    "best": 12141,
+    "chosen": 12141,
+    "merge": 33502,
+    "timsort": 28967,
+    "judgeCost": 36439
+   },
+   {
+    "N": 5000,
+    "seed": 1,
+    "name": "alternating",
+    "pick": "merge",
+    "hit": true,
+    "winners": [
+     "merge"
+    ],
+    "best": 46131,
+    "chosen": 46131,
+    "merge": 46131,
+    "timsort": 80088,
+    "judgeCost": 36439
+   },
+   {
+    "N": 5000,
+    "seed": 1,
+    "name": "saw100",
+    "pick": "merge",
+    "hit": false,
+    "winners": [
+     "timsort"
+    ],
+    "best": 34238,
+    "chosen": 46255,
+    "merge": 46255,
+    "timsort": 34238,
+    "judgeCost": 36439
+   }
+  ]
+ },
+ "merge": {
+  "summary": {
+   "cases": 19,
+   "hits": 18,
+   "hitRate": 0.9473684210526315,
+   "ratioChosen": 1.0205543183396448,
+   "ratioWithJudge": 1.12914139496379,
+   "ratioMerge": 1.3491685566992675,
+   "ratioTim": 1.3585160934993141,
+   "judgePerCase": 3341.315789473684,
+   "sortPerCaseBest": 30770.842105263157
+  },
+  "rows": [
+   {
+    "N": 5000,
+    "seed": 1,
+    "name": "sorted",
+    "pick": "insertion",
+    "hit": true,
+    "winners": [
+     "insertion",
+     "timsort"
+    ],
+    "best": 4999,
+    "chosen": 4999,
+    "merge": 29804,
+    "timsort": 4999,
+    "judgeCost": 3071
+   },
+   {
+    "N": 5000,
+    "seed": 1,
+    "name": "nearly1",
+    "pick": "timsort",
+    "hit": true,
+    "winners": [
+     "timsort"
+    ],
+    "best": 28364,
+    "chosen": 28364,
+    "merge": 40884,
+    "timsort": 28364,
+    "judgeCost": 3087
+   },
+   {
+    "N": 5000,
+    "seed": 1,
+    "name": "nearly2",
+    "pick": "timsort",
+    "hit": true,
+    "winners": [
+     "timsort"
+    ],
+    "best": 34933,
+    "chosen": 34933,
+    "merge": 43355,
+    "timsort": 34933,
+    "judgeCost": 3155
+   },
+   {
+    "N": 5000,
+    "seed": 1,
+    "name": "nearly5",
+    "pick": "timsort",
+    "hit": true,
+    "winners": [
+     "timsort"
+    ],
+    "best": 42159,
+    "chosen": 42159,
+    "merge": 46966,
+    "timsort": 42159,
+    "judgeCost": 3520
+   },
+   {
+    "N": 5000,
+    "seed": 1,
+    "name": "nearly10",
+    "pick": "timsort",
+    "hit": true,
+    "winners": [
+     "timsort"
+    ],
+    "best": 48481,
+    "chosen": 48481,
+    "merge": 49281,
+    "timsort": 48481,
+    "judgeCost": 3573
+   },
+   {
+    "N": 5000,
+    "seed": 1,
+    "name": "random",
+    "pick": "merge",
+    "hit": true,
+    "winners": [
+     "merge"
+    ],
+    "best": 55194,
+    "chosen": 55194,
+    "merge": 55194,
+    "timsort": 87968,
+    "judgeCost": 3986
+   },
+   {
+    "N": 5000,
+    "seed": 1,
+    "name": "rev",
+    "pick": "timsort",
+    "hit": true,
+    "winners": [
+     "timsort"
+    ],
+    "best": 4999,
+    "chosen": 4999,
+    "merge": 32004,
+    "timsort": 4999,
+    "judgeCost": 2927
+   },
+   {
+    "N": 5000,
+    "seed": 1,
+    "name": "near_rev",
+    "pick": "merge",
+    "hit": true,
+    "winners": [
+     "merge"
+    ],
+    "best": 44978,
+    "chosen": 44978,
+    "merge": 44978,
+    "timsort": 59530,
+    "judgeCost": 3225
+   },
+   {
+    "N": 5000,
+    "seed": 1,
+    "name": "few",
+    "pick": "merge",
+    "hit": true,
+    "winners": [
+     "merge"
+    ],
+    "best": 53358,
+    "chosen": 53358,
+    "merge": 53358,
+    "timsort": 81328,
+    "judgeCost": 3884
+   },
+   {
+    "N": 5000,
+    "seed": 1,
+    "name": "saw",
+    "pick": "merge",
+    "hit": true,
+    "winners": [
+     "merge"
+    ],
+    "best": 50016,
+    "chosen": 50016,
+    "merge": 50016,
+    "timsort": 74069,
+    "judgeCost": 3843
+   },
+   {
+    "N": 5000,
+    "seed": 1,
+    "name": "organ",
+    "pick": "timsort",
+    "hit": true,
+    "winners": [
+     "timsort"
+    ],
+    "best": 9998,
+    "chosen": 9998,
+    "merge": 33403,
+    "timsort": 9998,
+    "judgeCost": 3095
+   },
+   {
+    "N": 5000,
+    "seed": 1,
+    "name": "pipeorgan",
+    "pick": "timsort",
+    "hit": true,
+    "winners": [
+     "timsort"
+    ],
+    "best": 9998,
+    "chosen": 9998,
+    "merge": 33403,
+    "timsort": 9998,
+    "judgeCost": 3134
+   },
+   {
+    "N": 5000,
+    "seed": 1,
+    "name": "blocks",
+    "pick": "merge",
+    "hit": true,
+    "winners": [
+     "merge"
+    ],
+    "best": 42252,
+    "chosen": 42252,
+    "merge": 42252,
+    "timsort": 69595,
+    "judgeCost": 3247
+   },
+   {
+    "N": 5000,
+    "seed": 1,
+    "name": "halfsorted",
+    "pick": "timsort",
+    "hit": true,
+    "winners": [
+     "timsort"
+    ],
+    "best": 9998,
+    "chosen": 9998,
+    "merge": 32303,
+    "timsort": 9998,
+    "judgeCost": 3205
+   },
+   {
+    "N": 5000,
+    "seed": 1,
+    "name": "shuffled_runs",
+    "pick": "merge",
+    "hit": true,
+    "winners": [
+     "merge"
+    ],
+    "best": 44646,
+    "chosen": 44646,
+    "merge": 44646,
+    "timsort": 76776,
+    "judgeCost": 3363
+   },
+   {
+    "N": 5000,
+    "seed": 1,
+    "name": "rotated",
+    "pick": "timsort",
+    "hit": true,
+    "winners": [
+     "timsort"
+    ],
+    "best": 7763,
+    "chosen": 7763,
+    "merge": 31051,
+    "timsort": 7763,
+    "judgeCost": 3122
+   },
+   {
+    "N": 5000,
+    "seed": 1,
+    "name": "ksorted",
+    "pick": "insertion",
+    "hit": true,
+    "winners": [
+     "insertion"
+    ],
+    "best": 12141,
+    "chosen": 12141,
+    "merge": 33502,
+    "timsort": 28967,
+    "judgeCost": 3071
+   },
+   {
+    "N": 5000,
+    "seed": 1,
+    "name": "alternating",
+    "pick": "merge",
+    "hit": true,
+    "winners": [
+     "merge"
+    ],
+    "best": 46131,
+    "chosen": 46131,
+    "merge": 46131,
+    "timsort": 80088,
+    "judgeCost": 3071
+   },
+   {
+    "N": 5000,
+    "seed": 1,
+    "name": "saw100",
+    "pick": "merge",
+    "hit": false,
+    "winners": [
+     "timsort"
+    ],
+    "best": 34238,
+    "chosen": 46255,
+    "merge": 46255,
+    "timsort": 34238,
+    "judgeCost": 3906
+   }
+  ]
+ },
+ "shared": {
+  "summary": {
+   "cases": 19,
+   "hits": 18,
+   "hitRate": 0.9473684210526315,
+   "ratioChosen": 1.0205543183396448,
+   "ratioWithJudge": 1.1095363690164646,
+   "ratioMerge": 1.3491685566992675,
+   "ratioTim": 1.3585160934993141,
+   "judgePerCase": 2738.0526315789475,
+   "sortPerCaseBest": 30770.842105263157
+  },
+  "rows": [
+   {
+    "N": 5000,
+    "seed": 1,
+    "name": "sorted",
+    "pick": "insertion",
+    "hit": true,
+    "winners": [
+     "insertion",
+     "timsort"
+    ],
+    "best": 4999,
+    "chosen": 4999,
+    "merge": 29804,
+    "timsort": 4999,
+    "judgeCost": 2543
+   },
+   {
+    "N": 5000,
+    "seed": 1,
+    "name": "nearly1",
+    "pick": "timsort",
+    "hit": true,
+    "winners": [
+     "timsort"
+    ],
+    "best": 28364,
+    "chosen": 28364,
+    "merge": 40884,
+    "timsort": 28364,
+    "judgeCost": 2553
+   },
+   {
+    "N": 5000,
+    "seed": 1,
+    "name": "nearly2",
+    "pick": "timsort",
+    "hit": true,
+    "winners": [
+     "timsort"
+    ],
+    "best": 34933,
+    "chosen": 34933,
+    "merge": 43355,
+    "timsort": 34933,
+    "judgeCost": 2620
+   },
+   {
+    "N": 5000,
+    "seed": 1,
+    "name": "nearly5",
+    "pick": "timsort",
+    "hit": true,
+    "winners": [
+     "timsort"
+    ],
+    "best": 42159,
+    "chosen": 42159,
+    "merge": 46966,
+    "timsort": 42159,
+    "judgeCost": 2892
+   },
+   {
+    "N": 5000,
+    "seed": 1,
+    "name": "nearly10",
+    "pick": "timsort",
+    "hit": true,
+    "winners": [
+     "timsort"
+    ],
+    "best": 48481,
+    "chosen": 48481,
+    "merge": 49281,
+    "timsort": 48481,
+    "judgeCost": 2918
+   },
+   {
+    "N": 5000,
+    "seed": 1,
+    "name": "random",
+    "pick": "merge",
+    "hit": true,
+    "winners": [
+     "merge"
+    ],
+    "best": 55194,
+    "chosen": 55194,
+    "merge": 55194,
+    "timsort": 87968,
+    "judgeCost": 3191
+   },
+   {
+    "N": 5000,
+    "seed": 1,
+    "name": "rev",
+    "pick": "timsort",
+    "hit": true,
+    "winners": [
+     "timsort"
+    ],
+    "best": 4999,
+    "chosen": 4999,
+    "merge": 32004,
+    "timsort": 4999,
+    "judgeCost": 2319
+   },
+   {
+    "N": 5000,
+    "seed": 1,
+    "name": "near_rev",
+    "pick": "merge",
+    "hit": true,
+    "winners": [
+     "merge"
+    ],
+    "best": 44978,
+    "chosen": 44978,
+    "merge": 44978,
+    "timsort": 59530,
+    "judgeCost": 2653
+   },
+   {
+    "N": 5000,
+    "seed": 1,
+    "name": "few",
+    "pick": "merge",
+    "hit": true,
+    "winners": [
+     "merge"
+    ],
+    "best": 53358,
+    "chosen": 53358,
+    "merge": 53358,
+    "timsort": 81328,
+    "judgeCost": 3146
+   },
+   {
+    "N": 5000,
+    "seed": 1,
+    "name": "saw",
+    "pick": "merge",
+    "hit": true,
+    "winners": [
+     "merge"
+    ],
+    "best": 50016,
+    "chosen": 50016,
+    "merge": 50016,
+    "timsort": 74069,
+    "judgeCost": 3065
+   },
+   {
+    "N": 5000,
+    "seed": 1,
+    "name": "organ",
+    "pick": "timsort",
+    "hit": true,
+    "winners": [
+     "timsort"
+    ],
+    "best": 9998,
+    "chosen": 9998,
+    "merge": 33403,
+    "timsort": 9998,
+    "judgeCost": 2562
+   },
+   {
+    "N": 5000,
+    "seed": 1,
+    "name": "pipeorgan",
+    "pick": "timsort",
+    "hit": true,
+    "winners": [
+     "timsort"
+    ],
+    "best": 9998,
+    "chosen": 9998,
+    "merge": 33403,
+    "timsort": 9998,
+    "judgeCost": 2675
+   },
+   {
+    "N": 5000,
+    "seed": 1,
+    "name": "blocks",
+    "pick": "merge",
+    "hit": true,
+    "winners": [
+     "merge"
+    ],
+    "best": 42252,
+    "chosen": 42252,
+    "merge": 42252,
+    "timsort": 69595,
+    "judgeCost": 2645
+   },
+   {
+    "N": 5000,
+    "seed": 1,
+    "name": "halfsorted",
+    "pick": "timsort",
+    "hit": true,
+    "winners": [
+     "timsort"
+    ],
+    "best": 9998,
+    "chosen": 9998,
+    "merge": 32303,
+    "timsort": 9998,
+    "judgeCost": 2705
+   },
+   {
+    "N": 5000,
+    "seed": 1,
+    "name": "shuffled_runs",
+    "pick": "merge",
+    "hit": true,
+    "winners": [
+     "merge"
+    ],
+    "best": 44646,
+    "chosen": 44646,
+    "merge": 44646,
+    "timsort": 76776,
+    "judgeCost": 2721
+   },
+   {
+    "N": 5000,
+    "seed": 1,
+    "name": "rotated",
+    "pick": "timsort",
+    "hit": true,
+    "winners": [
+     "timsort"
+    ],
+    "best": 7763,
+    "chosen": 7763,
+    "merge": 31051,
+    "timsort": 7763,
+    "judgeCost": 2565
+   },
+   {
+    "N": 5000,
+    "seed": 1,
+    "name": "ksorted",
+    "pick": "insertion",
+    "hit": true,
+    "winners": [
+     "insertion"
+    ],
+    "best": 12141,
+    "chosen": 12141,
+    "merge": 33502,
+    "timsort": 28967,
+    "judgeCost": 2543
+   },
+   {
+    "N": 5000,
+    "seed": 1,
+    "name": "alternating",
+    "pick": "merge",
+    "hit": true,
+    "winners": [
+     "merge"
+    ],
+    "best": 46131,
+    "chosen": 46131,
+    "merge": 46131,
+    "timsort": 80088,
+    "judgeCost": 2571
+   },
+   {
+    "N": 5000,
+    "seed": 1,
+    "name": "saw100",
+    "pick": "merge",
+    "hit": false,
+    "winners": [
+     "timsort"
+    ],
+    "best": 34238,
+    "chosen": 46255,
+    "merge": 46255,
+    "timsort": 34238,
+    "judgeCost": 3136
+   }
+  ]
+ }
+}

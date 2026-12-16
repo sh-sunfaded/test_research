@@ -1,0 +1,4810 @@
+{
+ "1000": {
+  "sorted": {
+   "insertion": {
+    "cmp": 999,
+    "peakAux": 0,
+    "allocs": 0,
+    "auxTotal": 0,
+    "depth": 0
+   },
+   "quick": {
+    "cmp": 11997,
+    "peakAux": 0,
+    "allocs": 0,
+    "auxTotal": 0,
+    "depth": 9
+   },
+   "merge_full": {
+    "cmp": 4932,
+    "peakAux": 1000,
+    "allocs": 1,
+    "auxTotal": 1000,
+    "depth": 10
+   },
+   "merge_half": {
+    "cmp": 4932,
+    "peakAux": 500,
+    "allocs": 1,
+    "auxTotal": 500,
+    "depth": 10
+   },
+   "merge_per": {
+    "cmp": 4932,
+    "peakAux": 1000,
+    "allocs": 999,
+    "auxTotal": 9976,
+    "depth": 10
+   },
+   "tim_linear": {
+    "cmp": 999,
+    "peakAux": 0,
+    "allocs": 0,
+    "auxTotal": 0,
+    "depth": 0
+   },
+   "tim_binary": {
+    "cmp": 999,
+    "peakAux": 0,
+    "allocs": 0,
+    "auxTotal": 0,
+    "depth": 0
+   },
+   "tim_gallop": {
+    "cmp": 999,
+    "peakAux": 0,
+    "allocs": 0,
+    "auxTotal": 0,
+    "depth": 0
+   }
+  },
+  "nearly1": {
+   "insertion": {
+    "cmp": 4450,
+    "peakAux": 0,
+    "allocs": 0,
+    "auxTotal": 0,
+    "depth": 0
+   },
+   "quick": {
+    "cmp": 11997,
+    "peakAux": 0,
+    "allocs": 0,
+    "auxTotal": 0,
+    "depth": 9
+   },
+   "merge_full": {
+    "cmp": 5987,
+    "peakAux": 1000,
+    "allocs": 1,
+    "auxTotal": 1000,
+    "depth": 10
+   },
+   "merge_half": {
+    "cmp": 5987,
+    "peakAux": 500,
+    "allocs": 1,
+    "auxTotal": 500,
+    "depth": 10
+   },
+   "merge_per": {
+    "cmp": 5987,
+    "peakAux": 1000,
+    "allocs": 999,
+    "auxTotal": 9976,
+    "depth": 10
+   },
+   "tim_linear": {
+    "cmp": 3760,
+    "peakAux": 372,
+    "allocs": 9,
+    "auxTotal": 1298,
+    "depth": 0
+   },
+   "tim_binary": {
+    "cmp": 4124,
+    "peakAux": 372,
+    "allocs": 9,
+    "auxTotal": 1298,
+    "depth": 0
+   },
+   "tim_gallop": {
+    "cmp": 1720,
+    "peakAux": 262,
+    "allocs": 8,
+    "auxTotal": 526,
+    "depth": 0
+   }
+  },
+  "nearly2": {
+   "insertion": {
+    "cmp": 7195,
+    "peakAux": 0,
+    "allocs": 0,
+    "auxTotal": 0,
+    "depth": 0
+   },
+   "quick": {
+    "cmp": 11997,
+    "peakAux": 0,
+    "allocs": 0,
+    "auxTotal": 0,
+    "depth": 9
+   },
+   "merge_full": {
+    "cmp": 6278,
+    "peakAux": 1000,
+    "allocs": 1,
+    "auxTotal": 1000,
+    "depth": 10
+   },
+   "merge_half": {
+    "cmp": 6278,
+    "peakAux": 500,
+    "allocs": 1,
+    "auxTotal": 500,
+    "depth": 10
+   },
+   "merge_per": {
+    "cmp": 6278,
+    "peakAux": 1000,
+    "allocs": 999,
+    "auxTotal": 9976,
+    "depth": 10
+   },
+   "tim_linear": {
+    "cmp": 4638,
+    "peakAux": 372,
+    "allocs": 12,
+    "auxTotal": 1487,
+    "depth": 0
+   },
+   "tim_binary": {
+    "cmp": 5994,
+    "peakAux": 372,
+    "allocs": 12,
+    "auxTotal": 1487,
+    "depth": 0
+   },
+   "tim_gallop": {
+    "cmp": 3076,
+    "peakAux": 262,
+    "allocs": 11,
+    "auxTotal": 773,
+    "depth": 0
+   }
+  },
+  "nearly5": {
+   "insertion": {
+    "cmp": 18286,
+    "peakAux": 0,
+    "allocs": 0,
+    "auxTotal": 0,
+    "depth": 0
+   },
+   "quick": {
+    "cmp": 12132,
+    "peakAux": 0,
+    "allocs": 0,
+    "auxTotal": 0,
+    "depth": 9
+   },
+   "merge_full": {
+    "cmp": 6922,
+    "peakAux": 1000,
+    "allocs": 1,
+    "auxTotal": 1000,
+    "depth": 10
+   },
+   "merge_half": {
+    "cmp": 6922,
+    "peakAux": 500,
+    "allocs": 1,
+    "auxTotal": 500,
+    "depth": 10
+   },
+   "merge_per": {
+    "cmp": 6922,
+    "peakAux": 1000,
+    "allocs": 999,
+    "auxTotal": 9976,
+    "depth": 10
+   },
+   "tim_linear": {
+    "cmp": 6511,
+    "peakAux": 489,
+    "allocs": 15,
+    "auxTotal": 1915,
+    "depth": 0
+   },
+   "tim_binary": {
+    "cmp": 7692,
+    "peakAux": 489,
+    "allocs": 15,
+    "auxTotal": 1915,
+    "depth": 0
+   },
+   "tim_gallop": {
+    "cmp": 4261,
+    "peakAux": 379,
+    "allocs": 15,
+    "auxTotal": 825,
+    "depth": 0
+   }
+  },
+  "nearly10": {
+   "insertion": {
+    "cmp": 31477,
+    "peakAux": 0,
+    "allocs": 0,
+    "auxTotal": 0,
+    "depth": 0
+   },
+   "quick": {
+    "cmp": 12350,
+    "peakAux": 0,
+    "allocs": 0,
+    "auxTotal": 0,
+    "depth": 9
+   },
+   "merge_full": {
+    "cmp": 7600,
+    "peakAux": 1000,
+    "allocs": 1,
+    "auxTotal": 1000,
+    "depth": 10
+   },
+   "merge_half": {
+    "cmp": 7600,
+    "peakAux": 500,
+    "allocs": 1,
+    "auxTotal": 500,
+    "depth": 10
+   },
+   "merge_per": {
+    "cmp": 7600,
+    "peakAux": 1000,
+    "allocs": 999,
+    "auxTotal": 9976,
+    "depth": 10
+   },
+   "tim_linear": {
+    "cmp": 8048,
+    "peakAux": 496,
+    "allocs": 15,
+    "auxTotal": 1984,
+    "depth": 0
+   },
+   "tim_binary": {
+    "cmp": 8263,
+    "peakAux": 496,
+    "allocs": 15,
+    "auxTotal": 1984,
+    "depth": 0
+   },
+   "tim_gallop": {
+    "cmp": 5545,
+    "peakAux": 493,
+    "allocs": 15,
+    "auxTotal": 1427,
+    "depth": 0
+   }
+  },
+  "random": {
+   "insertion": {
+    "cmp": 244169,
+    "peakAux": 0,
+    "allocs": 0,
+    "auxTotal": 0,
+    "depth": 0
+   },
+   "quick": {
+    "cmp": 15032,
+    "peakAux": 0,
+    "allocs": 0,
+    "auxTotal": 0,
+    "depth": 7
+   },
+   "merge_full": {
+    "cmp": 8709,
+    "peakAux": 1000,
+    "allocs": 1,
+    "auxTotal": 1000,
+    "depth": 10
+   },
+   "merge_half": {
+    "cmp": 8709,
+    "peakAux": 500,
+    "allocs": 1,
+    "auxTotal": 500,
+    "depth": 10
+   },
+   "merge_per": {
+    "cmp": 8709,
+    "peakAux": 1000,
+    "allocs": 999,
+    "auxTotal": 9976,
+    "depth": 10
+   },
+   "tim_linear": {
+    "cmp": 20042,
+    "peakAux": 496,
+    "allocs": 15,
+    "auxTotal": 1984,
+    "depth": 0
+   },
+   "tim_binary": {
+    "cmp": 8626,
+    "peakAux": 496,
+    "allocs": 15,
+    "auxTotal": 1984,
+    "depth": 0
+   },
+   "tim_gallop": {
+    "cmp": 8639,
+    "peakAux": 494,
+    "allocs": 15,
+    "auxTotal": 1953,
+    "depth": 0
+   }
+  },
+  "rev": {
+   "insertion": {
+    "cmp": 499500,
+    "peakAux": 0,
+    "allocs": 0,
+    "auxTotal": 0,
+    "depth": 0
+   },
+   "quick": {
+    "cmp": 11999,
+    "peakAux": 0,
+    "allocs": 0,
+    "auxTotal": 0,
+    "depth": 9
+   },
+   "merge_full": {
+    "cmp": 5044,
+    "peakAux": 1000,
+    "allocs": 1,
+    "auxTotal": 1000,
+    "depth": 10
+   },
+   "merge_half": {
+    "cmp": 5044,
+    "peakAux": 500,
+    "allocs": 1,
+    "auxTotal": 500,
+    "depth": 10
+   },
+   "merge_per": {
+    "cmp": 5044,
+    "peakAux": 1000,
+    "allocs": 999,
+    "auxTotal": 9976,
+    "depth": 10
+   },
+   "tim_linear": {
+    "cmp": 999,
+    "peakAux": 0,
+    "allocs": 0,
+    "auxTotal": 0,
+    "depth": 0
+   },
+   "tim_binary": {
+    "cmp": 999,
+    "peakAux": 0,
+    "allocs": 0,
+    "auxTotal": 0,
+    "depth": 0
+   },
+   "tim_gallop": {
+    "cmp": 999,
+    "peakAux": 0,
+    "allocs": 0,
+    "auxTotal": 0,
+    "depth": 0
+   }
+  },
+  "near_rev": {
+   "insertion": {
+    "cmp": 494184,
+    "peakAux": 0,
+    "allocs": 0,
+    "auxTotal": 0,
+    "depth": 0
+   },
+   "quick": {
+    "cmp": 19673,
+    "peakAux": 0,
+    "allocs": 0,
+    "auxTotal": 0,
+    "depth": 9
+   },
+   "merge_full": {
+    "cmp": 6360,
+    "peakAux": 1000,
+    "allocs": 1,
+    "auxTotal": 1000,
+    "depth": 10
+   },
+   "merge_half": {
+    "cmp": 6360,
+    "peakAux": 500,
+    "allocs": 1,
+    "auxTotal": 500,
+    "depth": 10
+   },
+   "merge_per": {
+    "cmp": 6360,
+    "peakAux": 1000,
+    "allocs": 999,
+    "auxTotal": 9976,
+    "depth": 10
+   },
+   "tim_linear": {
+    "cmp": 20170,
+    "peakAux": 372,
+    "allocs": 12,
+    "auxTotal": 1487,
+    "depth": 0
+   },
+   "tim_binary": {
+    "cmp": 6435,
+    "peakAux": 372,
+    "allocs": 12,
+    "auxTotal": 1487,
+    "depth": 0
+   },
+   "tim_gallop": {
+    "cmp": 3432,
+    "peakAux": 372,
+    "allocs": 12,
+    "auxTotal": 1483,
+    "depth": 0
+   }
+  },
+  "few": {
+   "insertion": {
+    "cmp": 229115,
+    "peakAux": 0,
+    "allocs": 0,
+    "auxTotal": 0,
+    "depth": 0
+   },
+   "quick": {
+    "cmp": 14274,
+    "peakAux": 0,
+    "allocs": 0,
+    "auxTotal": 0,
+    "depth": 8
+   },
+   "merge_full": {
+    "cmp": 8519,
+    "peakAux": 1000,
+    "allocs": 1,
+    "auxTotal": 1000,
+    "depth": 10
+   },
+   "merge_half": {
+    "cmp": 8519,
+    "peakAux": 500,
+    "allocs": 1,
+    "auxTotal": 500,
+    "depth": 10
+   },
+   "merge_per": {
+    "cmp": 8519,
+    "peakAux": 1000,
+    "allocs": 999,
+    "auxTotal": 9976,
+    "depth": 10
+   },
+   "tim_linear": {
+    "cmp": 18355,
+    "peakAux": 496,
+    "allocs": 15,
+    "auxTotal": 1984,
+    "depth": 0
+   },
+   "tim_binary": {
+    "cmp": 8422,
+    "peakAux": 496,
+    "allocs": 15,
+    "auxTotal": 1984,
+    "depth": 0
+   },
+   "tim_gallop": {
+    "cmp": 6794,
+    "peakAux": 451,
+    "allocs": 15,
+    "auxTotal": 1799,
+    "depth": 0
+   }
+  },
+  "saw": {
+   "insertion": {
+    "cmp": 238764,
+    "peakAux": 0,
+    "allocs": 0,
+    "auxTotal": 0,
+    "depth": 0
+   },
+   "quick": {
+    "cmp": 14853,
+    "peakAux": 0,
+    "allocs": 0,
+    "auxTotal": 0,
+    "depth": 7
+   },
+   "merge_full": {
+    "cmp": 7779,
+    "peakAux": 1000,
+    "allocs": 1,
+    "auxTotal": 1000,
+    "depth": 10
+   },
+   "merge_half": {
+    "cmp": 7779,
+    "peakAux": 500,
+    "allocs": 1,
+    "auxTotal": 500,
+    "depth": 10
+   },
+   "merge_per": {
+    "cmp": 7779,
+    "peakAux": 1000,
+    "allocs": 999,
+    "auxTotal": 9976,
+    "depth": 10
+   },
+   "tim_linear": {
+    "cmp": 17929,
+    "peakAux": 496,
+    "allocs": 15,
+    "auxTotal": 1984,
+    "depth": 0
+   },
+   "tim_binary": {
+    "cmp": 7906,
+    "peakAux": 496,
+    "allocs": 15,
+    "auxTotal": 1984,
+    "depth": 0
+   },
+   "tim_gallop": {
+    "cmp": 7313,
+    "peakAux": 479,
+    "allocs": 15,
+    "auxTotal": 1914,
+    "depth": 0
+   }
+  },
+  "organ": {
+   "insertion": {
+    "cmp": 250499,
+    "peakAux": 0,
+    "allocs": 0,
+    "auxTotal": 0,
+    "depth": 0
+   },
+   "quick": {
+    "cmp": 26005,
+    "peakAux": 0,
+    "allocs": 0,
+    "auxTotal": 0,
+    "depth": 6
+   },
+   "merge_full": {
+    "cmp": 5487,
+    "peakAux": 1000,
+    "allocs": 1,
+    "auxTotal": 1000,
+    "depth": 10
+   },
+   "merge_half": {
+    "cmp": 5487,
+    "peakAux": 500,
+    "allocs": 1,
+    "auxTotal": 500,
+    "depth": 10
+   },
+   "merge_per": {
+    "cmp": 5487,
+    "peakAux": 1000,
+    "allocs": 999,
+    "auxTotal": 9976,
+    "depth": 10
+   },
+   "tim_linear": {
+    "cmp": 1998,
+    "peakAux": 499,
+    "allocs": 1,
+    "auxTotal": 499,
+    "depth": 0
+   },
+   "tim_binary": {
+    "cmp": 1998,
+    "peakAux": 499,
+    "allocs": 1,
+    "auxTotal": 499,
+    "depth": 0
+   },
+   "tim_gallop": {
+    "cmp": 1998,
+    "peakAux": 499,
+    "allocs": 1,
+    "auxTotal": 499,
+    "depth": 0
+   }
+  },
+  "pipeorgan": {
+   "insertion": {
+    "cmp": 250000,
+    "peakAux": 0,
+    "allocs": 0,
+    "auxTotal": 0,
+    "depth": 0
+   },
+   "quick": {
+    "cmp": 25964,
+    "peakAux": 0,
+    "allocs": 0,
+    "auxTotal": 0,
+    "depth": 7
+   },
+   "merge_full": {
+    "cmp": 5487,
+    "peakAux": 1000,
+    "allocs": 1,
+    "auxTotal": 1000,
+    "depth": 10
+   },
+   "merge_half": {
+    "cmp": 5487,
+    "peakAux": 500,
+    "allocs": 1,
+    "auxTotal": 500,
+    "depth": 10
+   },
+   "merge_per": {
+    "cmp": 5487,
+    "peakAux": 1000,
+    "allocs": 999,
+    "auxTotal": 9976,
+    "depth": 10
+   },
+   "tim_linear": {
+    "cmp": 1998,
+    "peakAux": 500,
+    "allocs": 1,
+    "auxTotal": 500,
+    "depth": 0
+   },
+   "tim_binary": {
+    "cmp": 1998,
+    "peakAux": 500,
+    "allocs": 1,
+    "auxTotal": 500,
+    "depth": 0
+   },
+   "tim_gallop": {
+    "cmp": 1998,
+    "peakAux": 499,
+    "allocs": 1,
+    "auxTotal": 499,
+    "depth": 0
+   }
+  },
+  "blocks": {
+   "insertion": {
+    "cmp": 25673,
+    "peakAux": 0,
+    "allocs": 0,
+    "auxTotal": 0,
+    "depth": 0
+   },
+   "quick": {
+    "cmp": 14131,
+    "peakAux": 0,
+    "allocs": 0,
+    "auxTotal": 0,
+    "depth": 7
+   },
+   "merge_full": {
+    "cmp": 7206,
+    "peakAux": 1000,
+    "allocs": 1,
+    "auxTotal": 1000,
+    "depth": 10
+   },
+   "merge_half": {
+    "cmp": 7206,
+    "peakAux": 500,
+    "allocs": 1,
+    "auxTotal": 500,
+    "depth": 10
+   },
+   "merge_per": {
+    "cmp": 7206,
+    "peakAux": 1000,
+    "allocs": 999,
+    "auxTotal": 9976,
+    "depth": 10
+   },
+   "tim_linear": {
+    "cmp": 15806,
+    "peakAux": 496,
+    "allocs": 15,
+    "auxTotal": 1984,
+    "depth": 0
+   },
+   "tim_binary": {
+    "cmp": 7272,
+    "peakAux": 496,
+    "allocs": 15,
+    "auxTotal": 1984,
+    "depth": 0
+   },
+   "tim_gallop": {
+    "cmp": 6114,
+    "peakAux": 48,
+    "allocs": 15,
+    "auxTotal": 394,
+    "depth": 0
+   }
+  },
+  "halfsorted": {
+   "insertion": {
+    "cmp": 125749,
+    "peakAux": 0,
+    "allocs": 0,
+    "auxTotal": 0,
+    "depth": 0
+   },
+   "quick": {
+    "cmp": 26723,
+    "peakAux": 0,
+    "allocs": 0,
+    "auxTotal": 0,
+    "depth": 6
+   },
+   "merge_full": {
+    "cmp": 5431,
+    "peakAux": 1000,
+    "allocs": 1,
+    "auxTotal": 1000,
+    "depth": 10
+   },
+   "merge_half": {
+    "cmp": 5431,
+    "peakAux": 500,
+    "allocs": 1,
+    "auxTotal": 500,
+    "depth": 10
+   },
+   "merge_per": {
+    "cmp": 5431,
+    "peakAux": 1000,
+    "allocs": 999,
+    "auxTotal": 9976,
+    "depth": 10
+   },
+   "tim_linear": {
+    "cmp": 1998,
+    "peakAux": 500,
+    "allocs": 1,
+    "auxTotal": 500,
+    "depth": 0
+   },
+   "tim_binary": {
+    "cmp": 1998,
+    "peakAux": 500,
+    "allocs": 1,
+    "auxTotal": 500,
+    "depth": 0
+   },
+   "tim_gallop": {
+    "cmp": 1998,
+    "peakAux": 499,
+    "allocs": 1,
+    "auxTotal": 499,
+    "depth": 0
+   }
+  },
+  "shuffled_runs": {
+   "insertion": {
+    "cmp": 51670,
+    "peakAux": 0,
+    "allocs": 0,
+    "auxTotal": 0,
+    "depth": 0
+   },
+   "quick": {
+    "cmp": 14441,
+    "peakAux": 0,
+    "allocs": 0,
+    "auxTotal": 0,
+    "depth": 7
+   },
+   "merge_full": {
+    "cmp": 7693,
+    "peakAux": 1000,
+    "allocs": 1,
+    "auxTotal": 1000,
+    "depth": 10
+   },
+   "merge_half": {
+    "cmp": 7693,
+    "peakAux": 500,
+    "allocs": 1,
+    "auxTotal": 500,
+    "depth": 10
+   },
+   "merge_per": {
+    "cmp": 7693,
+    "peakAux": 1000,
+    "allocs": 999,
+    "auxTotal": 9976,
+    "depth": 10
+   },
+   "tim_linear": {
+    "cmp": 18598,
+    "peakAux": 496,
+    "allocs": 15,
+    "auxTotal": 1984,
+    "depth": 0
+   },
+   "tim_binary": {
+    "cmp": 7750,
+    "peakAux": 496,
+    "allocs": 15,
+    "auxTotal": 1984,
+    "depth": 0
+   },
+   "tim_gallop": {
+    "cmp": 6920,
+    "peakAux": 95,
+    "allocs": 15,
+    "auxTotal": 734,
+    "depth": 0
+   }
+  },
+  "rotated": {
+   "insertion": {
+    "cmp": 221757,
+    "peakAux": 0,
+    "allocs": 0,
+    "auxTotal": 0,
+    "depth": 0
+   },
+   "quick": {
+    "cmp": 12384,
+    "peakAux": 0,
+    "allocs": 0,
+    "auxTotal": 0,
+    "depth": 9
+   },
+   "merge_full": {
+    "cmp": 5453,
+    "peakAux": 1000,
+    "allocs": 1,
+    "auxTotal": 1000,
+    "depth": 10
+   },
+   "merge_half": {
+    "cmp": 5453,
+    "peakAux": 500,
+    "allocs": 1,
+    "auxTotal": 500,
+    "depth": 10
+   },
+   "merge_per": {
+    "cmp": 5453,
+    "peakAux": 1000,
+    "allocs": 999,
+    "auxTotal": 9976,
+    "depth": 10
+   },
+   "tim_linear": {
+    "cmp": 1670,
+    "peakAux": 329,
+    "allocs": 1,
+    "auxTotal": 329,
+    "depth": 0
+   },
+   "tim_binary": {
+    "cmp": 1670,
+    "peakAux": 329,
+    "allocs": 1,
+    "auxTotal": 329,
+    "depth": 0
+   },
+   "tim_gallop": {
+    "cmp": 1026,
+    "peakAux": 329,
+    "allocs": 1,
+    "auxTotal": 329,
+    "depth": 0
+   }
+  },
+  "ksorted": {
+   "insertion": {
+    "cmp": 2356,
+    "peakAux": 0,
+    "allocs": 0,
+    "auxTotal": 0,
+    "depth": 0
+   },
+   "quick": {
+    "cmp": 13333,
+    "peakAux": 0,
+    "allocs": 0,
+    "auxTotal": 0,
+    "depth": 8
+   },
+   "merge_full": {
+    "cmp": 5548,
+    "peakAux": 1000,
+    "allocs": 1,
+    "auxTotal": 1000,
+    "depth": 10
+   },
+   "merge_half": {
+    "cmp": 5548,
+    "peakAux": 500,
+    "allocs": 1,
+    "auxTotal": 500,
+    "depth": 10
+   },
+   "merge_per": {
+    "cmp": 5548,
+    "peakAux": 1000,
+    "allocs": 999,
+    "auxTotal": 9976,
+    "depth": 10
+   },
+   "tim_linear": {
+    "cmp": 4310,
+    "peakAux": 496,
+    "allocs": 15,
+    "auxTotal": 1984,
+    "depth": 0
+   },
+   "tim_binary": {
+    "cmp": 6411,
+    "peakAux": 496,
+    "allocs": 15,
+    "auxTotal": 1984,
+    "depth": 0
+   },
+   "tim_gallop": {
+    "cmp": 4756,
+    "peakAux": 3,
+    "allocs": 13,
+    "auxTotal": 24,
+    "depth": 0
+   }
+  },
+  "alternating": {
+   "insertion": {
+    "cmp": 250749,
+    "peakAux": 0,
+    "allocs": 0,
+    "auxTotal": 0,
+    "depth": 0
+   },
+   "quick": {
+    "cmp": 12981,
+    "peakAux": 0,
+    "allocs": 0,
+    "auxTotal": 0,
+    "depth": 9
+   },
+   "merge_full": {
+    "cmp": 7477,
+    "peakAux": 1000,
+    "allocs": 1,
+    "auxTotal": 1000,
+    "depth": 10
+   },
+   "merge_half": {
+    "cmp": 7477,
+    "peakAux": 500,
+    "allocs": 1,
+    "auxTotal": 500,
+    "depth": 10
+   },
+   "merge_per": {
+    "cmp": 7477,
+    "peakAux": 1000,
+    "allocs": 999,
+    "auxTotal": 9976,
+    "depth": 10
+   },
+   "tim_linear": {
+    "cmp": 19400,
+    "peakAux": 496,
+    "allocs": 15,
+    "auxTotal": 1984,
+    "depth": 0
+   },
+   "tim_binary": {
+    "cmp": 7732,
+    "peakAux": 496,
+    "allocs": 15,
+    "auxTotal": 1984,
+    "depth": 0
+   },
+   "tim_gallop": {
+    "cmp": 5915,
+    "peakAux": 496,
+    "allocs": 15,
+    "auxTotal": 1240,
+    "depth": 0
+   }
+  },
+  "saw100": {
+   "insertion": {
+    "cmp": 223749,
+    "peakAux": 0,
+    "allocs": 0,
+    "auxTotal": 0,
+    "depth": 0
+   },
+   "quick": {
+    "cmp": 17620,
+    "peakAux": 0,
+    "allocs": 0,
+    "auxTotal": 0,
+    "depth": 6
+   },
+   "merge_full": {
+    "cmp": 6987,
+    "peakAux": 1000,
+    "allocs": 1,
+    "auxTotal": 1000,
+    "depth": 10
+   },
+   "merge_half": {
+    "cmp": 6987,
+    "peakAux": 500,
+    "allocs": 1,
+    "auxTotal": 500,
+    "depth": 10
+   },
+   "merge_per": {
+    "cmp": 6987,
+    "peakAux": 1000,
+    "allocs": 999,
+    "auxTotal": 9976,
+    "depth": 10
+   },
+   "tim_linear": {
+    "cmp": 4578,
+    "peakAux": 400,
+    "allocs": 9,
+    "auxTotal": 1500,
+    "depth": 0
+   },
+   "tim_binary": {
+    "cmp": 4578,
+    "peakAux": 400,
+    "allocs": 9,
+    "auxTotal": 1500,
+    "depth": 0
+   },
+   "tim_gallop": {
+    "cmp": 4594,
+    "peakAux": 396,
+    "allocs": 9,
+    "auxTotal": 1485,
+    "depth": 0
+   }
+  },
+  "alt3": {
+   "insertion": {
+    "cmp": 333166,
+    "peakAux": 0,
+    "allocs": 0,
+    "auxTotal": 0,
+    "depth": 0
+   },
+   "quick": {
+    "cmp": 12794,
+    "peakAux": 0,
+    "allocs": 0,
+    "auxTotal": 0,
+    "depth": 9
+   },
+   "merge_full": {
+    "cmp": 7406,
+    "peakAux": 1000,
+    "allocs": 1,
+    "auxTotal": 1000,
+    "depth": 10
+   },
+   "merge_half": {
+    "cmp": 7406,
+    "peakAux": 500,
+    "allocs": 1,
+    "auxTotal": 500,
+    "depth": 10
+   },
+   "merge_per": {
+    "cmp": 7406,
+    "peakAux": 1000,
+    "allocs": 999,
+    "auxTotal": 9976,
+    "depth": 10
+   },
+   "tim_linear": {
+    "cmp": 24258,
+    "peakAux": 496,
+    "allocs": 15,
+    "auxTotal": 1984,
+    "depth": 0
+   },
+   "tim_binary": {
+    "cmp": 7812,
+    "peakAux": 496,
+    "allocs": 15,
+    "auxTotal": 1984,
+    "depth": 0
+   },
+   "tim_gallop": {
+    "cmp": 6135,
+    "peakAux": 495,
+    "allocs": 15,
+    "auxTotal": 1485,
+    "depth": 0
+   }
+  },
+  "partial_rev20": {
+   "insertion": {
+    "cmp": 20899,
+    "peakAux": 0,
+    "allocs": 0,
+    "auxTotal": 0,
+    "depth": 0
+   },
+   "quick": {
+    "cmp": 12429,
+    "peakAux": 0,
+    "allocs": 0,
+    "auxTotal": 0,
+    "depth": 9
+   },
+   "merge_full": {
+    "cmp": 5058,
+    "peakAux": 1000,
+    "allocs": 1,
+    "auxTotal": 1000,
+    "depth": 10
+   },
+   "merge_half": {
+    "cmp": 5058,
+    "peakAux": 500,
+    "allocs": 1,
+    "auxTotal": 500,
+    "depth": 10
+   },
+   "merge_per": {
+    "cmp": 5058,
+    "peakAux": 1000,
+    "allocs": 999,
+    "auxTotal": 9976,
+    "depth": 10
+   },
+   "tim_linear": {
+    "cmp": 1652,
+    "peakAux": 327,
+    "allocs": 2,
+    "auxTotal": 455,
+    "depth": 0
+   },
+   "tim_binary": {
+    "cmp": 1652,
+    "peakAux": 327,
+    "allocs": 2,
+    "auxTotal": 455,
+    "depth": 0
+   },
+   "tim_gallop": {
+    "cmp": 1029,
+    "peakAux": 1,
+    "allocs": 1,
+    "auxTotal": 1,
+    "depth": 0
+   }
+  },
+  "lognormal": {
+   "insertion": {
+    "cmp": 243397,
+    "peakAux": 0,
+    "allocs": 0,
+    "auxTotal": 0,
+    "depth": 0
+   },
+   "quick": {
+    "cmp": 14662,
+    "peakAux": 0,
+    "allocs": 0,
+    "auxTotal": 0,
+    "depth": 7
+   },
+   "merge_full": {
+    "cmp": 8702,
+    "peakAux": 1000,
+    "allocs": 1,
+    "auxTotal": 1000,
+    "depth": 10
+   },
+   "merge_half": {
+    "cmp": 8702,
+    "peakAux": 500,
+    "allocs": 1,
+    "auxTotal": 500,
+    "depth": 10
+   },
+   "merge_per": {
+    "cmp": 8702,
+    "peakAux": 1000,
+    "allocs": 999,
+    "auxTotal": 9976,
+    "depth": 10
+   },
+   "tim_linear": {
+    "cmp": 19961,
+    "peakAux": 496,
+    "allocs": 15,
+    "auxTotal": 1984,
+    "depth": 0
+   },
+   "tim_binary": {
+    "cmp": 8628,
+    "peakAux": 496,
+    "allocs": 15,
+    "auxTotal": 1984,
+    "depth": 0
+   },
+   "tim_gallop": {
+    "cmp": 8634,
+    "peakAux": 496,
+    "allocs": 15,
+    "auxTotal": 1970,
+    "depth": 0
+   }
+  },
+  "head_rand10": {
+   "insertion": {
+    "cmp": 3345,
+    "peakAux": 0,
+    "allocs": 0,
+    "auxTotal": 0,
+    "depth": 0
+   },
+   "quick": {
+    "cmp": 12175,
+    "peakAux": 0,
+    "allocs": 0,
+    "auxTotal": 0,
+    "depth": 9
+   },
+   "merge_full": {
+    "cmp": 5137,
+    "peakAux": 1000,
+    "allocs": 1,
+    "auxTotal": 1000,
+    "depth": 10
+   },
+   "merge_half": {
+    "cmp": 5137,
+    "peakAux": 500,
+    "allocs": 1,
+    "auxTotal": 500,
+    "depth": 10
+   },
+   "merge_per": {
+    "cmp": 5137,
+    "peakAux": 1000,
+    "allocs": 999,
+    "auxTotal": 9976,
+    "depth": 10
+   },
+   "tim_linear": {
+    "cmp": 2644,
+    "peakAux": 126,
+    "allocs": 2,
+    "auxTotal": 189,
+    "depth": 0
+   },
+   "tim_binary": {
+    "cmp": 1663,
+    "peakAux": 126,
+    "allocs": 2,
+    "auxTotal": 189,
+    "depth": 0
+   },
+   "tim_gallop": {
+    "cmp": 1553,
+    "peakAux": 37,
+    "allocs": 1,
+    "auxTotal": 37,
+    "depth": 0
+   }
+  },
+  "tail_rand10": {
+   "insertion": {
+    "cmp": 3348,
+    "peakAux": 0,
+    "allocs": 0,
+    "auxTotal": 0,
+    "depth": 0
+   },
+   "quick": {
+    "cmp": 12229,
+    "peakAux": 0,
+    "allocs": 0,
+    "auxTotal": 0,
+    "depth": 8
+   },
+   "merge_full": {
+    "cmp": 5191,
+    "peakAux": 1000,
+    "allocs": 1,
+    "auxTotal": 1000,
+    "depth": 10
+   },
+   "merge_half": {
+    "cmp": 5191,
+    "peakAux": 500,
+    "allocs": 1,
+    "auxTotal": 500,
+    "depth": 10
+   },
+   "merge_per": {
+    "cmp": 5191,
+    "peakAux": 1000,
+    "allocs": 999,
+    "auxTotal": 9976,
+    "depth": 10
+   },
+   "tim_linear": {
+    "cmp": 2544,
+    "peakAux": 98,
+    "allocs": 2,
+    "auxTotal": 133,
+    "depth": 0
+   },
+   "tim_binary": {
+    "cmp": 1514,
+    "peakAux": 98,
+    "allocs": 2,
+    "auxTotal": 133,
+    "depth": 0
+   },
+   "tim_gallop": {
+    "cmp": 1465,
+    "peakAux": 35,
+    "allocs": 2,
+    "auxTotal": 37,
+    "depth": 0
+   }
+  },
+  "tail_append5": {
+   "insertion": {
+    "cmp": 22550,
+    "peakAux": 0,
+    "allocs": 0,
+    "auxTotal": 0,
+    "depth": 0
+   },
+   "quick": {
+    "cmp": 21868,
+    "peakAux": 0,
+    "allocs": 0,
+    "auxTotal": 0,
+    "depth": 8
+   },
+   "merge_full": {
+    "cmp": 5180,
+    "peakAux": 1000,
+    "allocs": 1,
+    "auxTotal": 1000,
+    "depth": 10
+   },
+   "merge_half": {
+    "cmp": 5180,
+    "peakAux": 500,
+    "allocs": 1,
+    "auxTotal": 500,
+    "depth": 10
+   },
+   "merge_per": {
+    "cmp": 5180,
+    "peakAux": 1000,
+    "allocs": 999,
+    "auxTotal": 9976,
+    "depth": 10
+   },
+   "tim_linear": {
+    "cmp": 2506,
+    "peakAux": 50,
+    "allocs": 1,
+    "auxTotal": 50,
+    "depth": 0
+   },
+   "tim_binary": {
+    "cmp": 2061,
+    "peakAux": 50,
+    "allocs": 1,
+    "auxTotal": 50,
+    "depth": 0
+   },
+   "tim_gallop": {
+    "cmp": 1636,
+    "peakAux": 50,
+    "allocs": 1,
+    "auxTotal": 50,
+    "depth": 0
+   }
+  },
+  "_summary": {
+   "insertion": {
+    "peakAux": [
+     0,
+     0,
+     0
+    ],
+    "allocs": [
+     0,
+     0,
+     0
+    ],
+    "auxTotal": [
+     0,
+     0,
+     0
+    ],
+    "depth": [
+     0,
+     0,
+     0
+    ],
+    "cmp": [
+     999,
+     125749,
+     499500
+    ]
+   },
+   "quick": {
+    "peakAux": [
+     0,
+     0,
+     0
+    ],
+    "allocs": [
+     0,
+     0,
+     0
+    ],
+    "auxTotal": [
+     0,
+     0,
+     0
+    ],
+    "depth": [
+     6,
+     8,
+     9
+    ],
+    "cmp": [
+     11997,
+     13333,
+     26723
+    ]
+   },
+   "merge_full": {
+    "peakAux": [
+     1000,
+     1000,
+     1000
+    ],
+    "allocs": [
+     1,
+     1,
+     1
+    ],
+    "auxTotal": [
+     1000,
+     1000,
+     1000
+    ],
+    "depth": [
+     10,
+     10,
+     10
+    ],
+    "cmp": [
+     4932,
+     6278,
+     8709
+    ]
+   },
+   "merge_half": {
+    "peakAux": [
+     500,
+     500,
+     500
+    ],
+    "allocs": [
+     1,
+     1,
+     1
+    ],
+    "auxTotal": [
+     500,
+     500,
+     500
+    ],
+    "depth": [
+     10,
+     10,
+     10
+    ],
+    "cmp": [
+     4932,
+     6278,
+     8709
+    ]
+   },
+   "merge_per": {
+    "peakAux": [
+     1000,
+     1000,
+     1000
+    ],
+    "allocs": [
+     999,
+     999,
+     999
+    ],
+    "auxTotal": [
+     9976,
+     9976,
+     9976
+    ],
+    "depth": [
+     10,
+     10,
+     10
+    ],
+    "cmp": [
+     4932,
+     6278,
+     8709
+    ]
+   },
+   "tim_linear": {
+    "peakAux": [
+     0,
+     496,
+     500
+    ],
+    "allocs": [
+     0,
+     12,
+     15
+    ],
+    "auxTotal": [
+     0,
+     1487,
+     1984
+    ],
+    "depth": [
+     0,
+     0,
+     0
+    ],
+    "cmp": [
+     999,
+     4578,
+     24258
+    ]
+   },
+   "tim_binary": {
+    "peakAux": [
+     0,
+     496,
+     500
+    ],
+    "allocs": [
+     0,
+     12,
+     15
+    ],
+    "auxTotal": [
+     0,
+     1487,
+     1984
+    ],
+    "depth": [
+     0,
+     0,
+     0
+    ],
+    "cmp": [
+     999,
+     5994,
+     8628
+    ]
+   },
+   "tim_gallop": {
+    "peakAux": [
+     0,
+     372,
+     499
+    ],
+    "allocs": [
+     0,
+     11,
+     15
+    ],
+    "auxTotal": [
+     0,
+     526,
+     1970
+    ],
+    "depth": [
+     0,
+     0,
+     0
+    ],
+    "cmp": [
+     999,
+     3432,
+     8639
+    ]
+   }
+  }
+ },
+ "5000": {
+  "sorted": {
+   "insertion": {
+    "cmp": 4999,
+    "peakAux": 0,
+    "allocs": 0,
+    "auxTotal": 0,
+    "depth": 0
+   },
+   "quick": {
+    "cmp": 72709,
+    "peakAux": 0,
+    "allocs": 0,
+    "auxTotal": 0,
+    "depth": 12
+   },
+   "merge_full": {
+    "cmp": 29804,
+    "peakAux": 5000,
+    "allocs": 1,
+    "auxTotal": 5000,
+    "depth": 13
+   },
+   "merge_half": {
+    "cmp": 29804,
+    "peakAux": 2500,
+    "allocs": 1,
+    "auxTotal": 2500,
+    "depth": 13
+   },
+   "merge_per": {
+    "cmp": 29804,
+    "peakAux": 5000,
+    "allocs": 4999,
+    "auxTotal": 61808,
+    "depth": 13
+   },
+   "tim_linear": {
+    "cmp": 4999,
+    "peakAux": 0,
+    "allocs": 0,
+    "auxTotal": 0,
+    "depth": 0
+   },
+   "tim_binary": {
+    "cmp": 4999,
+    "peakAux": 0,
+    "allocs": 0,
+    "auxTotal": 0,
+    "depth": 0
+   },
+   "tim_gallop": {
+    "cmp": 4999,
+    "peakAux": 0,
+    "allocs": 0,
+    "auxTotal": 0,
+    "depth": 0
+   }
+  },
+  "nearly1": {
+   "insertion": {
+    "cmp": 71218,
+    "peakAux": 0,
+    "allocs": 0,
+    "auxTotal": 0,
+    "depth": 0
+   },
+   "quick": {
+    "cmp": 72724,
+    "peakAux": 0,
+    "allocs": 0,
+    "auxTotal": 0,
+    "depth": 12
+   },
+   "merge_full": {
+    "cmp": 40884,
+    "peakAux": 5000,
+    "allocs": 1,
+    "auxTotal": 5000,
+    "depth": 13
+   },
+   "merge_half": {
+    "cmp": 40884,
+    "peakAux": 2500,
+    "allocs": 1,
+    "auxTotal": 2500,
+    "depth": 13
+   },
+   "merge_per": {
+    "cmp": 40884,
+    "peakAux": 5000,
+    "allocs": 4999,
+    "auxTotal": 61808,
+    "depth": 13
+   },
+   "tim_linear": {
+    "cmp": 28364,
+    "peakAux": 2395,
+    "allocs": 46,
+    "auxTotal": 11441,
+    "depth": 0
+   },
+   "tim_binary": {
+    "cmp": 29205,
+    "peakAux": 2395,
+    "allocs": 46,
+    "auxTotal": 11441,
+    "depth": 0
+   },
+   "tim_gallop": {
+    "cmp": 7876,
+    "peakAux": 2160,
+    "allocs": 42,
+    "auxTotal": 6552,
+    "depth": 0
+   }
+  },
+  "nearly2": {
+   "insertion": {
+    "cmp": 167803,
+    "peakAux": 0,
+    "allocs": 0,
+    "auxTotal": 0,
+    "depth": 0
+   },
+   "quick": {
+    "cmp": 72802,
+    "peakAux": 0,
+    "allocs": 0,
+    "auxTotal": 0,
+    "depth": 12
+   },
+   "merge_full": {
+    "cmp": 43355,
+    "peakAux": 5000,
+    "allocs": 1,
+    "auxTotal": 5000,
+    "depth": 13
+   },
+   "merge_half": {
+    "cmp": 43355,
+    "peakAux": 2500,
+    "allocs": 1,
+    "auxTotal": 2500,
+    "depth": 13
+   },
+   "merge_per": {
+    "cmp": 43355,
+    "peakAux": 5000,
+    "allocs": 4999,
+    "auxTotal": 61808,
+    "depth": 13
+   },
+   "tim_linear": {
+    "cmp": 34933,
+    "peakAux": 2480,
+    "allocs": 81,
+    "auxTotal": 13618,
+    "depth": 0
+   },
+   "tim_binary": {
+    "cmp": 37298,
+    "peakAux": 2480,
+    "allocs": 81,
+    "auxTotal": 13618,
+    "depth": 0
+   },
+   "tim_gallop": {
+    "cmp": 11868,
+    "peakAux": 2399,
+    "allocs": 75,
+    "auxTotal": 9212,
+    "depth": 0
+   }
+  },
+  "nearly5": {
+   "insertion": {
+    "cmp": 411336,
+    "peakAux": 0,
+    "allocs": 0,
+    "auxTotal": 0,
+    "depth": 0
+   },
+   "quick": {
+    "cmp": 73456,
+    "peakAux": 0,
+    "allocs": 0,
+    "auxTotal": 0,
+    "depth": 12
+   },
+   "merge_full": {
+    "cmp": 46966,
+    "peakAux": 5000,
+    "allocs": 1,
+    "auxTotal": 5000,
+    "depth": 13
+   },
+   "merge_half": {
+    "cmp": 46966,
+    "peakAux": 2500,
+    "allocs": 1,
+    "auxTotal": 2500,
+    "depth": 13
+   },
+   "merge_per": {
+    "cmp": 46966,
+    "peakAux": 5000,
+    "allocs": 4999,
+    "auxTotal": 61808,
+    "depth": 13
+   },
+   "tim_linear": {
+    "cmp": 42159,
+    "peakAux": 2483,
+    "allocs": 119,
+    "auxTotal": 16163,
+    "depth": 0
+   },
+   "tim_binary": {
+    "cmp": 46779,
+    "peakAux": 2483,
+    "allocs": 119,
+    "auxTotal": 16163,
+    "depth": 0
+   },
+   "tim_gallop": {
+    "cmp": 20244,
+    "peakAux": 2444,
+    "allocs": 111,
+    "auxTotal": 11688,
+    "depth": 0
+   }
+  },
+  "nearly10": {
+   "insertion": {
+    "cmp": 760571,
+    "peakAux": 0,
+    "allocs": 0,
+    "auxTotal": 0,
+    "depth": 0
+   },
+   "quick": {
+    "cmp": 75028,
+    "peakAux": 0,
+    "allocs": 0,
+    "auxTotal": 0,
+    "depth": 11
+   },
+   "merge_full": {
+    "cmp": 49281,
+    "peakAux": 5000,
+    "allocs": 1,
+    "auxTotal": 5000,
+    "depth": 13
+   },
+   "merge_half": {
+    "cmp": 49281,
+    "peakAux": 2500,
+    "allocs": 1,
+    "auxTotal": 2500,
+    "depth": 13
+   },
+   "merge_per": {
+    "cmp": 49281,
+    "peakAux": 5000,
+    "allocs": 4999,
+    "auxTotal": 61808,
+    "depth": 13
+   },
+   "tim_linear": {
+    "cmp": 48481,
+    "peakAux": 2437,
+    "allocs": 124,
+    "auxTotal": 16942,
+    "depth": 0
+   },
+   "tim_binary": {
+    "cmp": 52115,
+    "peakAux": 2437,
+    "allocs": 124,
+    "auxTotal": 16942,
+    "depth": 0
+   },
+   "tim_gallop": {
+    "cmp": 26621,
+    "peakAux": 2428,
+    "allocs": 122,
+    "auxTotal": 14590,
+    "depth": 0
+   }
+  },
+  "random": {
+   "insertion": {
+    "cmp": 6252122,
+    "peakAux": 0,
+    "allocs": 0,
+    "auxTotal": 0,
+    "depth": 0
+   },
+   "quick": {
+    "cmp": 89732,
+    "peakAux": 0,
+    "allocs": 0,
+    "auxTotal": 0,
+    "depth": 9
+   },
+   "merge_full": {
+    "cmp": 55194,
+    "peakAux": 5000,
+    "allocs": 1,
+    "auxTotal": 5000,
+    "depth": 13
+   },
+   "merge_half": {
+    "cmp": 55194,
+    "peakAux": 2500,
+    "allocs": 1,
+    "auxTotal": 2500,
+    "depth": 13
+   },
+   "merge_per": {
+    "cmp": 55194,
+    "peakAux": 5000,
+    "allocs": 4999,
+    "auxTotal": 61808,
+    "depth": 13
+   },
+   "tim_linear": {
+    "cmp": 87968,
+    "peakAux": 2440,
+    "allocs": 124,
+    "auxTotal": 17160,
+    "depth": 0
+   },
+   "tim_binary": {
+    "cmp": 54874,
+    "peakAux": 2440,
+    "allocs": 124,
+    "auxTotal": 17160,
+    "depth": 0
+   },
+   "tim_gallop": {
+    "cmp": 54890,
+    "peakAux": 2440,
+    "allocs": 124,
+    "auxTotal": 16988,
+    "depth": 0
+   }
+  },
+  "rev": {
+   "insertion": {
+    "cmp": 12497500,
+    "peakAux": 0,
+    "allocs": 0,
+    "auxTotal": 0,
+    "depth": 0
+   },
+   "quick": {
+    "cmp": 72711,
+    "peakAux": 0,
+    "allocs": 0,
+    "auxTotal": 0,
+    "depth": 12
+   },
+   "merge_full": {
+    "cmp": 32004,
+    "peakAux": 5000,
+    "allocs": 1,
+    "auxTotal": 5000,
+    "depth": 13
+   },
+   "merge_half": {
+    "cmp": 32004,
+    "peakAux": 2500,
+    "allocs": 1,
+    "auxTotal": 2500,
+    "depth": 13
+   },
+   "merge_per": {
+    "cmp": 32004,
+    "peakAux": 5000,
+    "allocs": 4999,
+    "auxTotal": 61808,
+    "depth": 13
+   },
+   "tim_linear": {
+    "cmp": 4999,
+    "peakAux": 0,
+    "allocs": 0,
+    "auxTotal": 0,
+    "depth": 0
+   },
+   "tim_binary": {
+    "cmp": 4999,
+    "peakAux": 0,
+    "allocs": 0,
+    "auxTotal": 0,
+    "depth": 0
+   },
+   "tim_gallop": {
+    "cmp": 4999,
+    "peakAux": 0,
+    "allocs": 0,
+    "auxTotal": 0,
+    "depth": 0
+   }
+  },
+  "near_rev": {
+   "insertion": {
+    "cmp": 12339547,
+    "peakAux": 0,
+    "allocs": 0,
+    "auxTotal": 0,
+    "depth": 0
+   },
+   "quick": {
+    "cmp": 204678,
+    "peakAux": 0,
+    "allocs": 0,
+    "auxTotal": 0,
+    "depth": 11
+   },
+   "merge_full": {
+    "cmp": 44978,
+    "peakAux": 5000,
+    "allocs": 1,
+    "auxTotal": 5000,
+    "depth": 13
+   },
+   "merge_half": {
+    "cmp": 44978,
+    "peakAux": 2500,
+    "allocs": 1,
+    "auxTotal": 2500,
+    "depth": 13
+   },
+   "merge_per": {
+    "cmp": 44978,
+    "peakAux": 5000,
+    "allocs": 4999,
+    "auxTotal": 61808,
+    "depth": 13
+   },
+   "tim_linear": {
+    "cmp": 59530,
+    "peakAux": 2480,
+    "allocs": 81,
+    "auxTotal": 13618,
+    "depth": 0
+   },
+   "tim_binary": {
+    "cmp": 38486,
+    "peakAux": 2480,
+    "allocs": 81,
+    "auxTotal": 13618,
+    "depth": 0
+   },
+   "tim_gallop": {
+    "cmp": 12587,
+    "peakAux": 2480,
+    "allocs": 81,
+    "auxTotal": 13559,
+    "depth": 0
+   }
+  },
+  "few": {
+   "insertion": {
+    "cmp": 5660953,
+    "peakAux": 0,
+    "allocs": 0,
+    "auxTotal": 0,
+    "depth": 0
+   },
+   "quick": {
+    "cmp": 80814,
+    "peakAux": 0,
+    "allocs": 0,
+    "auxTotal": 0,
+    "depth": 11
+   },
+   "merge_full": {
+    "cmp": 53358,
+    "peakAux": 5000,
+    "allocs": 1,
+    "auxTotal": 5000,
+    "depth": 13
+   },
+   "merge_half": {
+    "cmp": 53358,
+    "peakAux": 2500,
+    "allocs": 1,
+    "auxTotal": 2500,
+    "depth": 13
+   },
+   "merge_per": {
+    "cmp": 53358,
+    "peakAux": 5000,
+    "allocs": 4999,
+    "auxTotal": 61808,
+    "depth": 13
+   },
+   "tim_linear": {
+    "cmp": 81328,
+    "peakAux": 2440,
+    "allocs": 124,
+    "auxTotal": 17160,
+    "depth": 0
+   },
+   "tim_binary": {
+    "cmp": 53151,
+    "peakAux": 2440,
+    "allocs": 124,
+    "auxTotal": 17160,
+    "depth": 0
+   },
+   "tim_gallop": {
+    "cmp": 35251,
+    "peakAux": 2179,
+    "allocs": 124,
+    "auxTotal": 15231,
+    "depth": 0
+   }
+  },
+  "saw": {
+   "insertion": {
+    "cmp": 6027064,
+    "peakAux": 0,
+    "allocs": 0,
+    "auxTotal": 0,
+    "depth": 0
+   },
+   "quick": {
+    "cmp": 84915,
+    "peakAux": 0,
+    "allocs": 0,
+    "auxTotal": 0,
+    "depth": 10
+   },
+   "merge_full": {
+    "cmp": 50016,
+    "peakAux": 5000,
+    "allocs": 1,
+    "auxTotal": 5000,
+    "depth": 13
+   },
+   "merge_half": {
+    "cmp": 50016,
+    "peakAux": 2500,
+    "allocs": 1,
+    "auxTotal": 2500,
+    "depth": 13
+   },
+   "merge_per": {
+    "cmp": 50016,
+    "peakAux": 5000,
+    "allocs": 4999,
+    "auxTotal": 61808,
+    "depth": 13
+   },
+   "tim_linear": {
+    "cmp": 74069,
+    "peakAux": 2440,
+    "allocs": 124,
+    "auxTotal": 17160,
+    "depth": 0
+   },
+   "tim_binary": {
+    "cmp": 48920,
+    "peakAux": 2440,
+    "allocs": 124,
+    "auxTotal": 17160,
+    "depth": 0
+   },
+   "tim_gallop": {
+    "cmp": 37837,
+    "peakAux": 2359,
+    "allocs": 124,
+    "auxTotal": 16563,
+    "depth": 0
+   }
+  },
+  "organ": {
+   "insertion": {
+    "cmp": 6252499,
+    "peakAux": 0,
+    "allocs": 0,
+    "auxTotal": 0,
+    "depth": 0
+   },
+   "quick": {
+    "cmp": 177080,
+    "peakAux": 0,
+    "allocs": 0,
+    "auxTotal": 0,
+    "depth": 7
+   },
+   "merge_full": {
+    "cmp": 33403,
+    "peakAux": 5000,
+    "allocs": 1,
+    "auxTotal": 5000,
+    "depth": 13
+   },
+   "merge_half": {
+    "cmp": 33403,
+    "peakAux": 2500,
+    "allocs": 1,
+    "auxTotal": 2500,
+    "depth": 13
+   },
+   "merge_per": {
+    "cmp": 33403,
+    "peakAux": 5000,
+    "allocs": 4999,
+    "auxTotal": 61808,
+    "depth": 13
+   },
+   "tim_linear": {
+    "cmp": 9998,
+    "peakAux": 2499,
+    "allocs": 1,
+    "auxTotal": 2499,
+    "depth": 0
+   },
+   "tim_binary": {
+    "cmp": 9998,
+    "peakAux": 2499,
+    "allocs": 1,
+    "auxTotal": 2499,
+    "depth": 0
+   },
+   "tim_gallop": {
+    "cmp": 9998,
+    "peakAux": 2499,
+    "allocs": 1,
+    "auxTotal": 2499,
+    "depth": 0
+   }
+  },
+  "pipeorgan": {
+   "insertion": {
+    "cmp": 6250000,
+    "peakAux": 0,
+    "allocs": 0,
+    "auxTotal": 0,
+    "depth": 0
+   },
+   "quick": {
+    "cmp": 178030,
+    "peakAux": 0,
+    "allocs": 0,
+    "auxTotal": 0,
+    "depth": 8
+   },
+   "merge_full": {
+    "cmp": 33403,
+    "peakAux": 5000,
+    "allocs": 1,
+    "auxTotal": 5000,
+    "depth": 13
+   },
+   "merge_half": {
+    "cmp": 33403,
+    "peakAux": 2500,
+    "allocs": 1,
+    "auxTotal": 2500,
+    "depth": 13
+   },
+   "merge_per": {
+    "cmp": 33403,
+    "peakAux": 5000,
+    "allocs": 4999,
+    "auxTotal": 61808,
+    "depth": 13
+   },
+   "tim_linear": {
+    "cmp": 9998,
+    "peakAux": 2500,
+    "allocs": 1,
+    "auxTotal": 2500,
+    "depth": 0
+   },
+   "tim_binary": {
+    "cmp": 9998,
+    "peakAux": 2500,
+    "allocs": 1,
+    "auxTotal": 2500,
+    "depth": 0
+   },
+   "tim_gallop": {
+    "cmp": 9998,
+    "peakAux": 2499,
+    "allocs": 1,
+    "auxTotal": 2499,
+    "depth": 0
+   }
+  },
+  "blocks": {
+   "insertion": {
+    "cmp": 128774,
+    "peakAux": 0,
+    "allocs": 0,
+    "auxTotal": 0,
+    "depth": 0
+   },
+   "quick": {
+    "cmp": 82577,
+    "peakAux": 0,
+    "allocs": 0,
+    "auxTotal": 0,
+    "depth": 9
+   },
+   "merge_full": {
+    "cmp": 42252,
+    "peakAux": 5000,
+    "allocs": 1,
+    "auxTotal": 5000,
+    "depth": 13
+   },
+   "merge_half": {
+    "cmp": 42252,
+    "peakAux": 2500,
+    "allocs": 1,
+    "auxTotal": 2500,
+    "depth": 13
+   },
+   "merge_per": {
+    "cmp": 42252,
+    "peakAux": 5000,
+    "allocs": 4999,
+    "auxTotal": 61808,
+    "depth": 13
+   },
+   "tim_linear": {
+    "cmp": 69595,
+    "peakAux": 2440,
+    "allocs": 124,
+    "auxTotal": 17160,
+    "depth": 0
+   },
+   "tim_binary": {
+    "cmp": 41477,
+    "peakAux": 2440,
+    "allocs": 124,
+    "auxTotal": 17160,
+    "depth": 0
+   },
+   "tim_gallop": {
+    "cmp": 29870,
+    "peakAux": 40,
+    "allocs": 100,
+    "auxTotal": 2919,
+    "depth": 0
+   }
+  },
+  "halfsorted": {
+   "insertion": {
+    "cmp": 3128749,
+    "peakAux": 0,
+    "allocs": 0,
+    "auxTotal": 0,
+    "depth": 0
+   },
+   "quick": {
+    "cmp": 178021,
+    "peakAux": 0,
+    "allocs": 0,
+    "auxTotal": 0,
+    "depth": 7
+   },
+   "merge_full": {
+    "cmp": 32303,
+    "peakAux": 5000,
+    "allocs": 1,
+    "auxTotal": 5000,
+    "depth": 13
+   },
+   "merge_half": {
+    "cmp": 32303,
+    "peakAux": 2500,
+    "allocs": 1,
+    "auxTotal": 2500,
+    "depth": 13
+   },
+   "merge_per": {
+    "cmp": 32303,
+    "peakAux": 5000,
+    "allocs": 4999,
+    "auxTotal": 61808,
+    "depth": 13
+   },
+   "tim_linear": {
+    "cmp": 9998,
+    "peakAux": 2500,
+    "allocs": 1,
+    "auxTotal": 2500,
+    "depth": 0
+   },
+   "tim_binary": {
+    "cmp": 9998,
+    "peakAux": 2500,
+    "allocs": 1,
+    "auxTotal": 2500,
+    "depth": 0
+   },
+   "tim_gallop": {
+    "cmp": 9998,
+    "peakAux": 2499,
+    "allocs": 1,
+    "auxTotal": 2499,
+    "depth": 0
+   }
+  },
+  "shuffled_runs": {
+   "insertion": {
+    "cmp": 252751,
+    "peakAux": 0,
+    "allocs": 0,
+    "auxTotal": 0,
+    "depth": 0
+   },
+   "quick": {
+    "cmp": 83277,
+    "peakAux": 0,
+    "allocs": 0,
+    "auxTotal": 0,
+    "depth": 9
+   },
+   "merge_full": {
+    "cmp": 44646,
+    "peakAux": 5000,
+    "allocs": 1,
+    "auxTotal": 5000,
+    "depth": 13
+   },
+   "merge_half": {
+    "cmp": 44646,
+    "peakAux": 2500,
+    "allocs": 1,
+    "auxTotal": 2500,
+    "depth": 13
+   },
+   "merge_per": {
+    "cmp": 44646,
+    "peakAux": 5000,
+    "allocs": 4999,
+    "auxTotal": 61808,
+    "depth": 13
+   },
+   "tim_linear": {
+    "cmp": 76776,
+    "peakAux": 2440,
+    "allocs": 124,
+    "auxTotal": 17160,
+    "depth": 0
+   },
+   "tim_binary": {
+    "cmp": 43471,
+    "peakAux": 2440,
+    "allocs": 124,
+    "auxTotal": 17160,
+    "depth": 0
+   },
+   "tim_gallop": {
+    "cmp": 33486,
+    "peakAux": 80,
+    "allocs": 100,
+    "auxTotal": 4835,
+    "depth": 0
+   }
+  },
+  "rotated": {
+   "insertion": {
+    "cmp": 6185302,
+    "peakAux": 0,
+    "allocs": 0,
+    "auxTotal": 0,
+    "depth": 0
+   },
+   "quick": {
+    "cmp": 138524,
+    "peakAux": 0,
+    "allocs": 0,
+    "auxTotal": 0,
+    "depth": 12
+   },
+   "merge_full": {
+    "cmp": 31051,
+    "peakAux": 5000,
+    "allocs": 1,
+    "auxTotal": 5000,
+    "depth": 13
+   },
+   "merge_half": {
+    "cmp": 31051,
+    "peakAux": 2500,
+    "allocs": 1,
+    "auxTotal": 2500,
+    "depth": 13
+   },
+   "merge_per": {
+    "cmp": 31051,
+    "peakAux": 5000,
+    "allocs": 4999,
+    "auxTotal": 61808,
+    "depth": 13
+   },
+   "tim_linear": {
+    "cmp": 7763,
+    "peakAux": 2236,
+    "allocs": 1,
+    "auxTotal": 2236,
+    "depth": 0
+   },
+   "tim_binary": {
+    "cmp": 7763,
+    "peakAux": 2236,
+    "allocs": 1,
+    "auxTotal": 2236,
+    "depth": 0
+   },
+   "tim_gallop": {
+    "cmp": 5030,
+    "peakAux": 2236,
+    "allocs": 1,
+    "auxTotal": 2236,
+    "depth": 0
+   }
+  },
+  "ksorted": {
+   "insertion": {
+    "cmp": 12141,
+    "peakAux": 0,
+    "allocs": 0,
+    "auxTotal": 0,
+    "depth": 0
+   },
+   "quick": {
+    "cmp": 78244,
+    "peakAux": 0,
+    "allocs": 0,
+    "auxTotal": 0,
+    "depth": 11
+   },
+   "merge_full": {
+    "cmp": 33502,
+    "peakAux": 5000,
+    "allocs": 1,
+    "auxTotal": 5000,
+    "depth": 13
+   },
+   "merge_half": {
+    "cmp": 33502,
+    "peakAux": 2500,
+    "allocs": 1,
+    "auxTotal": 2500,
+    "depth": 13
+   },
+   "merge_per": {
+    "cmp": 33502,
+    "peakAux": 5000,
+    "allocs": 4999,
+    "auxTotal": 61808,
+    "depth": 13
+   },
+   "tim_linear": {
+    "cmp": 28967,
+    "peakAux": 2440,
+    "allocs": 124,
+    "auxTotal": 17160,
+    "depth": 0
+   },
+   "tim_binary": {
+    "cmp": 36594,
+    "peakAux": 2440,
+    "allocs": 124,
+    "auxTotal": 17160,
+    "depth": 0
+   },
+   "tim_gallop": {
+    "cmp": 21828,
+    "peakAux": 5,
+    "allocs": 103,
+    "auxTotal": 192,
+    "depth": 0
+   }
+  },
+  "alternating": {
+   "insertion": {
+    "cmp": 6253749,
+    "peakAux": 0,
+    "allocs": 0,
+    "auxTotal": 0,
+    "depth": 0
+   },
+   "quick": {
+    "cmp": 77683,
+    "peakAux": 0,
+    "allocs": 0,
+    "auxTotal": 0,
+    "depth": 12
+   },
+   "merge_full": {
+    "cmp": 46131,
+    "peakAux": 5000,
+    "allocs": 1,
+    "auxTotal": 5000,
+    "depth": 13
+   },
+   "merge_half": {
+    "cmp": 46131,
+    "peakAux": 2500,
+    "allocs": 1,
+    "auxTotal": 2500,
+    "depth": 13
+   },
+   "merge_per": {
+    "cmp": 46131,
+    "peakAux": 5000,
+    "allocs": 4999,
+    "auxTotal": 61808,
+    "depth": 13
+   },
+   "tim_linear": {
+    "cmp": 80088,
+    "peakAux": 2440,
+    "allocs": 124,
+    "auxTotal": 17160,
+    "depth": 0
+   },
+   "tim_binary": {
+    "cmp": 47705,
+    "peakAux": 2440,
+    "allocs": 124,
+    "auxTotal": 17160,
+    "depth": 0
+   },
+   "tim_gallop": {
+    "cmp": 28803,
+    "peakAux": 2440,
+    "allocs": 124,
+    "auxTotal": 9819,
+    "depth": 0
+   }
+  },
+  "saw100": {
+   "insertion": {
+    "cmp": 6068749,
+    "peakAux": 0,
+    "allocs": 0,
+    "auxTotal": 0,
+    "depth": 0
+   },
+   "quick": {
+    "cmp": 90797,
+    "peakAux": 0,
+    "allocs": 0,
+    "auxTotal": 0,
+    "depth": 9
+   },
+   "merge_full": {
+    "cmp": 46255,
+    "peakAux": 5000,
+    "allocs": 1,
+    "auxTotal": 5000,
+    "depth": 13
+   },
+   "merge_half": {
+    "cmp": 46255,
+    "peakAux": 2500,
+    "allocs": 1,
+    "auxTotal": 2500,
+    "depth": 13
+   },
+   "merge_per": {
+    "cmp": 46255,
+    "peakAux": 5000,
+    "allocs": 4999,
+    "auxTotal": 61808,
+    "depth": 13
+   },
+   "tim_linear": {
+    "cmp": 34238,
+    "peakAux": 1800,
+    "allocs": 49,
+    "auxTotal": 13300,
+    "depth": 0
+   },
+   "tim_binary": {
+    "cmp": 34238,
+    "peakAux": 1800,
+    "allocs": 49,
+    "auxTotal": 13300,
+    "depth": 0
+   },
+   "tim_gallop": {
+    "cmp": 27778,
+    "peakAux": 1782,
+    "allocs": 49,
+    "auxTotal": 13167,
+    "depth": 0
+   }
+  },
+  "alt3": {
+   "insertion": {
+    "cmp": 8334166,
+    "peakAux": 0,
+    "allocs": 0,
+    "auxTotal": 0,
+    "depth": 0
+   },
+   "quick": {
+    "cmp": 85466,
+    "peakAux": 0,
+    "allocs": 0,
+    "auxTotal": 0,
+    "depth": 11
+   },
+   "merge_full": {
+    "cmp": 46267,
+    "peakAux": 5000,
+    "allocs": 1,
+    "auxTotal": 5000,
+    "depth": 13
+   },
+   "merge_half": {
+    "cmp": 46267,
+    "peakAux": 2500,
+    "allocs": 1,
+    "auxTotal": 2500,
+    "depth": 13
+   },
+   "merge_per": {
+    "cmp": 46267,
+    "peakAux": 5000,
+    "allocs": 4999,
+    "auxTotal": 61808,
+    "depth": 13
+   },
+   "tim_linear": {
+    "cmp": 95130,
+    "peakAux": 2440,
+    "allocs": 124,
+    "auxTotal": 17160,
+    "depth": 0
+   },
+   "tim_binary": {
+    "cmp": 47436,
+    "peakAux": 2440,
+    "allocs": 124,
+    "auxTotal": 17160,
+    "depth": 0
+   },
+   "tim_gallop": {
+    "cmp": 29012,
+    "peakAux": 2440,
+    "allocs": 124,
+    "auxTotal": 12263,
+    "depth": 0
+   }
+  },
+  "partial_rev20": {
+   "insertion": {
+    "cmp": 504499,
+    "peakAux": 0,
+    "allocs": 0,
+    "auxTotal": 0,
+    "depth": 0
+   },
+   "quick": {
+    "cmp": 245302,
+    "peakAux": 0,
+    "allocs": 0,
+    "auxTotal": 0,
+    "depth": 11
+   },
+   "merge_full": {
+    "cmp": 31709,
+    "peakAux": 5000,
+    "allocs": 1,
+    "auxTotal": 5000,
+    "depth": 13
+   },
+   "merge_half": {
+    "cmp": 31709,
+    "peakAux": 2500,
+    "allocs": 1,
+    "auxTotal": 2500,
+    "depth": 13
+   },
+   "merge_per": {
+    "cmp": 31709,
+    "peakAux": 5000,
+    "allocs": 4999,
+    "auxTotal": 61808,
+    "depth": 13
+   },
+   "tim_linear": {
+    "cmp": 9421,
+    "peakAux": 2424,
+    "allocs": 2,
+    "auxTotal": 3423,
+    "depth": 0
+   },
+   "tim_binary": {
+    "cmp": 9421,
+    "peakAux": 2424,
+    "allocs": 2,
+    "auxTotal": 3423,
+    "depth": 0
+   },
+   "tim_gallop": {
+    "cmp": 5059,
+    "peakAux": 1,
+    "allocs": 1,
+    "auxTotal": 1,
+    "depth": 0
+   }
+  },
+  "lognormal": {
+   "insertion": {
+    "cmp": 6209377,
+    "peakAux": 0,
+    "allocs": 0,
+    "auxTotal": 0,
+    "depth": 0
+   },
+   "quick": {
+    "cmp": 90462,
+    "peakAux": 0,
+    "allocs": 0,
+    "auxTotal": 0,
+    "depth": 8
+   },
+   "merge_full": {
+    "cmp": 55273,
+    "peakAux": 5000,
+    "allocs": 1,
+    "auxTotal": 5000,
+    "depth": 13
+   },
+   "merge_half": {
+    "cmp": 55273,
+    "peakAux": 2500,
+    "allocs": 1,
+    "auxTotal": 2500,
+    "depth": 13
+   },
+   "merge_per": {
+    "cmp": 55273,
+    "peakAux": 5000,
+    "allocs": 4999,
+    "auxTotal": 61808,
+    "depth": 13
+   },
+   "tim_linear": {
+    "cmp": 87674,
+    "peakAux": 2440,
+    "allocs": 124,
+    "auxTotal": 17160,
+    "depth": 0
+   },
+   "tim_binary": {
+    "cmp": 54923,
+    "peakAux": 2440,
+    "allocs": 124,
+    "auxTotal": 17160,
+    "depth": 0
+   },
+   "tim_gallop": {
+    "cmp": 54964,
+    "peakAux": 2440,
+    "allocs": 124,
+    "auxTotal": 16963,
+    "depth": 0
+   }
+  },
+  "head_rand10": {
+   "insertion": {
+    "cmp": 62634,
+    "peakAux": 0,
+    "allocs": 0,
+    "auxTotal": 0,
+    "depth": 0
+   },
+   "quick": {
+    "cmp": 73942,
+    "peakAux": 0,
+    "allocs": 0,
+    "auxTotal": 0,
+    "depth": 12
+   },
+   "merge_full": {
+    "cmp": 31448,
+    "peakAux": 5000,
+    "allocs": 1,
+    "auxTotal": 5000,
+    "depth": 13
+   },
+   "merge_half": {
+    "cmp": 31448,
+    "peakAux": 2500,
+    "allocs": 1,
+    "auxTotal": 2500,
+    "depth": 13
+   },
+   "merge_per": {
+    "cmp": 31448,
+    "peakAux": 5000,
+    "allocs": 4999,
+    "auxTotal": 61808,
+    "depth": 13
+   },
+   "tim_linear": {
+    "cmp": 12144,
+    "peakAux": 520,
+    "allocs": 13,
+    "auxTotal": 1400,
+    "depth": 0
+   },
+   "tim_binary": {
+    "cmp": 9078,
+    "peakAux": 520,
+    "allocs": 13,
+    "auxTotal": 1400,
+    "depth": 0
+   },
+   "tim_gallop": {
+    "cmp": 8511,
+    "peakAux": 180,
+    "allocs": 12,
+    "auxTotal": 819,
+    "depth": 0
+   }
+  },
+  "tail_rand10": {
+   "insertion": {
+    "cmp": 62639,
+    "peakAux": 0,
+    "allocs": 0,
+    "auxTotal": 0,
+    "depth": 0
+   },
+   "quick": {
+    "cmp": 73866,
+    "peakAux": 0,
+    "allocs": 0,
+    "auxTotal": 0,
+    "depth": 11
+   },
+   "merge_full": {
+    "cmp": 31693,
+    "peakAux": 5000,
+    "allocs": 1,
+    "auxTotal": 5000,
+    "depth": 13
+   },
+   "merge_half": {
+    "cmp": 31693,
+    "peakAux": 2500,
+    "allocs": 1,
+    "auxTotal": 2500,
+    "depth": 13
+   },
+   "merge_per": {
+    "cmp": 31693,
+    "peakAux": 5000,
+    "allocs": 4999,
+    "auxTotal": 61808,
+    "depth": 13
+   },
+   "tim_linear": {
+    "cmp": 12088,
+    "peakAux": 499,
+    "allocs": 13,
+    "auxTotal": 1337,
+    "depth": 0
+   },
+   "tim_binary": {
+    "cmp": 8951,
+    "peakAux": 499,
+    "allocs": 13,
+    "auxTotal": 1337,
+    "depth": 0
+   },
+   "tim_gallop": {
+    "cmp": 8452,
+    "peakAux": 179,
+    "allocs": 13,
+    "auxTotal": 818,
+    "depth": 0
+   }
+  },
+  "tail_append5": {
+   "insertion": {
+    "cmp": 585866,
+    "peakAux": 0,
+    "allocs": 0,
+    "auxTotal": 0,
+    "depth": 0
+   },
+   "quick": {
+    "cmp": 224309,
+    "peakAux": 0,
+    "allocs": 0,
+    "auxTotal": 0,
+    "depth": 8
+   },
+   "merge_full": {
+    "cmp": 31351,
+    "peakAux": 5000,
+    "allocs": 1,
+    "auxTotal": 5000,
+    "depth": 13
+   },
+   "merge_half": {
+    "cmp": 31351,
+    "peakAux": 2500,
+    "allocs": 1,
+    "auxTotal": 2500,
+    "depth": 13
+   },
+   "merge_per": {
+    "cmp": 31351,
+    "peakAux": 5000,
+    "allocs": 4999,
+    "auxTotal": 61808,
+    "depth": 13
+   },
+   "tim_linear": {
+    "cmp": 12853,
+    "peakAux": 250,
+    "allocs": 7,
+    "auxTotal": 550,
+    "depth": 0
+   },
+   "tim_binary": {
+    "cmp": 11433,
+    "peakAux": 250,
+    "allocs": 7,
+    "auxTotal": 550,
+    "depth": 0
+   },
+   "tim_gallop": {
+    "cmp": 8819,
+    "peakAux": 250,
+    "allocs": 7,
+    "auxTotal": 542,
+    "depth": 0
+   }
+  },
+  "_summary": {
+   "insertion": {
+    "peakAux": [
+     0,
+     0,
+     0
+    ],
+    "allocs": [
+     0,
+     0,
+     0
+    ],
+    "auxTotal": [
+     0,
+     0,
+     0
+    ],
+    "depth": [
+     0,
+     0,
+     0
+    ],
+    "cmp": [
+     4999,
+     3128749,
+     12497500
+    ]
+   },
+   "quick": {
+    "peakAux": [
+     0,
+     0,
+     0
+    ],
+    "allocs": [
+     0,
+     0,
+     0
+    ],
+    "auxTotal": [
+     0,
+     0,
+     0
+    ],
+    "depth": [
+     7,
+     11,
+     12
+    ],
+    "cmp": [
+     72709,
+     83277,
+     245302
+    ]
+   },
+   "merge_full": {
+    "peakAux": [
+     5000,
+     5000,
+     5000
+    ],
+    "allocs": [
+     1,
+     1,
+     1
+    ],
+    "auxTotal": [
+     5000,
+     5000,
+     5000
+    ],
+    "depth": [
+     13,
+     13,
+     13
+    ],
+    "cmp": [
+     29804,
+     42252,
+     55273
+    ]
+   },
+   "merge_half": {
+    "peakAux": [
+     2500,
+     2500,
+     2500
+    ],
+    "allocs": [
+     1,
+     1,
+     1
+    ],
+    "auxTotal": [
+     2500,
+     2500,
+     2500
+    ],
+    "depth": [
+     13,
+     13,
+     13
+    ],
+    "cmp": [
+     29804,
+     42252,
+     55273
+    ]
+   },
+   "merge_per": {
+    "peakAux": [
+     5000,
+     5000,
+     5000
+    ],
+    "allocs": [
+     4999,
+     4999,
+     4999
+    ],
+    "auxTotal": [
+     61808,
+     61808,
+     61808
+    ],
+    "depth": [
+     13,
+     13,
+     13
+    ],
+    "cmp": [
+     29804,
+     42252,
+     55273
+    ]
+   },
+   "tim_linear": {
+    "peakAux": [
+     0,
+     2440,
+     2500
+    ],
+    "allocs": [
+     0,
+     81,
+     124
+    ],
+    "auxTotal": [
+     0,
+     13618,
+     17160
+    ],
+    "depth": [
+     0,
+     0,
+     0
+    ],
+    "cmp": [
+     4999,
+     34238,
+     95130
+    ]
+   },
+   "tim_binary": {
+    "peakAux": [
+     0,
+     2440,
+     2500
+    ],
+    "allocs": [
+     0,
+     81,
+     124
+    ],
+    "auxTotal": [
+     0,
+     13618,
+     17160
+    ],
+    "depth": [
+     0,
+     0,
+     0
+    ],
+    "cmp": [
+     4999,
+     36594,
+     54923
+    ]
+   },
+   "tim_gallop": {
+    "peakAux": [
+     0,
+     2236,
+     2499
+    ],
+    "allocs": [
+     0,
+     75,
+     124
+    ],
+    "auxTotal": [
+     0,
+     4835,
+     16988
+    ],
+    "depth": [
+     0,
+     0,
+     0
+    ],
+    "cmp": [
+     4999,
+     12587,
+     54964
+    ]
+   }
+  }
+ },
+ "100000": {
+  "sorted": {
+   "quick": {
+    "cmp": 1899997,
+    "peakAux": 0,
+    "allocs": 0,
+    "auxTotal": 0,
+    "depth": 16
+   },
+   "merge_full": {
+    "cmp": 815024,
+    "peakAux": 100000,
+    "allocs": 1,
+    "auxTotal": 100000,
+    "depth": 17
+   },
+   "merge_half": {
+    "cmp": 815024,
+    "peakAux": 50000,
+    "allocs": 1,
+    "auxTotal": 50000,
+    "depth": 17
+   },
+   "merge_per": {
+    "cmp": 815024,
+    "peakAux": 100000,
+    "allocs": 99999,
+    "auxTotal": 1668928,
+    "depth": 17
+   },
+   "tim_linear": {
+    "cmp": 99999,
+    "peakAux": 0,
+    "allocs": 0,
+    "auxTotal": 0,
+    "depth": 0
+   },
+   "tim_binary": {
+    "cmp": 99999,
+    "peakAux": 0,
+    "allocs": 0,
+    "auxTotal": 0,
+    "depth": 0
+   },
+   "tim_gallop": {
+    "cmp": 99999,
+    "peakAux": 0,
+    "allocs": 0,
+    "auxTotal": 0,
+    "depth": 0
+   }
+  },
+  "nearly1": {
+   "quick": {
+    "cmp": 1900132,
+    "peakAux": 0,
+    "allocs": 0,
+    "auxTotal": 0,
+    "depth": 16
+   },
+   "merge_full": {
+    "cmp": 1255427,
+    "peakAux": 100000,
+    "allocs": 1,
+    "auxTotal": 100000,
+    "depth": 17
+   },
+   "merge_half": {
+    "cmp": 1255427,
+    "peakAux": 50000,
+    "allocs": 1,
+    "auxTotal": 50000,
+    "depth": 17
+   },
+   "merge_per": {
+    "cmp": 1255427,
+    "peakAux": 100000,
+    "allocs": 99999,
+    "auxTotal": 1668928,
+    "depth": 17
+   },
+   "tim_linear": {
+    "cmp": 1116744,
+    "peakAux": 48108,
+    "allocs": 893,
+    "auxTotal": 411789,
+    "depth": 0
+   },
+   "tim_binary": {
+    "cmp": 1141365,
+    "peakAux": 48108,
+    "allocs": 893,
+    "auxTotal": 411789,
+    "depth": 0
+   },
+   "tim_gallop": {
+    "cmp": 177910,
+    "peakAux": 47403,
+    "allocs": 819,
+    "auxTotal": 324169,
+    "depth": 0
+   }
+  },
+  "nearly2": {
+   "quick": {
+    "cmp": 1906815,
+    "peakAux": 0,
+    "allocs": 0,
+    "auxTotal": 0,
+    "depth": 16
+   },
+   "merge_full": {
+    "cmp": 1309584,
+    "peakAux": 100000,
+    "allocs": 1,
+    "auxTotal": 100000,
+    "depth": 17
+   },
+   "merge_half": {
+    "cmp": 1309584,
+    "peakAux": 50000,
+    "allocs": 1,
+    "auxTotal": 50000,
+    "depth": 17
+   },
+   "merge_per": {
+    "cmp": 1309584,
+    "peakAux": 100000,
+    "allocs": 99999,
+    "auxTotal": 1668928,
+    "depth": 17
+   },
+   "tim_linear": {
+    "cmp": 1179781,
+    "peakAux": 33731,
+    "allocs": 1475,
+    "auxTotal": 453119,
+    "depth": 0
+   },
+   "tim_binary": {
+    "cmp": 1240984,
+    "peakAux": 33731,
+    "allocs": 1475,
+    "auxTotal": 453119,
+    "depth": 0
+   },
+   "tim_gallop": {
+    "cmp": 271200,
+    "peakAux": 33453,
+    "allocs": 1358,
+    "auxTotal": 357077,
+    "depth": 0
+   }
+  },
+  "nearly5": {
+   "quick": {
+    "cmp": 1932469,
+    "peakAux": 0,
+    "allocs": 0,
+    "auxTotal": 0,
+    "depth": 15
+   },
+   "merge_full": {
+    "cmp": 1369539,
+    "peakAux": 100000,
+    "allocs": 1,
+    "auxTotal": 100000,
+    "depth": 17
+   },
+   "merge_half": {
+    "cmp": 1369539,
+    "peakAux": 50000,
+    "allocs": 1,
+    "auxTotal": 50000,
+    "depth": 17
+   },
+   "merge_per": {
+    "cmp": 1369539,
+    "peakAux": 100000,
+    "allocs": 99999,
+    "auxTotal": 1668928,
+    "depth": 17
+   },
+   "tim_linear": {
+    "cmp": 1355119,
+    "peakAux": 36970,
+    "allocs": 1960,
+    "auxTotal": 495169,
+    "depth": 0
+   },
+   "tim_binary": {
+    "cmp": 1462203,
+    "peakAux": 36970,
+    "allocs": 1960,
+    "auxTotal": 495169,
+    "depth": 0
+   },
+   "tim_gallop": {
+    "cmp": 465843,
+    "peakAux": 36935,
+    "allocs": 1911,
+    "auxTotal": 429102,
+    "depth": 0
+   }
+  },
+  "nearly10": {
+   "quick": {
+    "cmp": 1937272,
+    "peakAux": 0,
+    "allocs": 0,
+    "auxTotal": 0,
+    "depth": 16
+   },
+   "merge_full": {
+    "cmp": 1418215,
+    "peakAux": 100000,
+    "allocs": 1,
+    "auxTotal": 100000,
+    "depth": 17
+   },
+   "merge_half": {
+    "cmp": 1418215,
+    "peakAux": 50000,
+    "allocs": 1,
+    "auxTotal": 50000,
+    "depth": 17
+   },
+   "merge_per": {
+    "cmp": 1418215,
+    "peakAux": 100000,
+    "allocs": 99999,
+    "auxTotal": 1668928,
+    "depth": 17
+   },
+   "tim_linear": {
+    "cmp": 1449553,
+    "peakAux": 47820,
+    "allocs": 2038,
+    "auxTotal": 533326,
+    "depth": 0
+   },
+   "tim_binary": {
+    "cmp": 1512586,
+    "peakAux": 47820,
+    "allocs": 2038,
+    "auxTotal": 533326,
+    "depth": 0
+   },
+   "tim_gallop": {
+    "cmp": 616276,
+    "peakAux": 47818,
+    "allocs": 2031,
+    "auxTotal": 493031,
+    "depth": 0
+   }
+  },
+  "random": {
+   "quick": {
+    "cmp": 2343323,
+    "peakAux": 0,
+    "allocs": 0,
+    "auxTotal": 0,
+    "depth": 12
+   },
+   "merge_full": {
+    "cmp": 1536325,
+    "peakAux": 100000,
+    "allocs": 1,
+    "auxTotal": 100000,
+    "depth": 17
+   },
+   "merge_half": {
+    "cmp": 1536325,
+    "peakAux": 50000,
+    "allocs": 1,
+    "auxTotal": 50000,
+    "depth": 17
+   },
+   "merge_per": {
+    "cmp": 1536325,
+    "peakAux": 100000,
+    "allocs": 99999,
+    "auxTotal": 1668928,
+    "depth": 17
+   },
+   "tim_linear": {
+    "cmp": 2392948,
+    "peakAux": 49824,
+    "allocs": 2040,
+    "auxTotal": 548532,
+    "depth": 0
+   },
+   "tim_binary": {
+    "cmp": 1528581,
+    "peakAux": 49824,
+    "allocs": 2040,
+    "auxTotal": 548532,
+    "depth": 0
+   },
+   "tim_gallop": {
+    "cmp": 1529116,
+    "peakAux": 49824,
+    "allocs": 2040,
+    "auxTotal": 545124,
+    "depth": 0
+   }
+  },
+  "rev": {
+   "quick": {
+    "cmp": 1899999,
+    "peakAux": 0,
+    "allocs": 0,
+    "auxTotal": 0,
+    "depth": 16
+   },
+   "merge_full": {
+    "cmp": 853904,
+    "peakAux": 100000,
+    "allocs": 1,
+    "auxTotal": 100000,
+    "depth": 17
+   },
+   "merge_half": {
+    "cmp": 853904,
+    "peakAux": 50000,
+    "allocs": 1,
+    "auxTotal": 50000,
+    "depth": 17
+   },
+   "merge_per": {
+    "cmp": 853904,
+    "peakAux": 100000,
+    "allocs": 99999,
+    "auxTotal": 1668928,
+    "depth": 17
+   },
+   "tim_linear": {
+    "cmp": 99999,
+    "peakAux": 0,
+    "allocs": 0,
+    "auxTotal": 0,
+    "depth": 0
+   },
+   "tim_binary": {
+    "cmp": 99999,
+    "peakAux": 0,
+    "allocs": 0,
+    "auxTotal": 0,
+    "depth": 0
+   },
+   "tim_gallop": {
+    "cmp": 99999,
+    "peakAux": 0,
+    "allocs": 0,
+    "auxTotal": 0,
+    "depth": 0
+   }
+  },
+  "near_rev": {
+   "quick": {
+    "cmp": 4762686,
+    "peakAux": 0,
+    "allocs": 0,
+    "auxTotal": 0,
+    "depth": 16
+   },
+   "merge_full": {
+    "cmp": 1339449,
+    "peakAux": 100000,
+    "allocs": 1,
+    "auxTotal": 100000,
+    "depth": 17
+   },
+   "merge_half": {
+    "cmp": 1339449,
+    "peakAux": 50000,
+    "allocs": 1,
+    "auxTotal": 50000,
+    "depth": 17
+   },
+   "merge_per": {
+    "cmp": 1339449,
+    "peakAux": 100000,
+    "allocs": 99999,
+    "auxTotal": 1668928,
+    "depth": 17
+   },
+   "tim_linear": {
+    "cmp": 1927468,
+    "peakAux": 33731,
+    "allocs": 1475,
+    "auxTotal": 453119,
+    "depth": 0
+   },
+   "tim_binary": {
+    "cmp": 1280046,
+    "peakAux": 33731,
+    "allocs": 1475,
+    "auxTotal": 453119,
+    "depth": 0
+   },
+   "tim_gallop": {
+    "cmp": 288935,
+    "peakAux": 33730,
+    "allocs": 1475,
+    "auxTotal": 452210,
+    "depth": 0
+   }
+  },
+  "few": {
+   "quick": {
+    "cmp": 2072885,
+    "peakAux": 0,
+    "allocs": 0,
+    "auxTotal": 0,
+    "depth": 15
+   },
+   "merge_full": {
+    "cmp": 1479263,
+    "peakAux": 100000,
+    "allocs": 1,
+    "auxTotal": 100000,
+    "depth": 17
+   },
+   "merge_half": {
+    "cmp": 1479263,
+    "peakAux": 50000,
+    "allocs": 1,
+    "auxTotal": 50000,
+    "depth": 17
+   },
+   "merge_per": {
+    "cmp": 1479263,
+    "peakAux": 100000,
+    "allocs": 99999,
+    "auxTotal": 1668928,
+    "depth": 17
+   },
+   "tim_linear": {
+    "cmp": 2221848,
+    "peakAux": 49824,
+    "allocs": 2040,
+    "auxTotal": 548532,
+    "depth": 0
+   },
+   "tim_binary": {
+    "cmp": 1472388,
+    "peakAux": 49824,
+    "allocs": 2040,
+    "auxTotal": 548532,
+    "depth": 0
+   },
+   "tim_gallop": {
+    "cmp": 711090,
+    "peakAux": 44829,
+    "allocs": 2040,
+    "auxTotal": 489765,
+    "depth": 0
+   }
+  },
+  "saw": {
+   "quick": {
+    "cmp": 2178342,
+    "peakAux": 0,
+    "allocs": 0,
+    "auxTotal": 0,
+    "depth": 14
+   },
+   "merge_full": {
+    "cmp": 1428334,
+    "peakAux": 100000,
+    "allocs": 1,
+    "auxTotal": 100000,
+    "depth": 17
+   },
+   "merge_half": {
+    "cmp": 1428334,
+    "peakAux": 50000,
+    "allocs": 1,
+    "auxTotal": 50000,
+    "depth": 17
+   },
+   "merge_per": {
+    "cmp": 1428334,
+    "peakAux": 100000,
+    "allocs": 99999,
+    "auxTotal": 1668928,
+    "depth": 17
+   },
+   "tim_linear": {
+    "cmp": 2124943,
+    "peakAux": 49824,
+    "allocs": 2040,
+    "auxTotal": 548532,
+    "depth": 0
+   },
+   "tim_binary": {
+    "cmp": 1449499,
+    "peakAux": 49824,
+    "allocs": 2040,
+    "auxTotal": 548532,
+    "depth": 0
+   },
+   "tim_gallop": {
+    "cmp": 815157,
+    "peakAux": 48163,
+    "allocs": 2040,
+    "auxTotal": 529600,
+    "depth": 0
+   }
+  },
+  "organ": {
+   "quick": {
+    "cmp": 6179861,
+    "peakAux": 0,
+    "allocs": 0,
+    "auxTotal": 0,
+    "depth": 9
+   },
+   "merge_full": {
+    "cmp": 884463,
+    "peakAux": 100000,
+    "allocs": 1,
+    "auxTotal": 100000,
+    "depth": 17
+   },
+   "merge_half": {
+    "cmp": 884463,
+    "peakAux": 50000,
+    "allocs": 1,
+    "auxTotal": 50000,
+    "depth": 17
+   },
+   "merge_per": {
+    "cmp": 884463,
+    "peakAux": 100000,
+    "allocs": 99999,
+    "auxTotal": 1668928,
+    "depth": 17
+   },
+   "tim_linear": {
+    "cmp": 199998,
+    "peakAux": 49999,
+    "allocs": 1,
+    "auxTotal": 49999,
+    "depth": 0
+   },
+   "tim_binary": {
+    "cmp": 199998,
+    "peakAux": 49999,
+    "allocs": 1,
+    "auxTotal": 49999,
+    "depth": 0
+   },
+   "tim_gallop": {
+    "cmp": 199998,
+    "peakAux": 49999,
+    "allocs": 1,
+    "auxTotal": 49999,
+    "depth": 0
+   }
+  },
+  "pipeorgan": {
+   "quick": {
+    "cmp": 6202151,
+    "peakAux": 0,
+    "allocs": 0,
+    "auxTotal": 0,
+    "depth": 9
+   },
+   "merge_full": {
+    "cmp": 884463,
+    "peakAux": 100000,
+    "allocs": 1,
+    "auxTotal": 100000,
+    "depth": 17
+   },
+   "merge_half": {
+    "cmp": 884463,
+    "peakAux": 50000,
+    "allocs": 1,
+    "auxTotal": 50000,
+    "depth": 17
+   },
+   "merge_per": {
+    "cmp": 884463,
+    "peakAux": 100000,
+    "allocs": 99999,
+    "auxTotal": 1668928,
+    "depth": 17
+   },
+   "tim_linear": {
+    "cmp": 199998,
+    "peakAux": 50000,
+    "allocs": 1,
+    "auxTotal": 50000,
+    "depth": 0
+   },
+   "tim_binary": {
+    "cmp": 199998,
+    "peakAux": 50000,
+    "allocs": 1,
+    "auxTotal": 50000,
+    "depth": 0
+   },
+   "tim_gallop": {
+    "cmp": 199998,
+    "peakAux": 49999,
+    "allocs": 1,
+    "auxTotal": 49999,
+    "depth": 0
+   }
+  },
+  "blocks": {
+   "quick": {
+    "cmp": 2071802,
+    "peakAux": 0,
+    "allocs": 0,
+    "auxTotal": 0,
+    "depth": 14
+   },
+   "merge_full": {
+    "cmp": 1061054,
+    "peakAux": 100000,
+    "allocs": 1,
+    "auxTotal": 100000,
+    "depth": 17
+   },
+   "merge_half": {
+    "cmp": 1061054,
+    "peakAux": 50000,
+    "allocs": 1,
+    "auxTotal": 50000,
+    "depth": 17
+   },
+   "merge_per": {
+    "cmp": 1061054,
+    "peakAux": 100000,
+    "allocs": 99999,
+    "auxTotal": 1668928,
+    "depth": 17
+   },
+   "tim_linear": {
+    "cmp": 1720864,
+    "peakAux": 49824,
+    "allocs": 2040,
+    "auxTotal": 548532,
+    "depth": 0
+   },
+   "tim_binary": {
+    "cmp": 1060887,
+    "peakAux": 49824,
+    "allocs": 2040,
+    "auxTotal": 548532,
+    "depth": 0
+   },
+   "tim_gallop": {
+    "cmp": 620689,
+    "peakAux": 50,
+    "allocs": 2018,
+    "auxTotal": 50145,
+    "depth": 0
+   }
+  },
+  "halfsorted": {
+   "quick": {
+    "cmp": 6147608,
+    "peakAux": 0,
+    "allocs": 0,
+    "auxTotal": 0,
+    "depth": 9
+   },
+   "merge_full": {
+    "cmp": 865023,
+    "peakAux": 100000,
+    "allocs": 1,
+    "auxTotal": 100000,
+    "depth": 17
+   },
+   "merge_half": {
+    "cmp": 865023,
+    "peakAux": 50000,
+    "allocs": 1,
+    "auxTotal": 50000,
+    "depth": 17
+   },
+   "merge_per": {
+    "cmp": 865023,
+    "peakAux": 100000,
+    "allocs": 99999,
+    "auxTotal": 1668928,
+    "depth": 17
+   },
+   "tim_linear": {
+    "cmp": 199998,
+    "peakAux": 50000,
+    "allocs": 1,
+    "auxTotal": 50000,
+    "depth": 0
+   },
+   "tim_binary": {
+    "cmp": 199998,
+    "peakAux": 50000,
+    "allocs": 1,
+    "auxTotal": 50000,
+    "depth": 0
+   },
+   "tim_gallop": {
+    "cmp": 199998,
+    "peakAux": 49999,
+    "allocs": 1,
+    "auxTotal": 49999,
+    "depth": 0
+   }
+  },
+  "shuffled_runs": {
+   "quick": {
+    "cmp": 2098723,
+    "peakAux": 0,
+    "allocs": 0,
+    "auxTotal": 0,
+    "depth": 14
+   },
+   "merge_full": {
+    "cmp": 1111674,
+    "peakAux": 100000,
+    "allocs": 1,
+    "auxTotal": 100000,
+    "depth": 17
+   },
+   "merge_half": {
+    "cmp": 1111674,
+    "peakAux": 50000,
+    "allocs": 1,
+    "auxTotal": 50000,
+    "depth": 17
+   },
+   "merge_per": {
+    "cmp": 1111674,
+    "peakAux": 100000,
+    "allocs": 99999,
+    "auxTotal": 1668928,
+    "depth": 17
+   },
+   "tim_linear": {
+    "cmp": 1865741,
+    "peakAux": 49824,
+    "allocs": 2040,
+    "auxTotal": 548532,
+    "depth": 0
+   },
+   "tim_binary": {
+    "cmp": 1106573,
+    "peakAux": 49824,
+    "allocs": 2040,
+    "auxTotal": 548532,
+    "depth": 0
+   },
+   "tim_gallop": {
+    "cmp": 701488,
+    "peakAux": 100,
+    "allocs": 2029,
+    "auxTotal": 87309,
+    "depth": 0
+   }
+  },
+  "rotated": {
+   "quick": {
+    "cmp": 1933909,
+    "peakAux": 0,
+    "allocs": 0,
+    "auxTotal": 0,
+    "depth": 16
+   },
+   "merge_full": {
+    "cmp": 860406,
+    "peakAux": 100000,
+    "allocs": 1,
+    "auxTotal": 100000,
+    "depth": 17
+   },
+   "merge_half": {
+    "cmp": 860406,
+    "peakAux": 50000,
+    "allocs": 1,
+    "auxTotal": 50000,
+    "depth": 17
+   },
+   "merge_per": {
+    "cmp": 860406,
+    "peakAux": 100000,
+    "allocs": 99999,
+    "auxTotal": 1668928,
+    "depth": 17
+   },
+   "tim_linear": {
+    "cmp": 166836,
+    "peakAux": 33163,
+    "allocs": 1,
+    "auxTotal": 33163,
+    "depth": 0
+   },
+   "tim_binary": {
+    "cmp": 166836,
+    "peakAux": 33163,
+    "allocs": 1,
+    "auxTotal": 33163,
+    "depth": 0
+   },
+   "tim_gallop": {
+    "cmp": 100036,
+    "peakAux": 33163,
+    "allocs": 1,
+    "auxTotal": 33163,
+    "depth": 0
+   }
+  },
+  "ksorted": {
+   "quick": {
+    "cmp": 1997511,
+    "peakAux": 0,
+    "allocs": 0,
+    "auxTotal": 0,
+    "depth": 16
+   },
+   "merge_full": {
+    "cmp": 888025,
+    "peakAux": 100000,
+    "allocs": 1,
+    "auxTotal": 100000,
+    "depth": 17
+   },
+   "merge_half": {
+    "cmp": 888025,
+    "peakAux": 50000,
+    "allocs": 1,
+    "auxTotal": 50000,
+    "depth": 17
+   },
+   "merge_per": {
+    "cmp": 888025,
+    "peakAux": 100000,
+    "allocs": 99999,
+    "auxTotal": 1668928,
+    "depth": 17
+   },
+   "tim_linear": {
+    "cmp": 785429,
+    "peakAux": 49824,
+    "allocs": 2040,
+    "auxTotal": 548532,
+    "depth": 0
+   },
+   "tim_binary": {
+    "cmp": 962019,
+    "peakAux": 49824,
+    "allocs": 2040,
+    "auxTotal": 548532,
+    "depth": 0
+   },
+   "tim_gallop": {
+    "cmp": 457321,
+    "peakAux": 5,
+    "allocs": 1750,
+    "auxTotal": 3201,
+    "depth": 0
+   }
+  },
+  "alternating": {
+   "quick": {
+    "cmp": 1999967,
+    "peakAux": 0,
+    "allocs": 0,
+    "auxTotal": 0,
+    "depth": 16
+   },
+   "merge_full": {
+    "cmp": 1243935,
+    "peakAux": 100000,
+    "allocs": 1,
+    "auxTotal": 100000,
+    "depth": 17
+   },
+   "merge_half": {
+    "cmp": 1243935,
+    "peakAux": 50000,
+    "allocs": 1,
+    "auxTotal": 50000,
+    "depth": 17
+   },
+   "merge_per": {
+    "cmp": 1243935,
+    "peakAux": 100000,
+    "allocs": 99999,
+    "auxTotal": 1668928,
+    "depth": 17
+   },
+   "tim_linear": {
+    "cmp": 2126032,
+    "peakAux": 49824,
+    "allocs": 2040,
+    "auxTotal": 548532,
+    "depth": 0
+   },
+   "tim_binary": {
+    "cmp": 1272535,
+    "peakAux": 49824,
+    "allocs": 2040,
+    "auxTotal": 548532,
+    "depth": 0
+   },
+   "tim_gallop": {
+    "cmp": 586821,
+    "peakAux": 49824,
+    "allocs": 2040,
+    "auxTotal": 299255,
+    "depth": 0
+   }
+  },
+  "saw100": {
+   "quick": {
+    "cmp": 2399583,
+    "peakAux": 0,
+    "allocs": 0,
+    "auxTotal": 0,
+    "depth": 13
+   },
+   "merge_full": {
+    "cmp": 1356948,
+    "peakAux": 100000,
+    "allocs": 1,
+    "auxTotal": 100000,
+    "depth": 17
+   },
+   "merge_half": {
+    "cmp": 1356948,
+    "peakAux": 50000,
+    "allocs": 1,
+    "auxTotal": 50000,
+    "depth": 17
+   },
+   "merge_per": {
+    "cmp": 1356948,
+    "peakAux": 100000,
+    "allocs": 99999,
+    "auxTotal": 1668928,
+    "depth": 17
+   },
+   "tim_linear": {
+    "cmp": 1093347,
+    "peakAux": 48800,
+    "allocs": 999,
+    "auxTotal": 493200,
+    "depth": 0
+   },
+   "tim_binary": {
+    "cmp": 1093347,
+    "peakAux": 48800,
+    "allocs": 999,
+    "auxTotal": 493200,
+    "depth": 0
+   },
+   "tim_gallop": {
+    "cmp": 595504,
+    "peakAux": 48312,
+    "allocs": 999,
+    "auxTotal": 488268,
+    "depth": 0
+   }
+  },
+  "alt3": {
+   "quick": {
+    "cmp": 1936722,
+    "peakAux": 0,
+    "allocs": 0,
+    "auxTotal": 0,
+    "depth": 16
+   },
+   "merge_full": {
+    "cmp": 1246589,
+    "peakAux": 100000,
+    "allocs": 1,
+    "auxTotal": 100000,
+    "depth": 17
+   },
+   "merge_half": {
+    "cmp": 1246589,
+    "peakAux": 50000,
+    "allocs": 1,
+    "auxTotal": 50000,
+    "depth": 17
+   },
+   "merge_per": {
+    "cmp": 1246589,
+    "peakAux": 100000,
+    "allocs": 99999,
+    "auxTotal": 1668928,
+    "depth": 17
+   },
+   "tim_linear": {
+    "cmp": 2499926,
+    "peakAux": 49824,
+    "allocs": 2040,
+    "auxTotal": 548532,
+    "depth": 0
+   },
+   "tim_binary": {
+    "cmp": 1275221,
+    "peakAux": 49824,
+    "allocs": 2040,
+    "auxTotal": 548532,
+    "depth": 0
+   },
+   "tim_gallop": {
+    "cmp": 606187,
+    "peakAux": 49823,
+    "allocs": 2040,
+    "auxTotal": 382342,
+    "depth": 0
+   }
+  },
+  "partial_rev20": {
+   "quick": {
+    "cmp": 5616926,
+    "peakAux": 0,
+    "allocs": 0,
+    "auxTotal": 0,
+    "depth": 16
+   },
+   "merge_full": {
+    "cmp": 850193,
+    "peakAux": 100000,
+    "allocs": 1,
+    "auxTotal": 100000,
+    "depth": 17
+   },
+   "merge_half": {
+    "cmp": 850193,
+    "peakAux": 50000,
+    "allocs": 1,
+    "auxTotal": 50000,
+    "depth": 17
+   },
+   "merge_per": {
+    "cmp": 850193,
+    "peakAux": 100000,
+    "allocs": 99999,
+    "auxTotal": 1668928,
+    "depth": 17
+   },
+   "tim_linear": {
+    "cmp": 146119,
+    "peakAux": 33059,
+    "allocs": 2,
+    "auxTotal": 46119,
+    "depth": 0
+   },
+   "tim_binary": {
+    "cmp": 146119,
+    "peakAux": 33059,
+    "allocs": 2,
+    "auxTotal": 46119,
+    "depth": 0
+   },
+   "tim_gallop": {
+    "cmp": 100080,
+    "peakAux": 1,
+    "allocs": 1,
+    "auxTotal": 1,
+    "depth": 0
+   }
+  },
+  "lognormal": {
+   "quick": {
+    "cmp": 2260733,
+    "peakAux": 0,
+    "allocs": 0,
+    "auxTotal": 0,
+    "depth": 12
+   },
+   "merge_full": {
+    "cmp": 1536009,
+    "peakAux": 100000,
+    "allocs": 1,
+    "auxTotal": 100000,
+    "depth": 17
+   },
+   "merge_half": {
+    "cmp": 1536009,
+    "peakAux": 50000,
+    "allocs": 1,
+    "auxTotal": 50000,
+    "depth": 17
+   },
+   "merge_per": {
+    "cmp": 1536009,
+    "peakAux": 100000,
+    "allocs": 99999,
+    "auxTotal": 1668928,
+    "depth": 17
+   },
+   "tim_linear": {
+    "cmp": 2392315,
+    "peakAux": 49824,
+    "allocs": 2040,
+    "auxTotal": 548532,
+    "depth": 0
+   },
+   "tim_binary": {
+    "cmp": 1528867,
+    "peakAux": 49824,
+    "allocs": 2040,
+    "auxTotal": 548532,
+    "depth": 0
+   },
+   "tim_gallop": {
+    "cmp": 1471340,
+    "peakAux": 49824,
+    "allocs": 2040,
+    "auxTotal": 545148,
+    "depth": 0
+   }
+  },
+  "head_rand10": {
+   "quick": {
+    "cmp": 1930305,
+    "peakAux": 0,
+    "allocs": 0,
+    "auxTotal": 0,
+    "depth": 16
+   },
+   "merge_full": {
+    "cmp": 868783,
+    "peakAux": 100000,
+    "allocs": 1,
+    "auxTotal": 100000,
+    "depth": 17
+   },
+   "merge_half": {
+    "cmp": 868783,
+    "peakAux": 50000,
+    "allocs": 1,
+    "auxTotal": 50000,
+    "depth": 17
+   },
+   "merge_per": {
+    "cmp": 868783,
+    "peakAux": 100000,
+    "allocs": 99999,
+    "auxTotal": 1668928,
+    "depth": 17
+   },
+   "tim_linear": {
+    "cmp": 308276,
+    "peakAux": 10045,
+    "allocs": 205,
+    "auxTotal": 46893,
+    "depth": 0
+   },
+   "tim_binary": {
+    "cmp": 221992,
+    "peakAux": 10045,
+    "allocs": 205,
+    "auxTotal": 46893,
+    "depth": 0
+   },
+   "tim_gallop": {
+    "cmp": 211736,
+    "peakAux": 3728,
+    "allocs": 204,
+    "auxTotal": 36348,
+    "depth": 0
+   }
+  },
+  "tail_rand10": {
+   "quick": {
+    "cmp": 1931456,
+    "peakAux": 0,
+    "allocs": 0,
+    "auxTotal": 0,
+    "depth": 15
+   },
+   "merge_full": {
+    "cmp": 874046,
+    "peakAux": 100000,
+    "allocs": 1,
+    "auxTotal": 100000,
+    "depth": 17
+   },
+   "merge_half": {
+    "cmp": 874046,
+    "peakAux": 50000,
+    "allocs": 1,
+    "auxTotal": 50000,
+    "depth": 17
+   },
+   "merge_per": {
+    "cmp": 874046,
+    "peakAux": 100000,
+    "allocs": 99999,
+    "auxTotal": 1668928,
+    "depth": 17
+   },
+   "tim_linear": {
+    "cmp": 308363,
+    "peakAux": 9998,
+    "allocs": 205,
+    "auxTotal": 46658,
+    "depth": 0
+   },
+   "tim_binary": {
+    "cmp": 221590,
+    "peakAux": 9998,
+    "allocs": 205,
+    "auxTotal": 46658,
+    "depth": 0
+   },
+   "tim_gallop": {
+    "cmp": 211621,
+    "peakAux": 3726,
+    "allocs": 205,
+    "auxTotal": 36337,
+    "depth": 0
+   }
+  },
+  "tail_append5": {
+   "quick": {
+    "cmp": 7259995,
+    "peakAux": 0,
+    "allocs": 0,
+    "auxTotal": 0,
+    "depth": 13
+   },
+   "merge_full": {
+    "cmp": 858664,
+    "peakAux": 100000,
+    "allocs": 1,
+    "auxTotal": 100000,
+    "depth": 17
+   },
+   "merge_half": {
+    "cmp": 858664,
+    "peakAux": 50000,
+    "allocs": 1,
+    "auxTotal": 50000,
+    "depth": 17
+   },
+   "merge_per": {
+    "cmp": 858664,
+    "peakAux": 100000,
+    "allocs": 99999,
+    "auxTotal": 1668928,
+    "depth": 17
+   },
+   "tim_linear": {
+    "cmp": 294122,
+    "peakAux": 5000,
+    "allocs": 103,
+    "auxTotal": 20835,
+    "depth": 0
+   },
+   "tim_binary": {
+    "cmp": 250763,
+    "peakAux": 5000,
+    "allocs": 103,
+    "auxTotal": 20835,
+    "depth": 0
+   },
+   "tim_gallop": {
+    "cmp": 197702,
+    "peakAux": 5000,
+    "allocs": 103,
+    "auxTotal": 20670,
+    "depth": 0
+   }
+  },
+  "_summary": {
+   "quick": {
+    "peakAux": [
+     0,
+     0,
+     0
+    ],
+    "allocs": [
+     0,
+     0,
+     0
+    ],
+    "auxTotal": [
+     0,
+     0,
+     0
+    ],
+    "depth": [
+     9,
+     15,
+     16
+    ],
+    "cmp": [
+     1899997,
+     2071802,
+     7259995
+    ]
+   },
+   "merge_full": {
+    "peakAux": [
+     100000,
+     100000,
+     100000
+    ],
+    "allocs": [
+     1,
+     1,
+     1
+    ],
+    "auxTotal": [
+     100000,
+     100000,
+     100000
+    ],
+    "depth": [
+     17,
+     17,
+     17
+    ],
+    "cmp": [
+     815024,
+     1111674,
+     1536325
+    ]
+   },
+   "merge_half": {
+    "peakAux": [
+     50000,
+     50000,
+     50000
+    ],
+    "allocs": [
+     1,
+     1,
+     1
+    ],
+    "auxTotal": [
+     50000,
+     50000,
+     50000
+    ],
+    "depth": [
+     17,
+     17,
+     17
+    ],
+    "cmp": [
+     815024,
+     1111674,
+     1536325
+    ]
+   },
+   "merge_per": {
+    "peakAux": [
+     100000,
+     100000,
+     100000
+    ],
+    "allocs": [
+     99999,
+     99999,
+     99999
+    ],
+    "auxTotal": [
+     1668928,
+     1668928,
+     1668928
+    ],
+    "depth": [
+     17,
+     17,
+     17
+    ],
+    "cmp": [
+     815024,
+     1111674,
+     1536325
+    ]
+   },
+   "tim_linear": {
+    "peakAux": [
+     0,
+     48800,
+     50000
+    ],
+    "allocs": [
+     0,
+     1475,
+     2040
+    ],
+    "auxTotal": [
+     0,
+     453119,
+     548532
+    ],
+    "depth": [
+     0,
+     0,
+     0
+    ],
+    "cmp": [
+     99999,
+     1116744,
+     2499926
+    ]
+   },
+   "tim_binary": {
+    "peakAux": [
+     0,
+     48800,
+     50000
+    ],
+    "allocs": [
+     0,
+     1475,
+     2040
+    ],
+    "auxTotal": [
+     0,
+     453119,
+     548532
+    ],
+    "depth": [
+     0,
+     0,
+     0
+    ],
+    "cmp": [
+     99999,
+     1093347,
+     1528867
+    ]
+   },
+   "tim_gallop": {
+    "peakAux": [
+     0,
+     36935,
+     49999
+    ],
+    "allocs": [
+     0,
+     1358,
+     2040
+    ],
+    "auxTotal": [
+     0,
+     87309,
+     545148
+    ],
+    "depth": [
+     0,
+     0,
+     0
+    ],
+    "cmp": [
+     99999,
+     288935,
+     1529116
+    ]
+   }
+  }
+ }
+}
