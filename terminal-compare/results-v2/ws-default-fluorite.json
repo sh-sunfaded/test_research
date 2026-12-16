@@ -1,0 +1,6 @@
+{
+ "terminal": "fluorite",
+ "csi14t": "",
+ "csi16t": "",
+ "csi18t": "\u001b[8;40;120t"
+}

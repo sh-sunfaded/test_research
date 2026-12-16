@@ -1,0 +1,6 @@
+{
+ "terminal": "alacritty",
+ "csi14t": "\u001b[4;880;1200t",
+ "csi16t": "",
+ "csi18t": "\u001b[8;40;120t"
+}

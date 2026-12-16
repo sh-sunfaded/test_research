@@ -1,0 +1,1 @@
+src=csi18t rows=40 cols=120 tries=1

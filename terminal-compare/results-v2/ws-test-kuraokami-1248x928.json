@@ -1,0 +1,6 @@
+{
+ "terminal": "kuraokami",
+ "csi14t": "\u001b[4;550;910t",
+ "csi16t": "\u001b[6;22;10t",
+ "csi18t": "\u001b[8;25;91t"
+}
