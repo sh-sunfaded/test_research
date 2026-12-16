@@ -1,0 +1,14 @@
+{
+  "terminal": "kitty",
+  "da1_reply": "\u001b[?62;52;c",
+  "sixel_advertised": false,
+  "xtversion": "\u001bP>|kitty(0.48.2)\u001b\\",
+  "sync_2026_decrqm": "\u001b[?2026;2$y",
+  "kitty_kbd_reply": "\u001b[?0u",
+  "kitty_graphics_reply": "\u001b_Gi=31;OK\u001b\\\u001b[?62;52;c",
+  "kitty_graphics_ok": true,
+  "osc52_read_reply_len": 0,
+  "osc52_read_ok": false,
+  "osc52_write_clipboard_match": false,
+  "osc52_write_clipboard_value": "bench-osc52-84692"
+}

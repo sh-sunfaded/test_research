@@ -1,0 +1,14 @@
+{
+  "terminal": "alacritty",
+  "da1_reply": "\u001b[?6c",
+  "sixel_advertised": false,
+  "xtversion": "",
+  "sync_2026_decrqm": "\u001b[?2026;2$y",
+  "kitty_kbd_reply": "\u001b[?0u",
+  "kitty_graphics_reply": "\u001b[?6c",
+  "kitty_graphics_ok": false,
+  "osc52_read_reply_len": 0,
+  "osc52_read_ok": false,
+  "osc52_write_clipboard_match": true,
+  "osc52_write_clipboard_value": "bench-osc52-84692"
+}

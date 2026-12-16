@@ -1,0 +1,8 @@
+== 3a 起動 --version を 20 回 (p50/p90/max)
+== 3b アイドル CPU (60 秒、1 秒刻み tick 差) と 3c ピーク RSS (16MiB cat 中の VmHWM)
+== 3d バイナリサイズ
+-rwxr-xr-x. 1 root root 7637344 Jul 17 09:00 /usr/bin/alacritty
+-rwxr-xr-x. 1 root root 98568 Sep 22 09:00 /usr/bin/kitty
+-rwxr-xr-x. 1 user user 5987136 Dec 16 20:53 /home/user/term-compare/fluorite/target/out/native0.5/scala-3.9.0/fluorite/fluorite-out
+-rwxr-xr-x. 1 user user 1763224 Dec 16 20:53 /home/user/term-compare/kuraokami/kuraokami
+PHASE3_DONE
