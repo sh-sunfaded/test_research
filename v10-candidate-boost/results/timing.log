@@ -1,0 +1,18 @@
+cases 375
+sorts_c10.c: In function 'main':
+sorts_c10.c:185:42: warning: ignoring return value of 'fread' declared with attribute 'warn_unused_result' [-Wunused-result]
+  185 |     char name[32]; int n, seed, skipIns; fread(name, 1, 32, f); fread(&n, 4, 1, f); fread(&seed, 4, 1, f); fread(&skipIns, 4, 1, f);
+      |                                          ^~~~~~~~~~~~~~~~~~~~~
+sorts_c10.c:185:65: warning: ignoring return value of 'fread' declared with attribute 'warn_unused_result' [-Wunused-result]
+  185 |     char name[32]; int n, seed, skipIns; fread(name, 1, 32, f); fread(&n, 4, 1, f); fread(&seed, 4, 1, f); fread(&skipIns, 4, 1, f);
+      |                                                                 ^~~~~~~~~~~~~~~~~~
+sorts_c10.c:185:85: warning: ignoring return value of 'fread' declared with attribute 'warn_unused_result' [-Wunused-result]
+  185 |     char name[32]; int n, seed, skipIns; fread(name, 1, 32, f); fread(&n, 4, 1, f); fread(&seed, 4, 1, f); fread(&skipIns, 4, 1, f);
+      |                                                                                     ^~~~~~~~~~~~~~~~~~~~~
+sorts_c10.c:185:108: warning: ignoring return value of 'fread' declared with attribute 'warn_unused_result' [-Wunused-result]
+  185 |     char name[32]; int n, seed, skipIns; fread(name, 1, 32, f); fread(&n, 4, 1, f); fread(&seed, 4, 1, f); fread(&skipIns, 4, 1, f);
+      |                                                                                                            ^~~~~~~~~~~~~~~~~~~~~~~~
+sorts_c10.c:186:72: warning: ignoring return value of 'fread' declared with attribute 'warn_unused_result' [-Wunused-result]
+  186 |     int32_t *base = malloc((size_t)n * 4), *w = malloc((size_t)n * 4); fread(base, 4, (size_t)n, f);
+      |                                                                        ^~~~~~~~~~~~~~~~~~~~~~~~~~~~
+done

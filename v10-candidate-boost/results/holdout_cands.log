@@ -1,0 +1,16 @@
+H1 3 750 cases 15s
+H1 0 750 cases 15s
+H1 2 750 cases 16s
+H1 1 750 cases 16s
+H2 0 638 cases 8s
+H2 1 638 cases 8s
+H2 2 637 cases 8s
+H2 3 637 cases 8s
+H3a 0 630 cases 6s
+H3a 2 630 cases 6s
+H3a 3 630 cases 8s
+H3a 1 630 cases 8s
+H3b 2 320 cases 4s
+H3b 0 320 cases 4s
+H3b 3 320 cases 4s
+H3b 1 320 cases 4s
