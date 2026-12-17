@@ -14,6 +14,7 @@ TERMS=(fluorite kuraokami)
 {
   echo "date=$(date -Iseconds)"
   echo "governor=$(cat /sys/devices/system/cpu/cpu0/cpufreq/scaling_governor 2>/dev/null)"
+  echo "fluorite_commit=$(git -C $B/fluorite rev-parse HEAD 2>/dev/null)"
   echo "kuraokami_commit=$(git -C $B/kuraokami rev-parse HEAD 2>/dev/null)"
   echo "kuraokami_sha256=$(sha256sum $B/kuraokami/kuraokami 2>/dev/null | cut -d' ' -f1)"
   echo "fluorite_sha256=$(sha256sum $B/fluorite/target/out/native0.5/scala-3.9.0/fluorite/fluorite-out 2>/dev/null | cut -d' ' -f1)"

@@ -1,6 +1,6 @@
 # 端末比較 v3 プロトコル (Fluorite vs kuraokami 直接対決)
 
-v2 の検収で積み残した点を解消し、Fluorite v0.1.0 と kuraokami (main HEAD) の2端末だけを額面通り比較するための手順書。
+v2 の検収で積み残した点を解消し、Fluorite と kuraokami の2端末だけを額面通り比較するための手順書。
 
 ## v2 からの変更点
 
@@ -10,12 +10,13 @@ v2 の検収で積み残した点を解消し、Fluorite v0.1.0 と kuraokami (m
 
 ## 0. 固定条件
 
-- 対象バイナリ: Fluorite tag v0.1.0 (commit c5ffc07) をビルド / kuraokami は main HEAD を clone して `./build.sh` でビルドし、commit とバイナリの sha256 を `results-v3/meta-v3.txt` に記録
+- 対象バイナリ: **両端末とも main HEAD の最新版** (v3.1 で変更。当初は Fluorite を tag v0.1.0 = c5ffc07 に固定していたが、ユーザー指示「どちらも最新版で」により変更)。Fluorite は main を `nix develop -c sbt nativeLink` でビルド、kuraokami は main を `./build.sh` でビルドし、両方の commit とバイナリの sha256 を `results-v3/meta-v3.txt` に記録
 - 機体: v2 と同一のデスクトップ機 (Fedora 45 KDE, Wayland, KWin 6.8.4, Ryzen 5 5600X, RX 5500 系)、他アプリ停止、`XDG_CONFIG_HOME=/tmp/term-bench/config` で隔離
 - CPU governor: performance 固定。実値を meta に記録
 - フォント: 全端末で JetBrainsMono Nerd Font Mono 12pt (kuraokami は既定、Fluorite は設定で明示)
 - ペイロード: `scripts/gen_payloads.py` (v1 のもの、変更禁止) で 4 種 16MiB、MD5 を meta に記録
 - モニタ出力とリフレッシュレートを meta に記録
+- 実行者: claude code に `run-v3-claude.md` を渡して自動実行させる
 
 ## 1. 窓寸法 120x40 の統一と実測
 
@@ -34,7 +35,7 @@ v2 の検収で積み残した点を解消し、Fluorite v0.1.0 と kuraokami (m
 
 - `scripts-v3/bench_resources_v3.sh` で端末ごとに: (a) idle 60 秒の CPU tick 差 (1 秒刻み), (b) 16MiB cat 中の VmHWM と終了後 60 秒 / 300 秒時点の RSS
 - Fluorite の RSS には Boehm 初期ヒープ 128MiB が含まれる旨を報告書に必ず註記。絶対値ではなく伸び率で評価
-- 「無操作 30 秒でカーソル点滅が停止するか」を観察記録 (kuraokami は停止、Fluorite v0.1.0 は継続の想定)
+- 「無操作 30 秒でカーソル点滅が停止するか」を観察記録 (kuraokami は停止、Fluorite は現行では継続の想定)
 
 ## 4. 検収基準
 
@@ -47,3 +48,4 @@ v2 の検収で積み残した点を解消し、Fluorite v0.1.0 と kuraokami (m
 
 - `report-terminal-compare-v3.md`
 - `results-v3/` (phase2-raw-v3.csv, sizelogs/, meta-v3.txt, phase3/)
+- `run-v3-claude.md` (claude code への実行プロンプト)
