@@ -1,0 +1,10 @@
+# v4 環境 (v3 と同条件。governor は実値を記録)
+governor_at_run: powersave (全コア)
+os: Fedora Linux 45 / kernel 7.3.9-300.fc45.x86_64
+desktop: KDE Plasma Wayland, kwin_wayland 6.8.4-2.fc45
+cpu: AMD Ryzen 5 5600X (6C12T), mem 32 GiB
+gpu: AMD Navi 14 (RX 5500 系), Mesa 26.3.2
+monitors: DP-1 1920x1080@100Hz, HDMI-A-1 1920x1080@60Hz
+fluorite: 4503542ab3988092a6dbf53c3c5250591171d9e64c67b209d171f794903249e4 (既存バイナリ, 変更なし)
+kuraokami: 1f03b6cfb9f4ea59c9422f564141b9b3c0cb4945
+other_apps: v3 と同じ (konsole, plasmashell, jetbrains-toolbox, claude; 停止せず)

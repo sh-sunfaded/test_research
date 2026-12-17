@@ -1,0 +1,6 @@
+date=2026-12-17T21:58:28+09:00
+governor=powersave
+fluorite_commit=4503542ab3988092a6dbf53c3c5250591171d9e64c67b209d171f794903249e4
+fluorite_sha256=aa518448770b3ddbead27d828876c03c8e5bf62baaa1b49428c21abcca8a10a0
+kuraokami_commit=1f03b6cfb9f4ea59c9422f564141b9b3c0cb4945
+fc_cache_files=53

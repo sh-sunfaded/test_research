@@ -4,6 +4,7 @@ B=/home/user/term-compare
 SD=/home/user/hikaku_terminal/terminal-compare
 R=$SD/results-v4
 LAUNCH=$SD/scripts-v4/launch_v4.sh
+CHILD_V4=$SD/scripts-v4/child_run_v4.sh
 FL=$B/fluorite/target/out/native0.5/scala-3.9.0/fluorite/fluorite-out
 mkdir -p $R/tmp-rows $R/strace $R/sizelogs; rm -f $R/tmp-rows/*
 OUT=$R/startup-raw-v4.csv
@@ -92,14 +93,13 @@ done
 
 # parser bench (窓不要): default / gc0 各5回
 P=$B/payloads
-echo "variant,case,avg_mib_s" > $R/bench-v4.csv
+# 出力は "bench:" / "micro:" 行 (実機確認済み)。行をそのまま CSV の 1 フィールドに入れ、数値抽出は集計側で行う。
+echo "variant,round,line" > $R/bench-v4.csv
 for v in default gc0; do
   for rd in 1 2 3 4 5; do
     if [ "$v" = gc0 ]; then out=$(GC_INITIAL_HEAP_SIZE=0 $FL --bench 2>/dev/null); else out=$($FL --bench 2>/dev/null); fi
-    echo "$out" | grep -E '^(ascii|sgr|cursor|mean)' | while read -r line; do
-      case=$(echo "$line" | awk '{print $1}')
-      val=$(echo "$line" | grep -oE '[0-9]+(\.[0-9]+)?' | tail -1)
-      echo "$v,$case,$val" >> $R/bench-v4.csv
+    echo "$out" | grep -E '^(bench|micro):' | while IFS= read -r line; do
+      printf '%s,%s,"%s"\n' "$v" "$rd" "$line" >> $R/bench-v4.csv
     done
   done
 done
