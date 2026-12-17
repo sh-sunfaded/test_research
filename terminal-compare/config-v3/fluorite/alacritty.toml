@@ -1,0 +1,6 @@
+[window]
+dimensions = { columns = 120, lines = 40 }
+
+[font]
+normal = { family = "JetBrainsMono Nerd Font Mono", style = "Regular" }
+size = 12

@@ -1,0 +1,3 @@
+# v3: 起動時から 120x40 セルで開く (KWin リサイズ不要)
+window-columns = 120
+window-rows = 40
