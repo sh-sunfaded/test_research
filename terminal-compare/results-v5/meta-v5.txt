@@ -1,0 +1,11 @@
+date=2026-12-18T15:54:49+09:00
+governor=powersave
+fluorite_commit=979244396692830fe55a3f7f528b7f44d463a29d4f40e123c062b5a865cc15e8
+kuraokami_commit=1f03b6cfb9f4ea59c9422f564141b9b3c0cb4945
+kuraokami_sha256=ea82d83d34882c80d4aa3ce5de29dbed16d904489a7fee45219b40fe557cc405
+fluorite_sha256=7e38e2b4d9a2031342397590799f62f7bc9f98cb2d9a7c66631d744716a7bb63
+payload_md5:
+6b61b9f58a807abbd36f8aa1905f1f95  /home/user/term-compare/payloads/01-ascii-lf.bin
+651360bfa7956b8fe2a84b230d391042  /home/user/term-compare/payloads/02-sgr-jp.bin
+add87b3c0eaaf1c3e13ad701c2101af2  /home/user/term-compare/payloads/03-fullscreen-scroll.bin
+bb42746d0631b3d1662426ddc62d00bb  /home/user/term-compare/payloads/04-sgr-dense-sync.bin
